@@ -7,19 +7,19 @@ let S=null, myId=0, role='', roomCode='', peer=null, conns={}, link=null, demo=n
 const isTouch=matchMedia('(pointer:coarse)').matches; if (isTouch) document.body.classList.add('touch');
 
 /* --- sonido --- */
-let AC, master;
-function audio() { if (AC) { AC.resume(); return; } const A=window.AudioContext||window.webkitAudioContext; if (!A) return; AC=new A(); master=AC.createGain(); master.gain.value=snd?.5:0; master.connect(AC.destination); tune(); }
-function tone(f,d=.12,type='sine',v=.2,f2,when=0) { if (!AC) return; const t=AC.currentTime+when,o=AC.createOscillator(),g=AC.createGain(); o.type=type; o.frequency.setValueAtTime(f,t); if (f2) o.frequency.exponentialRampToValueAtTime(f2,t+d); g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(v,t+.008); g.gain.exponentialRampToValueAtTime(.0008,t+d); o.connect(g).connect(master); o.start(t); o.stop(t+d+.02); }
+let AC, master, musicG, bus=null; const vol=(k,d)=>{ const v=store.get(k); return typeof v==='number'&&v>=0&&v<=1?v:d; }; let vMusic=vol('vMusic',.4), vVoice=vol('vVoice',.45);
+function audio() { if (AC) { AC.resume(); return; } const A=window.AudioContext||window.webkitAudioContext; if (!A) return; AC=new A(); master=AC.createGain(); master.gain.value=snd?.5:0; master.connect(AC.destination); musicG=AC.createGain(); musicG.gain.value=vMusic; musicG.connect(master); tune(); }
+function tone(f,d=.12,type='sine',v=.2,f2,when=0) { if (!AC) return; const t=AC.currentTime+when,o=AC.createOscillator(),g=AC.createGain(); o.type=type; o.frequency.setValueAtTime(f,t); if (f2) o.frequency.exponentialRampToValueAtTime(f2,t+d); g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(v,t+.008); g.gain.exponentialRampToValueAtTime(.0008,t+d); o.connect(g).connect(bus||master); o.start(t); o.stop(t+d+.02); }
 function meow() { const b=rnd(700,950); tone(b,.09,'sine',.13,b*1.5); tone(b*1.3,.13,'sine',.13,b*1.9,.09); }
 function whoosh() { tone(300,.28,'triangle',.12,1300); }
 let bar=0;
 function tune() {                       /* música suave generada, compás a compás */
   if (AC.state==='running' && snd && S && S.phase && !document.hidden) {
-    const ch=[[262,330,392,494],[220,262,330,392],[294,349,440,523],[196,247,294,349]][bar%4], up=[523,587,659,784,880];
+    bus=musicG; const ch=[[262,330,392,494],[220,262,330,392],[294,349,440,523],[196,247,294,349]][bar%4], up=[523,587,659,784,880];
     tone(ch[0]/2,.9,'triangle',.09); tone(ch[0]/2,.5,'triangle',.06,null,1.2);
     ch.forEach((f,i)=>{ tone(f,.35,'sine',.03,null,.3); tone(f,.3,'sine',.025,null,1.5); });
     for (let i=0;i<8;i++) if (Math.random()<.38) tone(pick(up),.22,'sine',.035,null,i*.3);
-  } bar++; setTimeout(tune,2400);
+    bus=null; } bar++; setTimeout(tune,2400);
 }
 
 /* --- avisos --- */
@@ -48,6 +48,10 @@ function onEvents(L) {
     else if (e==='naughty') meow();
     else if (e==='adopt') { [523,659,784,1046].forEach((f,i)=>tone(f,.25,'triangle',.1,null,i*.09)); burst(x,1.5,z,CONF,26,4.5); toast(v+' has a new home!'); saveNow(); }
     else if (e==='newcat') { const [n,q]=v; meow(); burst(x,.5,z,q>2?[RANK[q].c,'#ffffff','#ffcf3d']:CONF,14+q*7,3.4+q*.4); toast('Hello, '+n+'!'); if (q) { toast(RANK[q].n+(q>2?'!!':'!'),q>2?'big':'',q>2?3400:2400); $('toasts').lastChild.style.cssText='background:'+(q===6?'linear-gradient(90deg,'+RAIN.join()+')':RANK[q].c)+';color:'+(q>4?'#12343b':'#fff'); if (q>2) { talk('Wow! '+RANK[q].n+'!',1); [659,784,988,1318].forEach((f,i)=>tone(f,.28,'triangle',.11,null,i*.09)); } } saveNow(); }
+    else if (e==='wild') { [784,988,1175,1568].forEach((f,i)=>tone(f,.2,'triangle',.09,null,i*.11)); toast('A '+RANK[v].n+' hedgehog is in the city!','big',4200); $('toasts').lastChild.style.cssText='background:'+(v===6?'linear-gradient(90deg,'+RAIN.join()+')':RANK[v].c)+';color:'+(v>4?'#12343b':'#fff'); talk('A special hedgehog is outside!',1); }
+    else if (e==='snatch') { meow(); burst(x,.8,z,[RANK[v[1]].c,'#ffffff','#ffcf3d'],26,4.4); [659,784,988,1318].forEach((f,i)=>tone(f,.24,'triangle',.11,null,i*.08)); toast('You caught '+v[0]+'! '+RANK[v[1]].n,'big',3000); talk('You caught it!',1); saveNow(); }
+    else if (e==='sold') { burst(x,1.2,z,['#ffcf3d','#fff6e2'],24,4); toast('The Collector bought '+v); saveNow(); }
+    else if (e==='puff') tone(500,.25,'sine',.06,220);
     else if (e==='escape') { meow(); [880,660,880].forEach((f,i)=>tone(f,.12,'square',.05,null,i*.14)); toast(v+' is running to the door!','bad',3200); }
     else if (e==='back') toast(v+' came back home');
     else if (e==='lost') { toast(v+' ran away','bad',3600); tone(300,.5,'triangle',.1,150); saveNow(); }
@@ -157,7 +161,7 @@ const SWEET=[/jenny/i,/\bava\b/i,/aria/i,/samantha/i,/michelle|allison|zoe|joell
 const LADY=/female|woman|samantha|\bava\b|allison|susan|zoe|joelle|nicky|aria|jenny|michelle|\bana\b|zira|emma|sonia|libby|hazel|karen|moira|tessa|fiona|serena|kate|victoria|google us english/i, MAN=/\bmale\b|david|mark|guy|alex|daniel|fred|tom|aaron|arthur|george|james|ryan|christopher|eric|roger|steffan|brian|andrew|rishi|gordon|lee|oliver|albert|ralph|reed|rocko|grandpa|eddy|junior/i;
 function pickVoice() { if (!synth) return; const E=synth.getVoices().filter(v=>/^en/i.test(v.lang)), us=v=>/US/i.test(v.lang)?1:0, F=E.filter(v=>LADY.test(v.name)).sort((a,b)=>sweet(a)-sweet(b)||us(b)-us(a)||(/natural|online|premium|enhanced/i.test(b.name)?1:0)-(/natural|online|premium|enhanced/i.test(a.name)?1:0)); vo=F[0]||E.filter(v=>!MAN.test(v.name)).sort((a,b)=>us(b)-us(a))[0]||E[0]||null; }
 if (synth) { pickVoice(); synth.onvoiceschanged=pickVoice; }
-function talk(t,now) { if (!synth||!voiceOn||document.hidden) return; if (now) synth.cancel(); else if (synth.speaking) return; const u=new SpeechSynthesisUtterance(t); u.lang=vo?vo.lang:'en-US'; if (vo) u.voice=vo; u.rate=.86; u.pitch=vo&&LADY.test(vo.name)?1.3:1.5; u.volume=.85; synth.speak(u); saidAt=performance.now(); }
+function talk(t,now) { if (!synth||!voiceOn||document.hidden) return; if (now) synth.cancel(); else if (synth.speaking) return; const u=new SpeechSynthesisUtterance(t); u.lang=vo?vo.lang:'en-US'; if (vo) u.voice=vo; u.rate=.86; u.pitch=vo&&LADY.test(vo.name)?1.3:1.5; u.volume=vVoice; synth.speak(u); saidAt=performance.now(); }
 
 /* --- controles: moverse, un botón de acción y uno de turbo. También basta con tocar las cosas --- */
 const keys={}, joy={x:0,z:0}; let zoom=store.get('zoom2')||1, ptr=null, target=null;
@@ -184,6 +188,7 @@ function tapAt(x,z) {
   for (const b of S.boxes) if (!b.by) add(b.x,b.z,1,b.x,b.z); for (const a of S.cats) if (!a.by&&a.m!=='adopt') add(a.x,a.z-(a.top?1:0),1.1,a.x,a.z); for (const m of S.mess) add(m.x,m.z,.7,m.x,m.z);
   for (const k in PROD) add(PROD[k].x,PROD[k].z+.1,1.6,PROD[k].x,PROD[k].z+.95); add(REG.x,REG.z,1.6,REG.x,REG.z-1.05); add(PC.x,PC.z,1.3,PC.x+1.05,PC.z); add(TUB.x,TUB.z,1.3,TUB.x,TUB.z+1.1); add(FEED.x,FEED.z,.9,FEED.x+.65,FEED.z); add(SIGN.x,SIGN.z-.8,1.2,SIGN.x,SIGN.z-.5);
   for (const q of forSale(S.own)) add(ZONES[q].x,ZONES[q].z-.6,1.2,ZONES[q].x,ZONES[q].z+.7);
+  for (const w of S.wild||[]) add(w.x,w.z,1.1,w.x,w.z); add(CITY.coll.x,CITY.coll.z-.4,1.4,CITY.coll.x,CITY.coll.z+1);
   if (ob) add(ob.x,ob.z,1.3,ob.x,ob.z);
   L.sort((a,b)=>a[0]-b[0]); const g=L[0]?[L[0][1],L[0][2]]:collide(x,z,.3); me.path=route(me.x,me.z,...g); me.auto=!!L[0]; me.go=g; burst(g[0],.1,g[1],['#ffffff'],5,1.2,.07);
 }
@@ -207,10 +212,17 @@ let locked=false, shopTab=0, shopOpen=false;
 function modal(title,...k) { k=k.filter(x=>x!=null); const lock=k.at(-1)===true; if (lock) k.pop(); locked=lock; calmKeys(); if (me) me.path=null; $('modal').replaceChildren(el('div',{className:'card'},el('div',{className:'hd'},el('h2',{textContent:title}),lock?null:el('button',{className:'x','aria-label':'Close',on:closeM,innerHTML:'<svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg>'})),...k)); $('modal').hidden=false; }
 function closeM() { $('modal').hidden=true; shopOpen=false; locked=false; endShown=0; document.activeElement?.blur(); }
 $('modal').onclick=e=>{ if (e.target===$('modal')&&!locked) closeM(); };
+/* volumen: música y voz por separado, en la pausa y en Options del inicio */
+function sliders() {
+  const one=(n,get,set,test)=>{ const o=el('output',{textContent:Math.round(get()*100)+'%'}), i=el('input',{type:'range',min:0,max:100,step:5,'aria-label':n+' volume'}); i.value=Math.round(get()*100); const paint=()=>i.style.setProperty('--f',i.value+'%'); paint();
+    const go=d=>{ i.value=+i.value+d; ch(); test(); }, ch=()=>{ set(i.value/100); o.textContent=i.value+'%'; paint(); }; i.oninput=ch; i.onchange=test;
+    return el('div',{className:'vol'},el('b',{textContent:n}),el('button',{textContent:'−','aria-label':n+' down',on:()=>go(-10)}),i,el('button',{textContent:'+','aria-label':n+' up',on:()=>go(10)}),o); };
+  return el('div',{className:'vols'},one('Music',()=>vMusic,v=>{ vMusic=v; store.set('vMusic',v); if (musicG) musicG.gain.value=v; },()=>audio()),one('Voice',()=>vVoice,v=>{ vVoice=v; store.set('vVoice',v); },()=>{ audio(); talk('Hello!',1); }));
+}
 function pause() {
   const tog=(n,g,f)=>{ const b=el('button',{on(){ f(); d(); }}), d=()=>{ b.textContent=n+(g()?': on':': off'); b.className=g()?'on':''; }; d(); return b; };
   const sv=savedAt?'Progress saved':'Not saved yet';
-  modal('Paused',el('button',{className:'main',textContent:'Keep playing',style:'width:100%',on:closeM}),
+  modal('Paused',el('button',{className:'main',textContent:'Keep playing',style:'width:100%',on:closeM}),sliders(),
     el('div',{className:'opts'},tog('Sound',()=>snd,()=>{ audio(); snd=!snd; store.set('snd',snd); if (master) master.gain.value=snd?.5:0; }),tog('Voice',()=>voiceOn,()=>{ voiceOn=!voiceOn; store.set('voiceEn',voiceOn); if (!voiceOn) synth?.cancel(); else talk('Hello!',1); }),
       el('button',{textContent:'How to play',on:help}), el('button',{textContent:'Exit to start',on(){ saveNow(); if (role==='guest') { try { link.send('{"t":"bye"}'); } catch {} } role=''; location.hash=''; location.reload(); }})),
     el('p',{className:'sv',textContent:sv+'. Day '+S.day+', level '+S.lvl+', '+soles(S.money)+'.'}),
@@ -254,6 +266,7 @@ const pbar=(v,c)=>el('div',{className:'pb'},el('i',{style:`width:${v}%;backgroun
 function labels() {
   for (const k in LB) LB[k].seen=0;
   if (role) {
+    if (npcOn) for (const n of NP) if (n.say) { const q=n.o.position; label('n'+n.k,q.x,q.y+(n.kid?1.35:1.85),q.z,n.say,()=>[n.say==='wave'?el('span',{className:'bub',textContent:'Hi!'}):el('span',{className:'bub wish'},el('img',{src:TH[n.say]||TH.heart,alt:''}))]); }
     for (const i in S.players) { const p=S.players[i], e=ents['p'+i+p.c+p.hat]; if (!e) continue; const q=e.o.position;
       label('p'+i,q.x,p.carry?2:1.95,q.z,p.n+p.em+p.c+!!p.carry,()=>[p.em?el('div',{},el('span',{className:'bub',textContent:EMO[p.em-1]})):'',+i===myId?'':el('span',{className:'nm',textContent:p.n,style:'background:'+PCOL[p.c]})]); }
     for (const c of S.cust) { const e=ents['k'+c.i]; if (!e) continue; const q=e.o.position, wait=c.st==='pay'||c.no, pp=Math.round(clamp(c.p/60,0,1)*10)*10;
@@ -329,10 +342,10 @@ function frame(now) {
       if (p.act&&now-actSnd>(ACT_T[p.ak]||1e9)) { actSnd=now; if (p.ak==='wash') { tone(rnd(700,1300),.07,'sine',.07,rnd(1300,1900)); tone(rnd(300,420),.12,'triangle',.05,rnd(200,300)); } else if (p.ak==='clean') tone(rnd(180,240),.14,'triangle',.09,rnd(260,340)); else if (p.ak==='feed') tone(rnd(900,1500),.025,'square',.022); else if (p.ak==='build') { tone(210,.07,'square',.09,120); tone(900,.03,'triangle',.06); } else if (p.ak==='pet') tone(rnd(420,470),.2,'sine',.05,rnd(480,540)); } }
     if (me.dash>0&&me.mv&&Math.random()<dt*40) burst(me.x,.15,me.z,[PCOL[S.players[myId].c],'#fff6e2'],2,1.4,.13);
     const tall=clamp(H/W,.5,1.9), dd=(10+Math.max(0,tall-1)*4.4)*zoom*(1-.36*(me.near||0)), L=clamp(5-(W/H-1)*2,2,6.5);
-    cam.lerp(vec.set(clamp(me.x,Math.min(-L,WEST+9*K-L),L),.6,clamp(me.z-.9,-4.6*K,3.2*K)),1-Math.exp(-dt*6)); CAM.position.set(cam.x,cam.y+dd*.8,cam.z+dd*.68); CAM.lookAt(cam);
+    cam.lerp(vec.set(clamp(me.x,outside(me.z)?-CITY.x+4:Math.min(-L,WEST+9*K-L),outside(me.z)?CITY.x-4:L),.6,outside(me.z)?Math.min(me.z-.9,CITY.z-4):clamp(me.z-.9,-4.6*K,3.2*K)),1-Math.exp(-dt*6)); CAM.position.set(cam.x,cam.y+dd*.8,cam.z+dd*.68); CAM.lookAt(cam);
     buttons(); hud(now); guide(t,dt);
   } else if (!role) { const n=W>H, a=Math.sin(t*.3)*.35; CAM.position.set((n?-5.65:-4.6)+a,n?2.3:3,n?4.9:6.1); CAM.lookAt(n?-5.7:-4.6,n?.95:-.25,-.6); cam.set(-4.6,0,0); GUIDE.arrow.visible=false; }
-  sync(D,myId,t,dt); stepParts(dt); labels(); R.render(SC,CAM);
+  sync(D,myId,t,dt); { const on=!!role&&!!me&&me.z>3; cityG.visible=on; stepNpcs(t,dt,on); } stepParts(dt); labels(); R.render(SC,CAM);
 }
 let actSnd=0; const ACT_T={wash:230,clean:300,feed:65,build:435,pet:380};
 let myCol=0, myHat=0, easy=false;   /* una sola dificultad: normal */
@@ -342,6 +355,7 @@ function menu() {
   const get=k=>{ const o=store.get(k); return okSave(o)?o:null; }, sv=get('save'), cp=get('copy');
   if (sv) { $('bPlayT').textContent='Continue'; $('bPlayS').textContent=`Day ${sv.day}, level ${sv.lvl}`; $('bNew').hidden=false; } if (cp&&(!sv||cp.at>(sv.at||0))) { $('bCopy').hidden=false; $('bCopy').textContent=`Continue ${String(cp.from||'a friend').slice(0,14)}'s park (day ${cp.day})`; }
   const swap=(o,q)=>{ if (sv) modal(q,el('p',{textContent:`You have a park on day ${sv.day}. Continuing will replace it.`}),el('div',{className:'opts'},el('button',{className:'main',textContent:'Yes, replace it',on(){ closeM(); host(o); }}),el('button',{textContent:'No, go back',on:closeM}))); else host(o); };
+  $('volMenu').replaceChildren(sliders());
   $('bPlay').onclick=()=>host(sv); $('bNew').onclick=()=>swap(null,'Start over?'); $('bCopy').onclick=()=>swap(cp,'Continue that park?'); $('bJoin').onclick=()=>join($('code').value); $('code').onkeydown=e=>{ if (e.key==='Enter') join($('code').value); };
   for (const [b,x] of [['bFr','pFr'],['bMe','pMe']]) $(b).onclick=()=>{ for (const y of ['pFr','pMe']) $(y).hidden=y!==x||!$(y).hidden; };
   $('file').onchange=async e=>{ const f=e.target.files[0]; e.target.value=''; if (!f||f.size>2e5) return; try { const o=JSON.parse(await f.text()); if (!okSave(o)) throw 0; swap(o,'Load this backup?'); } catch { say('That file is not a backup of this game.'); } }; $('bLoad').onclick=()=>$('file').click();
