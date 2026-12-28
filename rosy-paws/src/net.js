@@ -1,5 +1,5 @@
 /* --- red --- */
-const ABC='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', PRE='rosypaws-v6-', SELF=(()=>{ try { let t=sessionStorage.getItem('rp_tk'); if (!t) sessionStorage.setItem('rp_tk',t=Math.random().toString(36).slice(2,12)); return t; } catch { return Math.random().toString(36).slice(2,12); } })();
+const ABC='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', PRE='rosypaws-v7-', SELF=(()=>{ try { let t=sessionStorage.getItem('rp_tk'); if (!t) sessionStorage.setItem('rp_tk',t=Math.random().toString(36).slice(2,12)); return t; } catch { return Math.random().toString(36).slice(2,12); } })();
 const mkCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(5)),b=>ABC[b%32]).join('');
 const local=/^(localhost|127\.0\.0\.1)$/.test(location.hostname), srv=local&&new URLSearchParams(location.search).get('srv');
 const peerOpts=()=>srv?{host:'127.0.0.1',port:+srv,path:'/',secure:false,config:{iceServers:[]}}:{};
