@@ -58,11 +58,11 @@ function decoMsg(S,id,m) {
 const charm = S => Math.min(.25,.012*new Set(S.deco.filter(e=>e.at==='shop'&&!e.o).map(e=>e.k)).size);
 function loadDeco(S,save) {
   const area=a=>a==='shop'||Object.hasOwn(S.homes,a);
-  if (save.homes&&typeof save.homes==='object') for (const k in save.homes) if (Object.hasOwn(HOME,k)) { const q=save.homes[k], h=S.homes[k]={bowl:num(q.bowl)?clamp(q.bowl,0,100):80,hogs:[]}; for (const c of (Array.isArray(q.hogs)?q.hogs:[]).slice(0,HOME[k].cap)) if (c&&BREED[c.b]&&num(c.h)&&num(c.c)&&num(c.l)) { const a=addCat(S,c.b,...homeSpot(k),c); S.cats.pop(); a.hm=k; h.hogs.push(a); } }
+  if (save.homes&&typeof save.homes==='object') for (const k in save.homes) if (Object.hasOwn(HOME,k)) { const q=save.homes[k], h=S.homes[k]={bowl:num(q.bowl)?clamp(q.bowl,0,100):80,hogs:[]}; for (const c of (Array.isArray(q.hogs)?q.hogs:[]).slice(0,HOME[k].cap)) if (c&&BREED[c.b]&&num(c.h)&&num(c.c)&&num(c.l)) { const a=addCat(S,c.b,...homeSpot(k),c); S.cats.pop(); cloLoad(a,c); a.hm=k; h.hogs.push(a); } }
   if (Array.isArray(save.deco)) S.deco=save.deco.filter(e=>e&&Object.hasOwn(DECO,e.k)&&num(e.x)&&num(e.z)).slice(0,150).map(e=>({i:nid++,k:e.k,x:e.x,z:e.z,r:(e.r|0)&3,at:area(e.at)?e.at:'',o:e.o?1:undefined}));
   if (save.lay&&typeof save.lay==='object') for (const k in FIXT) if (Array.isArray(save.lay[k])&&save.lay[k].every(num)) S.lay[k]=save.lay[k].slice(0,2);
 }
-const saveDeco = S => ({deco:S.deco.map(e=>({k:e.k,x:e.x,z:e.z,r:e.r,at:e.at,o:e.o})),lay:S.lay,homes:Object.fromEntries(Object.entries(S.homes).map(([k,h])=>[k,{bowl:h.bowl|0,hogs:h.hogs.map(c=>({n:c.n,b:c.b,h:c.h|0,c:c.c|0,l:c.l|0,q:c.q}))}]))});
+const saveDeco = S => ({deco:S.deco.map(e=>({k:e.k,x:e.x,z:e.z,r:e.r,at:e.at,o:e.o})),lay:S.lay,homes:Object.fromEntries(Object.entries(S.homes).map(([k,h])=>[k,{bowl:h.bowl|0,hogs:h.hogs.map(c=>({n:c.n,b:c.b,h:c.h|0,c:c.c|0,l:c.l|0,q:c.q,...cloOf(c)}))}]))});
 function homeSpot(k) { const o=HOME[k]; for (let n=0;n<12;n++) { const x=(o.x+rnd(-.4,.4)*o.w)*K, z=(o.z+rnd(-.38,.36)*o.d)*K; if (!blocked(x,z,.25)) return [x,z]; } return [o.x*K,(o.z+.6)*K]; }
 /* los que viven en casa: pasean, duermen, hacen lo suyo y comen de su plato */
 function stepHomes(S,dt,wear) {
