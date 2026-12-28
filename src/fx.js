@@ -34,7 +34,7 @@ function fxInit() {
 const fxM=new T3.Matrix4(), fxQ=new T3.Quaternion(), fxC=new T3.Color();
 function stepFx(S,t,dt) {
   const L=FX2, k=S.evt?S.evt.k:''; if (!L.m) fxInit(); for (const e of ['rain','snow','stars','rainbow','music']) L.w[e]=(L.w[e]||0)+((k===e?1:0)-(L.w[e]||0))*(1-Math.exp(-dt*1.6));
-  HEMI.color.set('#fff6e8'); for (const e in FXMEAN) { const w=L.w[e], q=FXMEAN[e]; if (w<.01) continue; SUN.intensity*=1+(q.sun-1)*w; HEMI.intensity*=1+(q.hemi-1)*w; HEMI.color.lerp(fxC.set(q.tint),w*.85); SC.background.lerp(fxC.set(q.sky),w); }
+  HEMI.color.set('#fbf6f0'); for (const e in FXMEAN) { const w=L.w[e], q=FXMEAN[e]; if (w<.01) continue; SUN.intensity*=1+(q.sun-1)*w; HEMI.intensity*=1+(q.hemi-1)*w; HEMI.color.lerp(fxC.set(q.tint),w*.85); SC.background.lerp(fxC.set(q.sky),w); }
   if (L.w.music>.02) { HEMI.color.lerp(fxC.setHSL((t*.28)%1,.75,.68),L.w.music*.55); if (every(dt,6*L.w.music)) drop(cam.x+rnd(-5,5),rnd(.4,1.4),cam.z+rnd(-4,3),pick(RAIN),rnd(-.5,.5),2.6,0,.09,1.2); }
   if (L.w.stars>.3&&every(dt,9)) drop(cam.x+rnd(-6,6),rnd(.3,1.6),cam.z+rnd(-5,4),pick(['#ffe98a','#ffffff','#bfe0ff']),rnd(-.4,.4),1.3,rnd(-.4,.4),.045,1.1);
   /* gotas y copos: caen alrededor de la cámara; si estás dentro de la tienda se quedan arriba, en el techo */

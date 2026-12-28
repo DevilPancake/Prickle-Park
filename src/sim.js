@@ -127,7 +127,7 @@ const TUB = {x:-1, z:-6.1}, FEED = {x:-8.1, z:-3.2}, REG = {x:-3.5, z:3.1}, PC =
 const BASE = [
   [-6.2, -6.2, 1.8, .7]
 ];
-const ZOBST = {art:[[-15,1.5,3,.4]], dance:[[-18.6,1.35,1.9,.6]], kitchen:[[-22.5,-5.3,2.6,.7]], beach:[[-23.75,1.2,.45,.45]], garden:[[-11.4,2.35,2.5,.6],[-11.4,4.1,2.5,.6]]};
+const ZOBST = {art:[[-15,1.5,3,.4]], dance:[[-18.6,1.32,3.3,.6]], kitchen:[[-22.5,-5.3,2.6,.7]], beach:[[-23.72,1.25,.5,.5]], garden:[[-11.4,2.35,2.5,.6],[-11.4,4.1,2.5,.6]]};
 let OBST = BASE;
 /* --- ciudad: del otro lado de la calle. Edificios [x,z,ancho,fondo,alto,color,techo,nombre] --- */
 const CITY = {x:26, z:55, park:{x:0,z:30,w:20,d:17}, pond:{x:-4.6,z:32.6,a:3,b:2}, fount:{x:0,z:26.6},
@@ -138,10 +138,10 @@ const WSPOT = [[-6.5,25],[5.5,30],[1,35],[-7.4,36],[7,34.6],[13,29.4],[-13,29.4]
 const walls = (x,z,w,d,dx) => [[x,z-d/2,w,.3],[x-w/2,z,.3,d],[x+w/2,z,.3,d],[(x-w/2+dx-.9)/2,z+d/2,dx-.9-x+w/2,.3],[(x+w/2+dx+.9)/2,z+d/2,x+w/2-dx-.9,.3]];
 const shopDoor = b => b[0]+b[2]*.25;
 Object.assign(CITY,{ benches:[[-3,24.4],[3,24.4],[-3,31],[3.4,28],[-18,28.6],[18,28.6]], lamps:[[-8.9,20.9],[8.9,20.9],[-1.9,33.6],[1.9,24],[-24.6,28.9],[24.6,28.9]], cars:[[-19,12],[16,12],[-9,17.2]] });
-BASE.push(...CITY.shops.flatMap(b=>[...walls(b[0],b[1],b[2],b[3],shopDoor(b)),[b[0]-.8,b[1]-1,3,.7]]),...CITY.houses.flatMap(b=>[...walls(b[0],b[1],b[2],b[3],b[0]),[b[0]-1.8,b[1]-1.1,1.1,1.8],[b[0]+1.75,b[1]-1.4,1.1,.9]]),
+BASE.push(...CITY.shops.flatMap(b=>[...walls(b[0],b[1],b[2],b[3],shopDoor(b)),[b[0]-.8,b[1]-1,3.12,.84],[b[0],b[1]-b[3]/2+.34,b[2]-1,.4]]),...CITY.houses.flatMap(b=>[...walls(b[0],b[1],b[2],b[3],b[0]),[b[0]-1.8,b[1]-1.1,1.1,1.8],[b[0]+1.75,b[1]-1.4,1.1,.9]]),
   [-17.75,23.7,.95,5.2],[17.75,23.7,.95,5.2],
   ...CITY.shops.map((b,i)=>i===0?[b[0]+2.4,b[1]-2,.6,.6]:i===1?[b[0]-2.45,b[1]+.9,.5,.45]:i===2?[b[0]-2.15,b[1]+1.2,.8,.8]:[b[0]-2.3,b[1]+1.1,.95,.85]),...CITY.houses.map(b=>[b[0]+b[2]/2-.6,b[1]+.6,.4,.75]),
-  ...CITY.benches.map(b=>[b[0],b[1],1.5,.55]),...CITY.lamps.map(b=>[b[0],b[1],.2,.2]),...CITY.cars.map(b=>[b[0],b[1],2.3,1.05]),[5.1,35,.2,.8],[7.3,35,.2,.8],[-10.6,9.7,.35,.35],[10.6,9.7,.35,.35],...CITY.trees.map(t=>[t[0],t[1],.7,.7]),[CITY.pond.x,CITY.pond.z,5.2,3.2],[CITY.fount.x,CITY.fount.z,2.3,2.3],[6.4,31.2,2.6,.8]);
+  ...CITY.benches.map(b=>[b[0],b[1],1.5,.55]),...CITY.lamps.map(b=>[b[0],b[1],.2,.2]),...CITY.cars.map(b=>[b[0],b[1],2.3,1.05]),[5.1,35,.2,.8],[7.3,35,.2,.8],[-10.6,9.7,.35,.35],[10.6,9.7,.35,.35],...[[-5.2,.5],[1.1,.5],[8.75,.5],[-8.3,1.2],[12.9,1.2],[-13.4,.5],[16.6,.5],[-17,1.2],[20.6,.5]].map(([x,w])=>[x,9.95,w,.5]),...CITY.trees.map(t=>[t[0],t[1],.7,.7]),[CITY.pond.x,CITY.pond.z,5.2,3.2],[CITY.fount.x,CITY.fount.z,2.3,2.3],[6.4,31.2,2.6,.8]);
 const inBox = (b,x,z) => Math.abs(x-b[0])<b[2]/2 && Math.abs(z-b[1])<b[3]/2;
 const counterOf = i => { const b=CITY.shops[i]; return {x:b[0]-.8*K,z:b[1]-.1*K}; }, homeOf = i => { const b=CITY.houses[i]; return {x:b[0],z:b[1]-.65*K}; };
 const outside = z => z > 7*K+.2;
@@ -179,6 +179,17 @@ function collide(x, z, r) {
   if (blocked(x,z,r)) for (let d=.12;d<4;d+=.12) for (let i=0;i<16;i++) { const X=x+Math.cos(i*.3927)*d, Z=z+Math.sin(i*.3927)*d; if (!blocked(X,Z,r)) return [X,Z]; }
   return [x, z];
 }
+/* cosas chicas que solo frenan al jugador (los erizos juegan entre ellas): carteles, arcos, baldes, platos... */
+
+function bump(S,x,z,r,s) {
+  const L=[], add=(a,b,w,d)=>L.push([a,b,w*K,d*K]), sale=forSale(S.own);
+  for (const k of sale) { const o=ZONES[k]; add(o.x,o.z-(k==='track'?1.1:.4)*K,1.5,.16); }
+  for (const k in LAND) if (!(S.lm&&S.lm[k])) add(LAND[k].x,LAND[k].z,1.5,.16);
+  const Z=(k,...q)=>{ if (S.own[k]) for (const [a,b,w,d] of q) add(ZONES[k].x+a*K,ZONES[k].z+b*K,w,d); };
+  Z('soccer',[0,-2.3,1.5,.2],[0,2.3,1.5,.2]); Z('art',[0,1.95,2.3,.25]); Z('kitchen',[-1.1,1.55,.5,.5],[0,1.55,.5,.5],[1.1,1.55,.5,.5]); Z('beach',[-.8,1.5,.12,.12],[-.1,1.72,.55,.42],[-.35,-1.6,.6,.35]); Z('moon',[1.15,-1.85,.5,.5]);
+  for (const [ox,oz,w,d] of L) { const hx=w/2+r, hz=d/2+r, dx=x-ox, dz=z-oz; if (Math.abs(dx)>=hx||Math.abs(dz)>=hz) continue; let X=x, Q=z; if (hx-Math.abs(dx)<hz-Math.abs(dz)) { X=ox+Math.sign(dx||1)*hx; Q+=Math.sign(dz||1)*s*.8; } else { Q=oz+Math.sign(dz||1)*hz; X+=Math.sign(dx||1)*s*.8; } if (!blocked(X,Q,r-.02)) { x=X; z=Q; } }
+  return [x,z];
+}
 function blocked(x, z, r) {
   if (z < 7*K ? x < WEST+r-1e-6 || x > 9*K-r+1e-6 || z < -7*K+r-1e-6 : Math.abs(x) > CITY.x-r+1e-6 || z > CITY.z-r+1e-6) return true;
   for (const [ox,oz,w,d] of OBST) if (Math.abs(x-ox) < w/2+r-1e-5 && Math.abs(z-oz) < d/2+r-1e-5) return true; return false;
@@ -197,20 +208,33 @@ function syncWorld(S) {
   const k=K+Object.keys(S.own).sort().join()+'|'+Object.keys(S.lm||{})+JSON.stringify([S.lay,S.homes&&Object.keys(S.homes),S.deco&&S.deco.map(e=>DECO[e.k].f?0:[e.x,e.z,e.r,e.at,e.k])]); if (k===worldKey) return; worldKey=k;
   for (const k in FIXT) { const q=S.lay&&S.lay[k]||[FIXT[k].x,FIXT[k].z], o=fixO(k); o.x=q[0]*K; o.z=q[1]*K; }
   const more=[]; for (const k in FIXT) { const o=fixO(k), f=FIXT[k]; more.push([o.x,o.z,(f.w-.1)*K,(f.d-.05)*K]); } for (const e of S.deco||[]) if (e.at&&!DECO[e.k].f) { const [w,d]=dims(DECO[e.k],e.r); more.push([e.x*K,e.z*K,(w-.08)*K,(d-.08)*K]); }
-  for (const k in HOME) { const o=HOME[k]; for (const b of walls(o.x,o.z,o.w,o.d,o.x)) more.push(b.map(v=>v*K)); if (S.homes&&S.homes[k]) { const b=bowlOf(k); more.push([b.x,b.z,.75,.4]); } else more.push([o.x*K,(o.z+o.d/2)*K,1.9*K,.3*K]); }
+  for (const k in HOME) { const o=HOME[k]; for (const b of walls(o.x,o.z,o.w,o.d,o.x)) more.push(b.map(v=>v*K)); if (S.homes&&S.homes[k]) { const b=bowlOf(k); more.push([b.x,b.z,.75,.4]); } else more.push([o.x*K,(o.z+o.d/2)*K,1.9*K,.3*K],[(o.x+1.95)*K,(o.z+o.d/2+.9)*K,1.9*K,.16*K]); if (k==='castle') for (const s of [-1,1]) more.push([(o.x+s*o.w/2)*K,(o.z+o.d/2-.2)*K,1.9*K,1.9*K]); }
   OWN=S.own; WEST=[-9,-13.1,-16.7,-20.7,-24.6][openCols(OWN)]*K; OBST=[...BASE,...more,[(4.6*K-CITY.x)/2,7*K,4.6*K+CITY.x,.3],[(6.4*K+CITY.x)/2,7*K,CITY.x-6.4*K,.3]]; for (const k in S.lm||{}) { const o=LAND[k]; OBST.push([o.x,o.z,o.w,o.d]); } for (const z in OWN) OBST.push(...(ZOBST[z]||[])); buildGrid();
 }
 const rugSpot = () => [rnd(-8.2,-3.2)*K, rnd(-5.1,-1.2)*K];
 const favOf = a => BREED[a.b].z, loveCap = (S,a) => S.own[favOf(a)] ? 100 : 70;   /* sin su zona favorita no llega a ser del todo feliz */
 const cell = (x,z) => clamp(Math.floor((z-GZ)/CS),0,GH-1)*GW + clamp(Math.floor((x-GX)/CS),0,GW-1);
+/* ¿el tramo recto pasa sin rozar nada? cuenta exacta contra cada obstáculo; si un extremo ya está pegado a uno, solo cuenta el cuerpo del obstáculo */
 function clear(ax,az,bx,bz) {
-  const n = Math.ceil(dist(ax,az,bx,bz)/.2);
-  for (let k=1;k<n;k++) if (grid[cell(ax+(bx-ax)*k/n, az+(bz-az)*k/n)]) return false;
+  const vx=bx-ax, vz=bz-az, x0=Math.min(ax,bx)-.3, x1=Math.max(ax,bx)+.3, z0=Math.min(az,bz)-.3, z1=Math.max(az,bz)+.3;
+  for (const [ox,oz,w,d] of OBST) {
+    let hx=w/2+.29, hz=d/2+.29; if (ox+w/2<x0||ox-w/2>x1||oz+d/2<z0||oz-d/2>z1) continue;
+    if (Math.abs(ax-ox)<hx&&Math.abs(az-oz)<hz || Math.abs(bx-ox)<hx&&Math.abs(bz-oz)<hz) { hx=w/2-.02; hz=d/2-.02; }
+    let t0=0, t1=1;
+    for (const [a,v,h] of [[ax-ox,vx,hx],[az-oz,vz,hz]]) { if (Math.abs(v)<1e-9) { if (Math.abs(a)>=h) t1=-1; continue; } const p=(-h-a)/v, q=(h-a)/v; t0=Math.max(t0,Math.min(p,q)); t1=Math.min(t1,Math.max(p,q)); }
+    if (t0<t1) return false;
+  }
   return true;
 }
-function route(ax,az,bx,bz) {
+/* casilla libre desde la que se llega en línea recta a un punto pegado a algo */
+function nearCell(x,z) {
+  const c=cell(x,z); if (!grid[c]) return c; const ci=c%GW, cj=c/GW|0; let best=c, bd=9;
+  for (let j=Math.max(0,cj-2);j<=Math.min(GH-1,cj+2);j++) for (let i=Math.max(0,ci-2);i<=Math.min(GW-1,ci+2);i++) { const n=j*GW+i; if (grid[n]) continue; const X=GX+(i+.5)*CS, Z=GZ+(j+.5)*CS, d=dist(x,z,X,Z); if (d<bd&&clear(x,z,X,Z)) { bd=d; best=n; } }
+  return best;
+}
+function route(ax,az,bx,bz,near) {
   if (clear(ax,az,bx,bz)) return [[bx,bz]];
-  const s=cell(ax,az), g=cell(bx,bz), prev=new Int32Array(GW*GH).fill(-1), q=[g]; prev[g]=g;
+  const s=nearCell(ax,az), g=nearCell(bx,bz), prev=new Int32Array(GW*GH).fill(-1), q=[g]; prev[g]=g;
   for (let h=0;h<q.length && prev[s]<0;h++) {
     const c=q[h], ci=c%GW, cj=c/GW|0;
     for (const [di,dj] of [[1,0],[-1,0],[0,1],[0,-1],[1,1],[1,-1],[-1,1],[-1,-1]]) {
@@ -220,8 +244,12 @@ function route(ax,az,bx,bz) {
       prev[n]=c; q.push(n);
     }
   }
-  if (prev[s]<0) return [[bx,bz]];
-  const pts=[]; let c=s;
+  if (prev[s]<0) { if (!near) return [[bx,bz]];
+    /* tocó un sitio encerrado: camina hasta lo más cerca que se pueda */
+    const seen=new Uint8Array(GW*GH), Q=[s]; seen[s]=1; let best=s, bd=1e9;
+    for (let h=0;h<Q.length;h++) { const c=Q[h], ci=c%GW, cj=c/GW|0, d=dist(GX+(ci+.5)*CS,GZ+(cj+.5)*CS,bx,bz); if (d<bd) { bd=d; best=c; } for (const [i,j] of [[ci+1,cj],[ci-1,cj],[ci,cj+1],[ci,cj-1]]) { const n=j*GW+i; if (i<0||j<0||i>=GW||j>=GH||seen[n]||grid[n]) continue; seen[n]=1; Q.push(n); } }
+    return route(ax,az,GX+(best%GW+.5)*CS,GZ+((best/GW|0)+.5)*CS); }
+  const pts=[[GX+(s%GW+.5)*CS, GZ+((s/GW|0)+.5)*CS]]; let c=s;
   while (c!==g) { c=prev[c]; pts.push([GX+(c%GW+.5)*CS, GZ+((c/GW|0)+.5)*CS]); }
   pts.push([bx,bz]);
   const out=[]; let x=ax, z=az, k=0;

@@ -260,7 +260,7 @@ function ground(e) { ray.setFromCamera({x:e.clientX/innerWidth*2-1,y:1-e.clientY
 /* tocar una cosa: camina hasta ella y la usa al llegar */
 function tapAt(x,z) {
   { const p=S.players[myId]; if (p.act&&p.ak!=='stock') { const q=actSpot(S,p)||me; if (dist(x,z,me.x,me.z)<1.9||dist(x,z,q.x,q.z)<1.6) return; send({t:'stop'}); me.quit=1; } }   /* tocar otra vez lo mismo no cancela */
-  if (shutIn(x,z)) { x=DOOR.x; z=5.6*K; me.path=route(me.x,me.z,x,z); me.auto=false; me.go=[x,z]; return; }
+  if (shutIn(x,z)) { x=DOOR.x; z=5.6*K; me.path=route(me.x,me.z,x,z,1); me.auto=false; me.go=[x,z]; return; }
   const L=[]; const add=(x0,z0,rad,gx,gz)=>{ const d=dist(x,z,x0,z0); if (d<rad) L.push([d,gx,gz]); };
   for (const b of S.boxes) if (!b.by) add(b.x,b.z,1,b.x,b.z); for (const a of S.cats) if (!a.by&&a.m!=='adopt'&&a.m!=='bath') add(a.x,a.z-(a.top?1:0),1.1,a.x,a.z); for (const m of S.mess) add(m.x,m.z,.7,m.x,m.z);
   for (const k in PROD) add(PROD[k].x,PROD[k].z+.1,1.6,PROD[k].x,PROD[k].z+.95); add(REG.x,REG.z,1.6,REG.x,REG.z-1.05); add(PC.x,PC.z,1.3,PC.x+1.05,PC.z); add(BOOK.x,BOOK.z-.2,1.1,BOOK.x,BOOK.z-.85*K); add(TUB.x,TUB.z,1.3,TUB.x,TUB.z+1.1); add(FEED.x,FEED.z,.9,FEED.x+.65,FEED.z); add(SIGN.x,SIGN.z-.8,1.2,SIGN.x,SIGN.z-.5);
@@ -270,7 +270,7 @@ function tapAt(x,z) {
   for (const k in HOME) { const o=HOME[k], own=S.homes[k], b=bowlOf(k), d=doorOf(k); if (own&&homeAt(me.x,me.z)===k) { add(b.x,b.z,.9,b.x,b.z+.6); for (const a of own.hogs) add(a.x,a.z,1,a.x,a.z); } else if (!own) add(d.x,d.z-.6,2.4,d.x,d.z); else add(d.x,d.z-.6,1.6,d.x,(o.z+o.d/2-1)*K); }
   CITY.shops.forEach((b,i)=>{ const c=counterOf(i); add(b[0],b[1]-.6,2.5,c.x,c.z); }); CITY.houses.forEach((b,i)=>{ const c=homeOf(i); add(b[0],b[1]-.6,2.1,c.x,c.z); });
   if (ob) add(ob.x,ob.z,1.3,ob.x,ob.z);
-  L.sort((a,b)=>a[0]-b[0]); const g=L[0]?[L[0][1],L[0][2]]:collide(x,z,.3); me.path=route(me.x,me.z,...g); me.auto=!!L[0]; me.go=g; burst(g[0],.1,g[1],['#ffffff'],5,1.2,.07);
+  L.sort((a,b)=>a[0]-b[0]); const g=L[0]?[L[0][1],L[0][2]]:collide(x,z,.3); me.path=route(me.x,me.z,...g,1); me.auto=!!L[0]; me.go=g; burst(g[0],.1,g[1],['#ffffff'],5,1.2,.07);
 }
 { const cv=$('cv'), st=$('stick'), kn=st.firstElementChild;
   cv.onpointerdown=e=>{ if (!playing()||ptr) return; e.preventDefault(); document.activeElement?.blur(); cv.setPointerCapture(e.pointerId); ptr={id:e.pointerId,x:e.clientX,y:e.clientY,t:performance.now(),m:e.pointerType==='mouse',drag:false,e}; };
@@ -520,11 +520,12 @@ function enter() { monWas=null; stayOn();
   for (const i in ents) { SC.remove(ents[i].o); delete ents[i]; }
   if (!store.get('seen2')) { store.set('seen2',1); help(); }
 }
-const cam=V(0,0,0); let W=0,H=0,tp=performance.now(), slow=0, pr=Math.min(devicePixelRatio||1,isTouch?1.6:2);
+const cam=V(0,0,0); let lowS=false, W=0,H=0,tp=performance.now(), slow=0, pr=Math.min(devicePixelRatio||1,isTouch?1.6:2);
 function size() { if (W===innerWidth&&H===innerHeight) return; W=innerWidth; H=innerHeight; R.setPixelRatio(pr); R.setSize(W,H,false); CAM.aspect=W/H; CAM.updateProjectionMatrix(); }
 function frame(now) {
   requestAnimationFrame(frame); const dt=Math.min(.1,(now-tp)/1000), t=now/1000; tp=now; size();
-  if (dt>.034) slow++; else slow=Math.max(0,slow-.5); if (slow>90&&pr>.8) { slow=0; pr=Math.max(.8,pr*.75); W=0; if (pr<1) R.shadowMap.autoUpdate=(frame.n=(frame.n||0)+1)<2; }
+  if (dt>.034) slow++; else slow=Math.max(0,slow-.5); if (slow>90&&pr>.8) { slow=0; pr=Math.max(.8,pr*.75); W=0; if (!lowS&&(isTouch||pr<1.2)) { lowS=true; SUN.shadow.mapSize.set(1024,1024); SUN.shadow.map?.dispose(); SUN.shadow.map=null; R.shadowMap.autoUpdate=false; } }
+  if (lowS&&(frame.s=!frame.s)) R.shadowMap.needsUpdate=true;
   const D=role?S:demo; if (!D) return;
   if (role&&S.players[myId]) {
     let x=joy.x, z=joy.z; const pl=playing();
@@ -536,8 +537,10 @@ function frame(now) {
         if (!me.job) { me.job=1; me.push=0; } if (d<=.12||walk) { me.held=false; me.push=0; } else { me.push+=dt; if (me.push>(me.held?(A.ak==='serve'?.9:4.5):.3)) { me.quit=1; send({t:'stop'}); } }
         if (!me.quit) { x=z=d=0; walk=false; me.path=null; } } }
     me.cd=Math.max(0,me.cd-dt); me.dash=Math.max(0,me.dash-dt); let s=speedOf(S)*(me.dash>0?2:1)*dt; me.mv=0;
-    if (walk) { const near=me.auto&&dist(me.x,me.z,...me.go)<.25; if (d<=s||near) { me.path.shift(); if (near) me.path=[]; if (!me.path.length) { me.path=null; if (me.auto) { me.auto=false; act(); } } else me.mv=1; } else { const ox=me.x, oz=me.z; [me.x,me.z]=walkTo(me.x,me.z,x/d*s,z/d*s,.3); me.r=Math.atan2(x,z); me.mv=1; if (dist(ox,oz,me.x,me.z)<s*.15&&(me.stk=(me.stk||0)+1)>12) { me.stk=0; me.path=null; } } }
+    if (walk) { const near=me.auto&&dist(me.x,me.z,...me.go)<.25; if (d<=s||near) { me.path.shift(); if (near) me.path=[]; if (!me.path.length) { me.path=null; if (me.auto) { me.auto=false; act(); } } else me.mv=1; } else { const ox=me.x, oz=me.z; [me.x,me.z]=walkTo(me.x,me.z,x/d*s,z/d*s,.3); me.r=Math.atan2(x,z); me.mv=1; if (dist(ox,oz,me.x,me.z)<s*.15&&(me.stk=(me.stk||0)+1)>12) { me.stk=0; if (me.free>0) me.path=null; else me.free=1.5; } } }
     else if (d>.12) { s*=Math.min(1,d*1.15)/d; [me.x,me.z]=walkTo(me.x,me.z,x*s,z*s,.3); me.r=Math.atan2(x,z); me.mv=1; }
+    me.free=Math.max(0,(me.free||0)-dt);   /* si algo chico le corta el paso, lo deja pasar un momento: nunca queda pegado */
+    if (me.mv) { const ox=me.x, oz=me.z; if (!me.free) [me.x,me.z]=bump(S,ox,oz,.26,s); if (me.path&&dist(ox,oz,me.x,me.z)>s*.5&&(me.bk=(me.bk||0)+1)>20) { me.bk=0; me.free=1.5; } else if (!me.path) me.bk=0; }
     { const p=S.players[myId], q=p.act&&!me.mv&&actSpot(S,p); if (q) {   /* se pone de costado para que se vea lo que hace, y la cámara se acerca */
         if (p.ak==='wash'||p.ak==='clean'||p.ak==='pet') { const g=p.ak==='wash'?1.02:p.ak==='pet'?.74:.82; if (!me.side) me.side=p.ak==='wash'?-1:me.x>=q.x?1:-1; const c=1-Math.exp(-dt*9); [me.x,me.z]=walkTo(me.x,me.z,(q.x+me.side*g-me.x)*c,(q.z+(p.ak==='wash'?.22:-.2)-me.z)*c,.3); }
         me.r=angle(me.r,Math.atan2(q.x-me.x,q.z-me.z),1-Math.exp(-dt*12)); } else me.side=0;
@@ -571,4 +574,4 @@ try {
   initView($('cv')); thumbs(); shrinkWorld(.82); WG.scale.setScalar(K); demo=newGame(); demo.phase='demo'; demo.own={track:1}; for (const b of ['swimmer','skater','dj','astro','gardener']) { const a=addCat(demo,b,...rugSpot()); if (b==='skater'||b==='dj') a.m='race'; a._w=rnd(0,6); a._v=rnd(1.6,2.8); a._t=a.m==='race'?1e9:0; } addPlayer(demo,1,{n:'',c:0,h:0}); Object.assign(demo.players[1],{x:-5.6*K,z:.35*K,r:0}); demo.shelf={food:18,toy:16,can:14,bed:12,scratch:10}; demo.lvl=9;
   menu(); requestAnimationFrame(frame);
 } catch (e) { console.error(e); menu(); say('This browser could not start the 3D view. Try an updated Chrome, Edge or Safari.'); busy(true); }
-if (local) window.__m={startEvent,EVT,CLO,buddyM,pickBud,dress,FX2,lookKey,handle,makeHuman,customerLook,ROLES,spawn,CAM,T3,ents,HOME,DECO,FIXT,homeAt,doorOf,bowlOf,allCats,decoOn,decoOff,get DM(){return DM},get told(){return told},get VP(){return VP},speak,spoken,conns,again,get link(){return link},get peer(){return peer},ACT,ALL,SETS,TH,thQ,book,dexAdd,mCost,get NP(){return NP},throwIt,chat,here,LAND,CITY,K,counterOf,homeOf,step,RANK,addBox,collide,addCat,makeCat,get S(){return S},act,turbo,tapAt,saveNow,get ob(){return ob},get target(){return target},get me(){return me},set me(v){me=v},send,findTarget,sync,R};
+if (local) window.__m={T3,WG,SC,cityG,cityB,get OBST(){return OBST},blocked,walkTo,startEvent,EVT,CLO,buddyM,pickBud,dress,FX2,lookKey,handle,makeHuman,customerLook,ROLES,spawn,CAM,T3,ents,HOME,DECO,FIXT,homeAt,doorOf,bowlOf,allCats,decoOn,decoOff,get DM(){return DM},get told(){return told},get VP(){return VP},speak,spoken,conns,again,get link(){return link},get peer(){return peer},ACT,ALL,SETS,TH,thQ,book,dexAdd,mCost,get NP(){return NP},throwIt,chat,here,LAND,CITY,K,counterOf,homeOf,step,RANK,addBox,collide,addCat,makeCat,get S(){return S},act,turbo,tapAt,saveNow,get ob(){return ob},get target(){return target},get me(){return me},set me(v){me=v},send,findTarget,sync,R};
