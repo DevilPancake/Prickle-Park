@@ -161,7 +161,12 @@ h1,h2,h3,p{margin:0}[hidden]{display:none!important}
 #goal{position:absolute;left:calc(14px + env(safe-area-inset-left));top:calc(64px + env(safe-area-inset-top));display:flex;align-items:center;gap:6px;background:var(--hud);color:#fff;border-radius:12px;padding:3px 12px 3px 5px;font-size:14px;font-weight:700}#goal img{width:28px;height:28px}#goal b{color:var(--sun);font-variant-numeric:tabular-nums}#goal.ok{background:#2c7d3adb}#goal.ok b{color:#fff}
 #hud #bF{right:calc(118px + env(safe-area-inset-right));bottom:calc(92px + env(safe-area-inset-bottom));width:64px;height:64px;background:#d9661a;font-size:12px;z-index:0}#bF svg{width:28px;height:28px;display:block;margin:0 auto -2px}#hud #bF::before{display:none}
 .hn{display:grid;justify-items:center;gap:1px;line-height:1.1}.hn i{font-style:normal;font-weight:700;font-size:11.5px;color:#fff;text-shadow:0 0 3px #0c272d,0 1px 2px #0c272d,0 0 2px #0c272d}.hn .bub{margin-bottom:7px}
-.rar{font-weight:800;font-size:13px;border-radius:8px;padding:0 8px;box-shadow:0 0 0 2px #fff,0 2px 5px #0005}.rar.bby{background:#ff9dbd;color:#4a1428}.hn .pb{width:44px}.rar.hot{font-size:15px;animation:hot .9s infinite alternate ease-in-out}@keyframes hot{to{transform:scale(1.1)}}
+.rar{font-weight:800;font-size:13px;border-radius:8px;padding:0 8px;box-shadow:0 0 0 2px #fff,0 2px 5px #0005}#ver{font-size:12px;color:#8fa9ae;text-align:center}
+.it.my{border-color:#c9a9ec;background:#f8f2ff}.toast.dexT{display:flex;align-items:center;gap:8px;background:#fffdf2;color:var(--ink);text-align:left;padding:3px 16px 3px 6px;line-height:1.15;font-size:15px}.dexT img{width:52px;height:52px}.dexT b{display:block;color:var(--red)}
+.bkh{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;font-size:16px;font-weight:700;margin-bottom:10px}.bkh b{font-size:22px}.bkh .pb{width:100%;height:12px;margin:0;background:var(--sand)}
+.sets{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px;padding-bottom:4px;touch-action:pan-x}.sets button{flex:none;min-height:44px;padding:3px 13px;border-radius:12px;font-size:15px;line-height:1.05}.sets small{display:block;font-size:12px;opacity:.7}.sets .full{background:#d5efc9}.sets .on{background:var(--teal);color:#fff}
+.bc{position:relative;padding:4px 4px 9px;gap:3px;cursor:default}.bc>img:first-child{width:100%;max-width:112px;height:auto;aspect-ratio:1}.bc .bbi{position:absolute;right:3px;top:3px;width:42px!important;height:42px!important}.bc b{font-size:14px;line-height:1.1}.bc .rar{box-shadow:none}.bc img.miss,.bc.miss>img{filter:brightness(0);opacity:.2}.bc.miss b{color:var(--soft)}.bkp{margin-top:12px;font-size:14px;color:var(--soft)}
+.rar.bby{background:#ff9dbd;color:#4a1428}.hn .pb{width:44px}.rar.hot{font-size:15px;animation:hot .9s infinite alternate ease-in-out}@keyframes hot{to{transform:scale(1.1)}}
 .seg.dif{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.vol.dfr{grid-template-columns:58px minmax(0,1fr);margin-top:12px}.vol.dfr button{font-size:16px;min-height:42px}
 #menu .dif button{background:#ffffff1f;color:#fff;min-height:44px;border-radius:13px;font-size:16px;padding:4px}#menu .dif .on{background:var(--sun);color:var(--ink)}
 .who{display:flex;align-items:center;gap:14px;margin-bottom:12px}.who img{width:92px;height:92px;border-radius:18px;background:#d9f0f2;flex:none}.who p{font-size:20px;font-weight:700;line-height:1.25}
@@ -208,6 +213,7 @@ h1,h2,h3,p{margin:0}[hidden]{display:none!important}
       <div class="two"><button class="lk2" id="bLoad">Load backup</button><button class="lk2" id="bNew" hidden>Start over</button></div><input type="file" id="file" accept=".json,application/json" hidden>
     </div>
     <div id="msg" role="status"></div>
+    <small id="ver"></small>
   </div>
 </div>
 <div id="modal" class="ov" hidden></div>
