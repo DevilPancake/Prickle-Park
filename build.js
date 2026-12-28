@@ -1,0 +1,5 @@
+const fs=require('fs'),r=f=>fs.readFileSync(f,'utf8');
+const js=s=>s.replace(/<\/script/gi,'<\\/script').replace(/\/\/# sourceMappingURL.*$/gm,'');
+let h=r('src/index.tpl.html');
+for(const [k,f] of [['THREE','node_modules/three/build/three.min.js'],['PEER','node_modules/peerjs/dist/peerjs.min.js'],['SIM','src/sim.js'],['VIEW','src/view.js'],['APP','src/app.js']]) h=h.replace('/*'+k+'*/',()=>js(r(f)));
+const V=String(Date.now());h=h.replace("'/*BUILD*/'","'"+V+"'");fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/version.json',JSON.stringify({v:V}));fs.mkdirSync('dist',{recursive:true});fs.writeFileSync("dist/index.html",h);console.log((h.length/1024|0)+'KB');
