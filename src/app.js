@@ -51,7 +51,6 @@ function onEvents(L) {
     else if (e==='newcat') { const [n,q,bb]=v; if (bb) { meow(); burst(x,.5,z,['#ff9dbd','#ffffff'],20,3); toast('Hello, baby '+n+'!','big');  saveNow(); continue; } meow(); burst(x,.5,z,q>2?[RANK[q].c,'#ffffff','#ffcf3d']:CONF,14+q*7,3.4+q*.4); toast('Hello, '+n+'!'); if (q) { toast(RANK[q].n+(q>2?'!!':'!'),q>2?'big':'',q>2?3400:2400); $('toasts').lastChild.style.cssText=rankCss(q); if (q>2) {  [659,784,988,1318].forEach((f,i)=>tone(f,.28,'triangle',.11,null,i*.09)); } } saveNow(); }
     else if (e==='wild') { [784,988,1175,1568].forEach((f,i)=>tone(f,.2,'triangle',.09,null,i*.11)); toast((v===4?'An ':'A ')+RANK[v].n+' hedgehog is in the city!','big',4200); $('toasts').lastChild.style.cssText=rankCss(v);  }
     else if (e==='snatch') { meow(); burst(x,.8,z,[RANK[v[1]].c,'#ffffff','#ffcf3d'],26,4.4); [659,784,988,1318].forEach((f,i)=>tone(f,.24,'triangle',.11,null,i*.08)); toast('You caught '+v[0]+'! '+RANK[v[1]].n,'big',3000);  saveNow(); }
-    else if (e==='sold') { burst(x,1.2,z,['#ffcf3d','#fff6e2'],24,4); toast('The Collector bought '+v); saveNow(); }
     else if (e==='throw') { whoosh(); meow(); }
     else if (e==='land') { tone(170,.12,'sine',.2,90); burst(x,.1,z,['#ffffff','#e8d8c0'],7,1.6,.08); }
     else if (e==='aircatch') { [784,1046].forEach((f,i)=>tone(f,.15,'triangle',.11,null,i*.07)); burst(x,1,z,CONF,14,3); toast('Nice catch, '+v+'!'); }
@@ -210,7 +209,7 @@ try { const w=new Worker(URL.createObjectURL(new Blob(['setInterval(()=>postMess
 /* --- voz guía: grabada, natural. Solo avisa una tarea pendiente, y una sola vez cada una --- */
 const synth=window.speechSynthesis; let voiceOn=store.get('voiceEn')!==false, VP=null, vpState=0, vSrc=null, vNext='', vCand='', vCandAt=0; const told=new Set(), clips={};
 async function loadVoice() {
-  if (vpState) return; vpState=1; try { if (!/^http/.test(location.protocol)) throw 0; const b=await (await fetch('voice.bin?v=1')).arrayBuffer(), n=new DataView(b).getUint32(0,true); VP={i:JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n))),b,o:4+n}; vpState=2; } catch { vpState=3; }
+  if (vpState) return; vpState=1; try { if (!/^http/.test(location.protocol)) throw 0; const b=await (await fetch('voice.bin?v=2')).arrayBuffer(), n=new DataView(b).getUint32(0,true); VP={i:JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n))),b,o:4+n}; vpState=2; } catch { vpState=3; }
 }
 /* un nombre que no está grabado se dice de forma general */
 const spoken=t=>!VP||VP.i[t]?t:t.replace(/^Baby .+ needs a cuddle!$/,'Your baby needs a cuddle!').replace(/^Take .+ to the shop!$/,'Take your hedgehog to the shop!').replace(/^.+ (is running away! Catch it!|is being naughty! Catch it!|needs a bath\.)$/,'Your hedgehog $1');
@@ -258,7 +257,7 @@ function tapAt(x,z) {
   for (const b of S.boxes) if (!b.by) add(b.x,b.z,1,b.x,b.z); for (const a of S.cats) if (!a.by&&a.m!=='adopt'&&a.m!=='bath') add(a.x,a.z-(a.top?1:0),1.1,a.x,a.z); for (const m of S.mess) add(m.x,m.z,.7,m.x,m.z);
   for (const k in PROD) add(PROD[k].x,PROD[k].z+.1,1.6,PROD[k].x,PROD[k].z+.95); add(REG.x,REG.z,1.6,REG.x,REG.z-1.05); add(PC.x,PC.z,1.3,PC.x+1.05,PC.z); add(BOOK.x,BOOK.z-.2,1.1,BOOK.x,BOOK.z-.85*K); add(TUB.x,TUB.z,1.3,TUB.x,TUB.z+1.1); add(FEED.x,FEED.z,.9,FEED.x+.65,FEED.z); add(SIGN.x,SIGN.z-.8,1.2,SIGN.x,SIGN.z-.5);
   for (const q of forSale(S.own)) add(ZONES[q].x,ZONES[q].z-.6,1.2,ZONES[q].x,ZONES[q].z+.7);
-  for (const w of S.wild||[]) add(w.x,w.z,1.1,w.x,w.z); add(CITY.coll.x,CITY.coll.z-.4,1.4,CITY.coll.x,CITY.coll.z+1);
+  for (const w of S.wild||[]) add(w.x,w.z,1.1,w.x,w.z);
   for (const n of NP) if (talkable(n)) { const q=n.o.position; add(q.x,q.z-.3,.8,q.x,q.z+.7); }
   for (const k in HOME) { const o=HOME[k], own=S.homes[k], b=bowlOf(k), d=doorOf(k); if (own&&homeAt(me.x,me.z)===k) { add(b.x,b.z,.9,b.x,b.z+.6); for (const a of own.hogs) add(a.x,a.z,1,a.x,a.z); } else if (!own) add(d.x,d.z-.6,2.4,d.x,d.z); else add(d.x,d.z-.6,1.6,d.x,(o.z+o.d/2-1)*K); }
   CITY.shops.forEach((b,i)=>{ const c=counterOf(i); add(b[0],b[1]-.6,2.5,c.x,c.z); }); CITY.houses.forEach((b,i)=>{ const c=homeOf(i); add(b[0],b[1]-.6,2.1,c.x,c.z); });
@@ -334,8 +333,8 @@ function askHome(i) {
   modal(n,who(TH['home:'+i],t),el('div',{className:'reqs'},el('img',{src:TH['cat:'+q.b],alt:''}),el('div',{},el('b',{textContent:BREED[q.b].n}),el('span',{className:'tag',textContent:RANK[q.q].n+(q.q?' or better':''),style:rankCss(q.q)}),el('span',{className:'pay'},el('img',{src:TH.coin,alt:''}),soles(q.pay)),el('small',{textContent:q.d>1?'You have '+q.d+' days':'Last day!'}))),el('p',{textContent:'Pick up the hedgehog in your park and carry it here.'}),el('button',{className:'main',textContent:'I will bring it!',style:'width:100%;margin-top:14px',on:closeM}));
 }
 /* conversar: dice lo que quiere y hay que ofrecerle lo correcto para convencerlo */
-const WISH={food:['I am so hungry!','I want a little snack!'],toy:['I want to play outside!','My friends and I need a game!'],can:['I am very thirsty!','It is so hot today!'],bed:['I need to protect my head!','I want to ride safely!'],scratch:['I want to go really fast!','I want to roll down the hill!'],cat:['I feel a little lonely.','I would love a tiny friend!']};
-const OFFER={food:'We have cookies!',toy:'We have balls!',can:'We have juice!',bed:'We have helmets!',scratch:'We have skateboards!',cat:'Adopt a hedgehog!'};
+const WISH={food:['My hedgehog is so hungry!','My hedgehog ate all its food!'],toy:['My hedgehog wants to run!','My hedgehog needs exercise!'],can:['My hedgehog is very thirsty!','It is so hot for my hedgehog!'],bed:['My hedgehog is very sleepy!','My hedgehog sleeps on the floor!'],scratch:['My hedgehog wants a place to hide!','My hedgehog needs a little home!'],cat:['I feel a little lonely.','I would love a tiny friend!']};
+const OFFER={food:'We have food bags!',toy:'We have running wheels!',can:'We have water bottles!',bed:'We have cozy beds!',scratch:'We have play houses!',cat:'Adopt a hedgehog!'};
 /* libro de colección */
 let bookSet=0;
 function book() { const n=dexN(S.dex); shopOpen=true; drawFn=drawBook; drawBook();  }
@@ -540,4 +539,4 @@ try {
   initView($('cv')); thumbs(); shrinkWorld(.82); WG.scale.setScalar(K); demo=newGame(); demo.phase='demo'; demo.own={track:1}; for (const b of ['swimmer','skater','dj','astro','gardener']) { const a=addCat(demo,b,...rugSpot()); if (b==='skater'||b==='dj') a.m='race'; a._w=rnd(0,6); a._v=rnd(1.6,2.8); a._t=a.m==='race'?1e9:0; } addPlayer(demo,1,{n:'',c:0,h:0}); Object.assign(demo.players[1],{x:-5.6*K,z:.35*K,r:0}); demo.shelf={food:18,toy:16,can:14,bed:12,scratch:10}; demo.lvl=9;
   menu(); requestAnimationFrame(frame);
 } catch (e) { console.error(e); menu(); say('This browser could not start the 3D view. Try an updated Chrome, Edge or Safari.'); busy(true); }
-if (local) window.__m={handle,CAM,T3,ents,HOME,DECO,FIXT,homeAt,doorOf,bowlOf,allCats,decoOn,decoOff,get DM(){return DM},get told(){return told},get VP(){return VP},speak,spoken,conns,again,get link(){return link},get peer(){return peer},ACT,ALL,SETS,TH,thQ,book,dexAdd,mCost,get NP(){return NP},throwIt,chat,here,LAND,CITY,K,counterOf,homeOf,step,RANK,addBox,collide,addCat,makeCat,get S(){return S},act,turbo,tapAt,saveNow,get ob(){return ob},get target(){return target},get me(){return me},set me(v){me=v},send,findTarget,sync,R};
+if (local) window.__m={handle,makeHuman,customerLook,ROLES,spawn,CAM,T3,ents,HOME,DECO,FIXT,homeAt,doorOf,bowlOf,allCats,decoOn,decoOff,get DM(){return DM},get told(){return told},get VP(){return VP},speak,spoken,conns,again,get link(){return link},get peer(){return peer},ACT,ALL,SETS,TH,thQ,book,dexAdd,mCost,get NP(){return NP},throwIt,chat,here,LAND,CITY,K,counterOf,homeOf,step,RANK,addBox,collide,addCat,makeCat,get S(){return S},act,turbo,tapAt,saveNow,get ob(){return ob},get target(){return target},get me(){return me},set me(v){me=v},send,findTarget,sync,R};

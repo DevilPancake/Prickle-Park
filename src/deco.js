@@ -8,7 +8,7 @@ const DECO = {
   rstar:{n:'Star Rug',c:35,w:1.8,d:1.8,g:'Rugs',l:1,f:1}, rround:{n:'Round Rug',c:30,w:1.8,d:1.8,g:'Rugs',l:1,f:1}, rrain:{n:'Rainbow Rug',c:80,w:2.4,d:1.5,g:'Rugs',l:2,f:1}, rgrass:{n:'Grass Rug',c:60,w:2.4,d:1.8,g:'Rugs',l:2,f:1}, rheart:{n:'Heart Rug',c:55,w:1.8,d:1.7,g:'Rugs',l:2,f:1}, rroad:{n:'Road Rug',c:95,w:2.6,d:1.7,g:'Rugs',l:3,f:1}
 };
 /* muebles de la tienda que se pueden mover: posición original y tamaño */
-const FIXT = { food:{n:'Cookies shelf',w:2.4,d:.95}, toy:{n:'Balls shelf',w:2.4,d:.95}, can:{n:'Juice shelf',w:2.4,d:.95}, bed:{n:'Helmets shelf',w:2.4,d:.95}, scratch:{n:'Skateboards shelf',w:2.4,d:.95}, reg:{n:'Counter',w:2.8,d:.95}, pc:{n:'Computer',w:1.4,d:1.9}, tub:{n:'Bathtub',w:1.8,d:1.15}, book:{n:'Book stand',w:1,d:.7} };
+const FIXT = { food:{n:'Food Bags shelf',w:2.4,d:.95}, toy:{n:'Run Wheels shelf',w:2.4,d:.95}, can:{n:'Water Bottles shelf',w:2.4,d:.95}, bed:{n:'Cozy Beds shelf',w:2.4,d:.95}, scratch:{n:'Play Houses shelf',w:2.4,d:.95}, reg:{n:'Counter',w:2.8,d:.95}, pc:{n:'Computer',w:1.4,d:1.9}, tub:{n:'Bathtub',w:1.8,d:1.15}, book:{n:'Book stand',w:1,d:.7} };
 const fixO = k => PROD[k] || {reg:REG,pc:PC,tub:TUB,book:BOOK}[k];
 for (const k in FIXT) { FIXT[k].x=fixO(k).x; FIXT[k].z=fixO(k).z; }
 const HOME = { cabin:{n:'Cozy Cabin',cost:1500,cap:3,x:-14.5,z:47.6,w:7,d:6,h:2.7}, garden:{n:'Garden House',cost:9000,cap:5,x:0,z:47.4,w:9,d:7,h:2.9}, castle:{n:'Little Castle',cost:45000,cap:8,x:15,z:47.2,w:11,d:8,h:3.3} };

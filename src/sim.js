@@ -1,10 +1,10 @@
 /* ===== Lógica del juego. Solo corre en el anfitrión; todos usan findTarget y los datos ===== */
 const PROD = {
-  food:   {n:'Cookies', cost:25,  sell:5,  lvl:1, x:2,   z:-6.2},
-  toy:    {n:'Balls', cost:35,  sell:7,  lvl:1, x:4.7, z:-6.2},
-  can:    {n:'Juice', cost:50,  sell:10, lvl:2, x:7.4, z:-6.2},
-  bed:    {n:'Helmets', cost:85, sell:16, lvl:3, x:3.4, z:-1.6},
-  scratch:{n:'Skateboards', cost:130, sell:24, lvl:4, x:6.4, z:-1.6}
+  food:   {n:'Food Bags', cost:25,  sell:5,  lvl:1, x:2,   z:-6.2},
+  toy:    {n:'Run Wheels', cost:35,  sell:7,  lvl:1, x:4.7, z:-6.2},
+  can:    {n:'Water Bottles', cost:50,  sell:10, lvl:2, x:7.4, z:-6.2},
+  bed:    {n:'Cozy Beds', cost:85, sell:16, lvl:3, x:3.4, z:-1.6},
+  scratch:{n:'Play Houses', cost:130, sell:24, lvl:4, x:6.4, z:-1.6}
 };
 const BOXN = 10, SHELF = 20;
 /* cada erizo tiene un oficio y su zona favorita */
@@ -130,10 +130,10 @@ const BASE = [
 const ZOBST = {art:[[-15,1.5,3,.4]], dance:[[-18.6,1.35,1.9,.6]], kitchen:[[-22.5,-5.3,2.6,.7]], beach:[[-23.75,1.2,.45,.45]], garden:[[-11.4,2.35,2.5,.6],[-11.4,4.1,2.5,.6]]};
 let OBST = BASE;
 /* --- ciudad: del otro lado de la calle. Edificios [x,z,ancho,fondo,alto,color,techo,nombre] --- */
-const CITY = {x:26, z:55, park:{x:0,z:30,w:20,d:17}, pond:{x:-4.6,z:32.6,a:3,b:2}, fount:{x:0,z:26.6}, coll:{x:7.6,z:23.2},
+const CITY = {x:26, z:55, park:{x:0,z:30,w:20,d:17}, pond:{x:-4.6,z:32.6,a:3,b:2}, fount:{x:0,z:26.6},
   shops:[[-21.2,23.7,6,5.2,3.2,'#f2b8a0','#d9573f','Sunny Bakery'],[-14.3,23.7,6,5.2,3.4,'#a9d6d2','#1f8f8a','Toy Corner'],[14.3,23.7,6,5.2,3.3,'#f5d98b','#8a5a3c','Cozy Cafe'],[21.2,23.7,6,5.2,3.5,'#c9b8e6','#6a55a8','Book Nook']],
   houses:[[-21.6,34.4,5.2,4.6,2.6,'#fbeed8','#c9553d'],[-15,34.4,5.2,4.6,2.9,'#bfe0c4','#4f7f5a'],[15,34.4,5.2,4.6,2.7,'#bcd8ee','#3f6a94'],[21.6,34.4,5.2,4.6,2.9,'#f7cfd8','#a8506e']],
-  trees:[[-9,22.6],[-8.6,28.4],[-9,37.4],[-4.4,37.6],[4.6,37.4],[9,37.2],[8.8,28.2],[3.4,33.6],[-1.2,36],[-11.6,39],[11.6,39],[-25,29.6],[25,29.6]]};
+  trees:[[-9,22.6],[-8.6,28.4],[-9,37.4],[-4.4,37.6],[4.6,37.4],[9,37.2],[8.8,28.2],[3.4,33.6],[-2.6,36.2],[-11.6,39.95],[11.6,39.95],[-25,29.6],[25,29.6]]};
 const WSPOT = [[-6.5,25],[5.5,30],[1,35],[-7.4,36],[7,34.6],[13,29.4],[-13,29.4]];
 const walls = (x,z,w,d,dx) => [[x,z-d/2,w,.3],[x-w/2,z,.3,d],[x+w/2,z,.3,d],[(x-w/2+dx-.9)/2,z+d/2,dx-.9-x+w/2,.3],[(x+w/2+dx+.9)/2,z+d/2,x+w/2-dx-.9,.3]];
 const shopDoor = b => b[0]+b[2]*.25;
@@ -141,14 +141,14 @@ Object.assign(CITY,{ benches:[[-3,24.4],[3,24.4],[-3,31],[3.4,28],[-18,28.6],[18
 BASE.push(...CITY.shops.flatMap(b=>[...walls(b[0],b[1],b[2],b[3],shopDoor(b)),[b[0]-.8,b[1]-1,3,.7]]),...CITY.houses.flatMap(b=>[...walls(b[0],b[1],b[2],b[3],b[0]),[b[0]-1.8,b[1]-1.1,1.1,1.8],[b[0]+1.75,b[1]-1.4,1.1,.9]]),
   [-17.75,23.7,.95,5.2],[17.75,23.7,.95,5.2],
   ...CITY.shops.map((b,i)=>i===0?[b[0]+2.4,b[1]-2,.6,.6]:i===1?[b[0]-2.45,b[1]+.9,.5,.45]:i===2?[b[0]-2.15,b[1]+1.2,.8,.8]:[b[0]-2.3,b[1]+1.1,.95,.85]),...CITY.houses.map(b=>[b[0]+b[2]/2-.6,b[1]+.6,.4,.75]),
-  ...CITY.benches.map(b=>[b[0],b[1],1.5,.55]),...CITY.lamps.map(b=>[b[0],b[1],.2,.2]),...CITY.cars.map(b=>[b[0],b[1],2.3,1.05]),[5.1,35,.2,.8],[7.3,35,.2,.8],[-10.6,9.7,.35,.35],[10.6,9.7,.35,.35],...CITY.trees.map(t=>[t[0],t[1],.7,.7]),[CITY.pond.x,CITY.pond.z,5.2,3.2],[CITY.fount.x,CITY.fount.z,2.3,2.3],[CITY.coll.x,CITY.coll.z,2.2,1.1],[6.4,31.2,2.6,.8]);
+  ...CITY.benches.map(b=>[b[0],b[1],1.5,.55]),...CITY.lamps.map(b=>[b[0],b[1],.2,.2]),...CITY.cars.map(b=>[b[0],b[1],2.3,1.05]),[5.1,35,.2,.8],[7.3,35,.2,.8],[-10.6,9.7,.35,.35],[10.6,9.7,.35,.35],...CITY.trees.map(t=>[t[0],t[1],.7,.7]),[CITY.pond.x,CITY.pond.z,5.2,3.2],[CITY.fount.x,CITY.fount.z,2.3,2.3],[6.4,31.2,2.6,.8]);
 const inBox = (b,x,z) => Math.abs(x-b[0])<b[2]/2 && Math.abs(z-b[1])<b[3]/2;
 const counterOf = i => { const b=CITY.shops[i]; return {x:b[0]-.8*K,z:b[1]-.1*K}; }, homeOf = i => { const b=CITY.houses[i]; return {x:b[0],z:b[1]-.65*K}; };
 const outside = z => z > 7*K+.2;
 const SLOTS = [[7.1,1.6],[8.3,1.6],[7.1,2.8],[8.3,2.8],[7.1,4],[8.3,4]];
 let K = 1;
 function shrinkWorld(k) { if (K!==1) return; K=k; for (const o of [FEED,SIGN,DOOR]) { o.x*=k; o.z*=k; } for (const o of Object.values(ZONES)) for (const q of ['x','z','w','d']) o[q]*=k;
-  for (const L of [CITY.shops,CITY.houses]) for (const b of L) for (let i=0;i<4;i++) b[i]*=k; for (const L of [CITY.trees,WSPOT,CITY.benches,CITY.lamps,CITY.cars]) for (const t of L) { t[0]*=k; t[1]*=k; } for (const o of [CITY.park,CITY.pond,CITY.fount,CITY.coll]) for (const q in o) o[q]*=k; CITY.x*=k; CITY.z*=k;
+  for (const L of [CITY.shops,CITY.houses]) for (const b of L) for (let i=0;i<4;i++) b[i]*=k; for (const L of [CITY.trees,WSPOT,CITY.benches,CITY.lamps,CITY.cars]) for (const t of L) { t[0]*=k; t[1]*=k; } for (const o of [CITY.park,CITY.pond,CITY.fount]) for (const q in o) o[q]*=k; CITY.x*=k; CITY.z*=k;
   for (const o of Object.values(LAND)) for (const q of ['x','z','w','d']) o[q]*=k;
   for (const q in PEN) PEN[q]*=k; for (const q in TRACK) TRACK[q]*=k; for (const L of [BASE,SLOTS,...Object.values(ZOBST)]) for (const a of L) a.forEach((v,i)=>a[i]=v*k); worldKey=null; }
 const DAYLEN = 180;
@@ -252,7 +252,6 @@ function findTarget(S, p, only) {
     const a=S.cats.find(a=>a.i===c.i); if (!a) return null;
     for (let w=0;w<4;w++) if (fits(S.req[w],a)) { const h=homeOf(w); if (dist(p.x,p.z,h.x,h.z)<1.7*M && (!only||only.k==='give'&&only.id===w)) return {k:'give',id:w,l:'Give $'+S.req[w].pay,ic:'coin',d:.9}; }
     { const h=homeAt(p.x,p.z); if (h&&S.homes[h]) return !a.bb&&S.homes[h].hogs.length<HOME[h].cap?{k:'movein',id:h,l:'Move in',ic:'heart',d:.5}:null; }
-    if (a.nw && dist(p.x,p.z,CITY.coll.x,CITY.coll.z)<2*M) return {k:'sell',id:a.i,l:'Sell $'+salePrice(S,a),ic:'coin',d:.9};
     if (a.c<95 && dist(p.x,p.z,TUB.x,TUB.z)<2.1*M) return {k:'wash',id:c.i,l:'Wash',ic:'tub',d:S.up.tub?2:3.6};
     return a.nw && inPen(p.x,p.z) ? {k:'settle',id:a.i,l:'Let go',ic:'cat:'+a.b,d:.3} : null;
   }
@@ -288,7 +287,7 @@ function objective(S, p, id) {
   const near = L => L.sort((a,b)=>dist(p.x,p.z,a.x,a.z)-dist(p.x,p.z,b.x,b.z))[0], O=(k,x,z,l,ic,id)=>({k,x,z,l,ic,id});
   const c=p.carry;
   if (c && c.t==='cat' && homeAt(p.x,p.z) && S.homes[homeAt(p.x,p.z)]) return null;
-  if (c && c.t==='cat' && S.cats.some(a=>a.i===c.i&&a.nw)) return outside(p.z)&&dist(p.x,p.z,CITY.coll.x,CITY.coll.z)<9 ? O('coll',CITY.coll.x,CITY.coll.z+1.1,'Sell it to the Collector, or take it to the shop!','coin') : O('home',-3.6*K,-2.4*K,'Take '+S.cats.find(a=>a.i===c.i).n+' to the shop!','heart');
+  if (c && c.t==='cat' && S.cats.some(a=>a.i===c.i&&a.nw)) return O('home',-3.6*K,-2.4*K,'Take '+S.cats.find(a=>a.i===c.i).n+' to the shop!','heart');
   if (c && c.t==='cat') { const a=S.cats.find(a=>a.i===c.i); if (!a) return null; const w=wants(S,a); if (w>=0) { const h=homeOf(w); return O('give',h.x,h.z+.9,RESID[w]+' wants this hedgehog!','coin'); } return a.c<70 ? O('tub',TUB.x,TUB.z+1.2,'Bath time! Go to the tub.','tub') : null; }
   if (c) { const b=S.boxes.find(b=>b.i===c.i); if (!b) return null; if (b.k.startsWith('cat:')) return O('pen',-3.6*K,-2.4*K,'Bring your new friend to the play area.',b.my?'mystery':b.k); return S.shelf[b.k]>=SHELF ? O('full',SLOTS[4][0],SLOTS[4][1],'That shelf is full. Drop the box.','box') : O('sh'+b.k,PROD[b.k].x,PROD[b.k].z+1.1,'Take the box to '+PROD[b.k].n+'.',b.k); }
   const near0=(S.wild||[]).slice().sort((a,b)=>dist(p.x,p.z,a.x,a.z)-dist(p.x,p.z,b.x,b.z))[0]; if (outside(p.z) && near0 && !S.cats.some(a=>a.m==='escape')) return O('wild',near0.x,near0.z,'Catch the special hedgehog!','cat:'+near0.b,near0.i);
@@ -501,8 +500,7 @@ function doAct(S,p,t) {
   else if (t.k==='pet') { const a=allCats(S).find(a=>a.i===t.id); if (!a) return; const low=a.l<80; a.l=Math.max(a.l,Math.min(a.hm?100:loveCap(S,a),a.l+28)); ev(S,'heart',a.x,a.z); goalTick(S,'pet'); babyGrow(S,a,5); if (low) gain(S,p,1); }
   else if (t.k==='play') { const z=ZONES[t.id]; S.zc[t.id]=30; p.fun=1.4; for (const a of S.cats) if (!a.by && zoneAt(a.x,a.z)===t.id) a.l=Math.max(a.l,Math.min(loveCap(S,a),a.l+22));
     if (t.id==='soccer') { const q=Math.atan2(z.x-S.ball.x,(S.ball.z>z.z?1:-1)*z.d/2+z.z-S.ball.z); S.ball.vx=Math.sin(q)*6; S.ball.vz=Math.cos(q)*6; } ev(S,'play',p.x,p.z,t.id); goalTick(S,'play'); pay(S,1,p.x,p.z); gain(S,p,3); }
-  else if (t.k==='snatch') { const w=S.wild.find(w=>w.i===t.id); if (!w) return; S.wild=S.wild.filter(q=>q!==w); const c=addCat(S,w.b,w.x,w.z,{n:w.n,h:70,c:80,l:45,q:w.q,w:1}); c.nw=1; goalTick(S,'wild'); c.by=p._id; c.m='held'; p.carry={t:'cat',i:c.i}; ev(S,'snatch',w.x,w.z,[c.n,c.q]); dexAdd(S,c.b,c.q); gain(S,p,8+w.q*4); }
-  else if (t.k==='sell') { const a=S.cats.find(a=>a.i===t.id); S.cats.splice(S.cats.indexOf(a),1); p.carry=null; pay(S,salePrice(S,a),CITY.coll.x,CITY.coll.z); ev(S,'sold',p.x,p.z,a.n); gain(S,p,6); }
+  else if (t.k==='snatch') { const w=S.wild.find(w=>w.i===t.id); if (!w) return; if (nCats(S)>=Math.min(28,catCap(S)+3)) return ev(S,'no',0,0,[p._id,'The shop is full! Find homes for your hedgehogs first']); S.wild=S.wild.filter(q=>q!==w); const c=addCat(S,w.b,w.x,w.z,{n:w.n,h:70,c:80,l:45,q:w.q,w:1}); c.nw=1; goalTick(S,'wild'); c.by=p._id; c.m='held'; p.carry={t:'cat',i:c.i}; ev(S,'snatch',w.x,w.z,[c.n,c.q]); dexAdd(S,c.b,c.q); gain(S,p,8+w.q*4); }
   else if (t.k==='give') { const a=S.cats.find(a=>a.i===p.carry.i), q=S.req[t.id]; S.cats.splice(S.cats.indexOf(a),1); p.carry=null; S.req[t.id]=null; pay(S,q.pay,p.x,p.z); S.st.adopt++; ev(S,'given',p.x,p.z,[a.n,t.id]); goalTick(S,'adopt'); gain(S,p,15+BREED[a.b].lvl*4); }
   else if (t.k==='settle') { const a=S.cats.find(a=>a.i===t.id); a.by=0; a.nw=0; a.m='idle'; a._t=1; a._p=null; p.carry=null; [a.x,a.z]=collide(p.x+Math.sin(p.r)*.6,p.z+Math.cos(p.r)*.6,.25); ev(S,'heart',a.x,a.z); }
   else if (t.k==='build') buildZone(S,p._id,t.id,p);
