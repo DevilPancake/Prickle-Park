@@ -1,11 +1,11 @@
 /* --- red --- */
-const ABC='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', PRE='rosypaws-v4-', SELF=(()=>{ try { let t=sessionStorage.getItem('rp_tk'); if (!t) sessionStorage.setItem('rp_tk',t=Math.random().toString(36).slice(2,12)); return t; } catch { return Math.random().toString(36).slice(2,12); } })();
+const ABC='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', PRE='rosypaws-v5-', SELF=(()=>{ try { let t=sessionStorage.getItem('rp_tk'); if (!t) sessionStorage.setItem('rp_tk',t=Math.random().toString(36).slice(2,12)); return t; } catch { return Math.random().toString(36).slice(2,12); } })();
 const mkCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(5)),b=>ABC[b%32]).join('');
 const local=/^(localhost|127\.0\.0\.1)$/.test(location.hostname), srv=local&&new URLSearchParams(location.search).get('srv');
 const peerOpts=()=>srv?{host:'127.0.0.1',port:+srv,path:'/',secure:false,config:{iceServers:[]}}:{};
 const say=t=>{ $('msg').textContent=t; };
 const busy=b=>{ for (const i of ['bPlay','bJoin']) $(i).disabled=b; };
-function prof() { const o={n:$('name').value.trim().slice(0,14)||'Player',c:myCol,h:UID}; store.set('me',o); return o; }
+function prof() { const o={n:$('name').value.trim().slice(0,14)||'Player',c:myCol,h:UID,f:myFit}; store.set('me',o); return o; }
 function host(save) {
   audio(); const me0=prof(); role='host'; myId=1; roomCode=''; S=newGame(save); addPlayer(S,1,me0); enter(); saveNow();
   if (typeof Peer==='undefined') return; let tries=0;
@@ -54,7 +54,7 @@ function join(code) {
 /* conexión con el anfitrión, la primera vez y cada vez que hay que volver */
 function wire(code,ok) {
   const l=peer.connect(PRE+code,{serialization:'raw',reliable:true}); if (!l) return null; link=l; let got=false;
-  l.on('open',()=>{ if (link!==l) return l.close(); const o=joinName||prof(); l.send(JSON.stringify({t:'hi',n:o.n,c:o.c,h:o.h,tk:SELF,...(role==='guest'&&me?{x:+me.x.toFixed(2),z:+me.z.toFixed(2)}:{})})); });
+  l.on('open',()=>{ if (link!==l) return l.close(); const o=joinName||prof(); l.send(JSON.stringify({t:'hi',n:o.n,c:o.c,h:o.h,f:o.f,tk:SELF,...(role==='guest'&&me?{x:+me.x.toFixed(2),z:+me.z.toFixed(2)}:{})})); });
   l.on('data',d=>{
     if (link!==l) return; let m; try { m=JSON.parse(d); } catch { return; }
     if (m.t==='full') ok('full');
