@@ -213,12 +213,12 @@ const XTRA={
 };
 const PASTEL=['#ffb8d8','#ffe0a0','#b8f0d0','#b8d8ff','#d8b8f8'];
 function varGeo(b) {
-  const L=VAR[b], SK=L.f||SKN, ca=L.p==='rainbow'?i=>RAIN[i%6]:L.p==='pastel'?i=>PASTEL[i%5]:L.p==='band'?(i,d)=>Math.sin(d.z*11+.6)>0?L.a:L.q:L.p==='spots'?i=>hash(i,9,2)>.72?L.q:L.a:L.a;
+  const L=VAR[b], SK=L.f||SKN, ca=L.p==='rainbow'?i=>RAIN[i%6]:L.p==='pastel'?i=>PASTEL[i%5]:L.p==='band'?(i,d)=>Math.sin(d.z*11+.6)>0?L.a:L.q:L.p==='spots'?(i,d)=>blob(d,b==='cow'?.9:.945)?L.q:L.a:L.a;
   const X=L.x.map(([n,...c])=>XTRA[n](...c)), hh=X.flatMap(x=>x.h||[]), bb=X.flatMap(x=>x.b||[]), hat=hh.some(p=>p[2]&&p[2][1]>.1), beak=X.some(x=>x.nn), ns=X.some(x=>x.ns);
   const H=[[sp(.165,26,18),(x,y,z)=>z>.01+Math.max(0,y-.07)*1.1?SK:L.a,[0,0,0],[0,0,0],[1.1,.95,1]],[sp(.066,18,14),SK,[0,-.04,.14],[0,0,0],[1.15,.8,1.1]],...(beak?[]:[[sp(.027),'#2b1c22',[0,-.018,.213],[0,0,0],[1.15,.85,.8]]]),
     ...two(k=>[[sp(.041),'#2a1a20',[k*.083,.022,.133],[0,k*.3,0],[.92,1.2,.6]],[sp(.0145),'#ffffff',[k*.085+.01,.042,.152],[0,0,0],[1,1,.5]],[sp(.007),'#ffffff',[k*.085-.012,.006,.156],[0,0,0],[1,1,.5]],[sp(.032),'#ff9c96',[k*.118,-.042,.108],[0,k*.5,0],[1,.6,.45]],[sp(.05),L.a,[k*.135,.12,.03],[0,k*.4,0],[1,1,.5]],[sp(.031),'#f9cfc0',[k*.138,.12,.05],[0,k*.4,0],[1,1,.4]]]),
     ...(beak?[]:[-1,1].map(k=>[new T3.TorusGeometry(.018,.005,6,10,Math.PI),'#7a4438',[k*.018,-.062,.2],[.35,0,Math.PI]])),
-    ...spines(80,[.165,.15,.155],[0,0,-.005],(x,y,z)=>(z<.02+y*.3&&y>-.45)&&!(hat&&y>.6),ca,L.t,.056),...hh];
+    ...spines(80,[.165,.15,.155],[0,0,-.005],(x,y,z)=>z<.02+y*.3&&y>-.45,ca,L.t,.056),...hh];
   const [vt,v1,v2]=L.v, cell=(x,y,z,n)=>hash(Math.round(x*n),Math.round(y*n),Math.round(z*n));
   const vest=(x,y,z)=>{ if (z<-.01||y<.115) return y<.15?SK:L.a;
     switch (vt) { case 'stripes': return Math.sin(y*85)>0?v1:v2; case 'spots': return cell(x,y,z,17)>.72?v2:v1; case 'seeds': return cell(x,y,z,30)>.86?v2:v1; case 'sprinkle': return cell(x,y,z,28)>.78?RAIN[Math.abs(Math.round(x*90+y*50))%6]:v1; case 'check': return Math.sin(x*52)*Math.sin(y*52)>0?v1:v2;

@@ -81,7 +81,7 @@ const RESID = ['Grandma Rose','Mr. Finn','Nina','Uncle Teo'];
 const LAND = { statue:{n:'Golden Statue',cost:30000,x:-21.4,z:30.5,w:1.7,d:1.5}, mill:{n:'Windmill',cost:55000,x:-15,z:30.5,w:1.7,d:1.7}, merry:{n:'Carousel',cost:85000,x:15,z:30.5,w:2.5,d:2.3}, balloon:{n:'Hot Air Balloon',cost:125000,x:21.4,z:30.5,w:1.5,d:1.5}, wheel:{n:'Ferris Wheel',cost:180000,x:0,z:38.9,w:3.6,d:1.5} };
 const nextLand = S => Object.keys(LAND).find(k=>!S.lm[k]);
 const MILE = {10:4,25:5,50:6,75:7,100:9};      /* regalo al terminar esos días: un erizo de esa categoría */
-const GOALS = { adopt:{n:'Find homes',ic:'cat',k:.34}, items:{n:'Sell products',ic:'food',k:2.2}, pet:{n:'Give cuddles',ic:'heart',k:.7}, wash:{n:'Give baths',ic:'tub',k:.2}, clean:{n:'Clean up',ic:'clean',k:.3}, play:{n:'Play in a zone',ic:'z:track',k:.3}, invite:{n:'Invite a neighbor',ic:'pc',k:.2}, wild:{n:'Catch a special',ic:'coin',k:0} };
+const GOALS = { adopt:{n:'Find homes',ic:'cat',k:.34}, items:{n:'Sell products',ic:'food',k:2.2}, pet:{n:'Give cuddles',ic:'heart',k:.7}, wash:{n:'Give baths',ic:'tub',k:.2}, clean:{n:'Clean up',ic:'clean',k:.3}, play:{n:'Play in a zone',ic:'z:track',k:.3}, invite:{n:'Invite a neighbor',ic:'pc',k:.2}, feed:{n:'Fill the food bowl',ic:'feed',k:.1}, stock:{n:'Fill the shelves',ic:'box',k:1.6}, wild:{n:'Catch a special',ic:'coin',k:0} };
 const OLD = {naranja:'runner',gris:'soccer',negro:'painter',blanco:'gardener',siames:'swimmer',calico:'skater',esfinge:'dj',galaxia:'astro',
   cuy:'runner',tortuga:'soccer',pinguino:'painter',llama:'gardener',ajolote:'swimmer',carpincho:'skater',tucan:'dj',dragon:'astro'};
 const ZONES = {
@@ -125,13 +125,12 @@ const PEN = {x0:-8.7, x1:-2.6, z0:-6.6, z1:-0.7};
 const TUB = {x:-1, z:-6.1}, FEED = {x:-8.1, z:-3.2}, REG = {x:-3.5, z:3.1}, PC = {x:-8.1, z:3.6}, BOOK = {x:-5.7, z:5.9},
       SIGN = {x:3.9, z:6.6}, DOOR = {x:5.5, z:7}, TRACK = {x:-5.6, z:-3.35, a:2.15, b:1.6};
 const BASE = [
-  ...Object.values(PROD).map(p => [p.x, p.z, 2.3, .9]),
-  [REG.x, REG.z, 2.7, .9], [PC.x, PC.z, 1.4, 1.9], [BOOK.x, BOOK.z, .9, .6], [TUB.x, TUB.z, 1.7, 1.1], [-6.2, -6.2, 1.8, .7]
+  [-6.2, -6.2, 1.8, .7]
 ];
 const ZOBST = {art:[[-15,1.5,3,.4]], dance:[[-18.6,1.35,1.9,.6]], kitchen:[[-22.5,-5.3,2.6,.7]], beach:[[-23.75,1.2,.45,.45]], garden:[[-11.4,2.35,2.5,.6],[-11.4,4.1,2.5,.6]]};
 let OBST = BASE;
 /* --- ciudad: del otro lado de la calle. Edificios [x,z,ancho,fondo,alto,color,techo,nombre] --- */
-const CITY = {x:26, z:41, park:{x:0,z:30,w:20,d:17}, pond:{x:-4.6,z:32.6,a:3,b:2}, fount:{x:0,z:26.6}, coll:{x:7.6,z:23.2},
+const CITY = {x:26, z:55, park:{x:0,z:30,w:20,d:17}, pond:{x:-4.6,z:32.6,a:3,b:2}, fount:{x:0,z:26.6}, coll:{x:7.6,z:23.2},
   shops:[[-21.2,23.7,6,5.2,3.2,'#f2b8a0','#d9573f','Sunny Bakery'],[-14.3,23.7,6,5.2,3.4,'#a9d6d2','#1f8f8a','Toy Corner'],[14.3,23.7,6,5.2,3.3,'#f5d98b','#8a5a3c','Cozy Cafe'],[21.2,23.7,6,5.2,3.5,'#c9b8e6','#6a55a8','Book Nook']],
   houses:[[-21.6,34.4,5.2,4.6,2.6,'#fbeed8','#c9553d'],[-15,34.4,5.2,4.6,2.9,'#bfe0c4','#4f7f5a'],[15,34.4,5.2,4.6,2.7,'#bcd8ee','#3f6a94'],[21.6,34.4,5.2,4.6,2.9,'#f7cfd8','#a8506e']],
   trees:[[-9,22.6],[-8.6,28.4],[-9,37.4],[-4.4,37.6],[4.6,37.4],[9,37.2],[8.8,28.2],[3.4,33.6],[-1.2,36],[-11.6,39],[11.6,39],[-25,29.6],[25,29.6]]};
@@ -148,7 +147,7 @@ const counterOf = i => { const b=CITY.shops[i]; return {x:b[0]-.8*K,z:b[1]-.1*K}
 const outside = z => z > 7*K+.2;
 const SLOTS = [[7.1,1.6],[8.3,1.6],[7.1,2.8],[8.3,2.8],[7.1,4],[8.3,4]];
 let K = 1;
-function shrinkWorld(k) { if (K!==1) return; K=k; for (const o of [...Object.values(PROD),TUB,FEED,REG,PC,BOOK,SIGN,DOOR]) { o.x*=k; o.z*=k; } for (const o of Object.values(ZONES)) for (const q of ['x','z','w','d']) o[q]*=k;
+function shrinkWorld(k) { if (K!==1) return; K=k; for (const o of [FEED,SIGN,DOOR]) { o.x*=k; o.z*=k; } for (const o of Object.values(ZONES)) for (const q of ['x','z','w','d']) o[q]*=k;
   for (const L of [CITY.shops,CITY.houses]) for (const b of L) for (let i=0;i<4;i++) b[i]*=k; for (const L of [CITY.trees,WSPOT,CITY.benches,CITY.lamps,CITY.cars]) for (const t of L) { t[0]*=k; t[1]*=k; } for (const o of [CITY.park,CITY.pond,CITY.fount,CITY.coll]) for (const q in o) o[q]*=k; CITY.x*=k; CITY.z*=k;
   for (const o of Object.values(LAND)) for (const q of ['x','z','w','d']) o[q]*=k;
   for (const q in PEN) PEN[q]*=k; for (const q in TRACK) TRACK[q]*=k; for (const L of [BASE,SLOTS,...Object.values(ZOBST)]) for (const a of L) a.forEach((v,i)=>a[i]=v*k); worldKey=null; }
@@ -186,20 +185,21 @@ function blocked(x, z, r) {
 }
 
 /* --- rutas en cuadrícula --- */
-const GW=88, GH=86, GX=-22, GZ=-7.5, CS=.5;
+const GW=88, GH=108, GX=-22, GZ=-7.5, CS=.5;
 const grid = new Uint8Array(GW*GH);
-function buildGrid() { for (let j=0;j<GH;j++) for (let i=0;i<GW;i++) {
-  const x=GX+(i+.5)*CS, z=GZ+(j+.5)*CS; let b=0;
-  for (const [ox,oz,w,d] of OBST) if (Math.abs(x-ox)<w/2+.28 && Math.abs(z-oz)<d/2+.28) b=1;
-  if (z<-6.8*K || Math.abs(x)>CITY.x-.2 && z>7*K || z>CITY.z-.2) b=1;
-  if (z<7*K+.3 && (x<WEST+.2||x>9*K-.2)) b=1;
-  grid[j*GW+i]=b;
-} }
-function syncWorld(S) {
-  const k=Object.keys(S.own).sort().join()+'|'+Object.keys(S.lm||{}); if (k===worldKey) return; worldKey=k;
-  OWN=S.own; WEST=[-9,-13.1,-16.7,-20.7,-24.6][openCols(OWN)]*K; OBST=[...BASE,[(4.6*K-CITY.x)/2,7*K,4.6*K+CITY.x,.3],[(6.4*K+CITY.x)/2,7*K,CITY.x-6.4*K,.3]]; for (const k in S.lm||{}) { const o=LAND[k]; OBST.push([o.x,o.z,o.w,o.d]); } for (const z in OWN) OBST.push(...(ZOBST[z]||[])); buildGrid();
+/* cada obstáculo marca solo sus casillas: mover un mueble no frena el juego */
+function buildGrid() {
+  for (let j=0;j<GH;j++) { const z=GZ+(j+.5)*CS, out=z<-6.8*K||z>CITY.z-.2; for (let i=0;i<GW;i++) { const x=GX+(i+.5)*CS; grid[j*GW+i]=out||Math.abs(x)>CITY.x-.2&&z>7*K||z<7*K+.3&&(x<WEST+.2||x>9*K-.2)?1:0; } }
+  for (const [ox,oz,w,d] of OBST) { const a=w/2+.28, b=d/2+.28, i0=Math.max(0,Math.floor((ox-a-GX)/CS-.5)), i1=Math.min(GW-1,Math.ceil((ox+a-GX)/CS-.5)), j0=Math.max(0,Math.floor((oz-b-GZ)/CS-.5)), j1=Math.min(GH-1,Math.ceil((oz+b-GZ)/CS-.5));
+    for (let j=j0;j<=j1;j++) if (Math.abs(GZ+(j+.5)*CS-oz)<b) for (let i=i0;i<=i1;i++) if (Math.abs(GX+(i+.5)*CS-ox)<a) grid[j*GW+i]=1; }
 }
-buildGrid();
+function syncWorld(S) {
+  const k=K+Object.keys(S.own).sort().join()+'|'+Object.keys(S.lm||{})+JSON.stringify([S.lay,S.homes&&Object.keys(S.homes),S.deco&&S.deco.map(e=>DECO[e.k].f?0:[e.x,e.z,e.r,e.at,e.k])]); if (k===worldKey) return; worldKey=k;
+  for (const k in FIXT) { const q=S.lay&&S.lay[k]||[FIXT[k].x,FIXT[k].z], o=fixO(k); o.x=q[0]*K; o.z=q[1]*K; }
+  const more=[]; for (const k in FIXT) { const o=fixO(k), f=FIXT[k]; more.push([o.x,o.z,(f.w-.1)*K,(f.d-.05)*K]); } for (const e of S.deco||[]) if (e.at&&!DECO[e.k].f) { const [w,d]=dims(DECO[e.k],e.r); more.push([e.x*K,e.z*K,(w-.08)*K,(d-.08)*K]); }
+  for (const k in HOME) { const o=HOME[k]; for (const b of walls(o.x,o.z,o.w,o.d,o.x)) more.push(b.map(v=>v*K)); if (S.homes&&S.homes[k]) { const b=bowlOf(k); more.push([b.x,b.z,.75,.4]); } else more.push([o.x*K,(o.z+o.d/2)*K,1.9*K,.3*K]); }
+  OWN=S.own; WEST=[-9,-13.1,-16.7,-20.7,-24.6][openCols(OWN)]*K; OBST=[...BASE,...more,[(4.6*K-CITY.x)/2,7*K,4.6*K+CITY.x,.3],[(6.4*K+CITY.x)/2,7*K,CITY.x-6.4*K,.3]]; for (const k in S.lm||{}) { const o=LAND[k]; OBST.push([o.x,o.z,o.w,o.d]); } for (const z in OWN) OBST.push(...(ZOBST[z]||[])); buildGrid();
+}
 const rugSpot = () => [rnd(-8.2,-3.2)*K, rnd(-5.1,-1.2)*K];
 const favOf = a => BREED[a.b].z, loveCap = (S,a) => S.own[favOf(a)] ? 100 : 70;   /* sin su zona favorita no llega a ser del todo feliz */
 const cell = (x,z) => clamp(Math.floor((z-GZ)/CS),0,GH-1)*GW + clamp(Math.floor((x-GX)/CS),0,GW-1);
@@ -233,9 +233,10 @@ function route(ax,az,bx,bz) {
 }
 
 /* --- la única acción posible donde está parado cada jugador --- */
-const LOCAL = {pc:1, store:1, ask:1, book:1};          /* abren una ventana solo en tu pantalla */
+const LOCAL = {pc:1, store:1, ask:1, book:1, home:1};          /* abren una ventana solo en tu pantalla */
 const locked = (S,p,i) => { for (const k in S.players) { const o=S.players[k]; if (o.id!==p.id && o.act && o.ai===i) return true; } return false; };   /* otro jugador ya está con eso */
 const fits = (q,a) => !!q && !a.bb && q.b===a.b && a.q>=q.q, wants = (S,a) => S.req.findIndex(q => fits(q,a));   /* si dos vecinos quieren el mismo, vale en las dos casas */
+function queueAt(i) { const n=Math.max(1,Math.floor((8.3*K-REG.x)/.95)+1), row=i/n|0, c=row%2?n-1-i%n:i%n, x=REG.x+c*.95, z=REG.z+1.05+(i?.1:0)+row*.8; return i?collide(x,Math.min(z,6.4*K),.3):[x,z]; }
 function frontCust(S) { return S.cust.find(c => c.st==='pay' && c.q===0 && c.at); }
 const wildPrice = a => Math.round(BREED[a.b].sell*RANK[a.q].x*1.1);
 const salePrice = (S,a) => Math.round(wildPrice(a)*mult(S));
@@ -250,15 +251,19 @@ function findTarget(S, p, only) {
   if (c) {
     const a=S.cats.find(a=>a.i===c.i); if (!a) return null;
     for (let w=0;w<4;w++) if (fits(S.req[w],a)) { const h=homeOf(w); if (dist(p.x,p.z,h.x,h.z)<1.7*M && (!only||only.k==='give'&&only.id===w)) return {k:'give',id:w,l:'Give $'+S.req[w].pay,ic:'coin',d:.9}; }
+    { const h=homeAt(p.x,p.z); if (h&&S.homes[h]) return !a.bb&&S.homes[h].hogs.length<HOME[h].cap?{k:'movein',id:h,l:'Move in',ic:'heart',d:.5}:null; }
     if (a.nw && dist(p.x,p.z,CITY.coll.x,CITY.coll.z)<2*M) return {k:'sell',id:a.i,l:'Sell $'+salePrice(S,a),ic:'coin',d:.9};
     if (a.c<95 && dist(p.x,p.z,TUB.x,TUB.z)<2.1*M) return {k:'wash',id:c.i,l:'Wash',ic:'tub',d:S.up.tub?2:3.6};
     return a.nw && inPen(p.x,p.z) ? {k:'settle',id:a.i,l:'Let go',ic:'cat:'+a.b,d:.3} : null;
   }
+  const hm=homeAt(p.x,p.z);
   let best=null, bd=9;
   const tryIt = (x,z,lim,w,t) => { const d=dist(p.x,p.z,x,z); if (only) { if (t.k===only.k && t.id===only.id && d<lim*M) best=t; } else if (d<lim && d*w<bd && !locked(S,p,t.id)) { bd=d*w; best=t; } };
   for (const w of S.wild||[]) tryIt(w.x,w.z,w.m==='tired'?1.7:1.05,.2,{k:'snatch',id:w.i,l:'Catch',ic:'cat:'+w.b,d:.05});
   if (S.phase==='prep') tryIt(SIGN.x,SIGN.z,1.9,.6,{k:'open',id:0,l:'Open',ic:'open',d:.3});
   for (let i=0;i<4;i++) { const q=counterOf(i), h=homeOf(i); tryIt(q.x,q.z,1.5,.5,{k:'store',id:'s'+i,l:'Shop',ic:'coin',d:0}); tryIt(h.x,h.z,1.6,.5,{k:'ask',id:'h'+i,l:'Talk',ic:'heart',d:0}); }
+  for (const k in HOME) { if (S.homes[k]) { const b=bowlOf(k); if (hm===k&&(S.homes[k].bowl<85||only)) tryIt(b.x,b.z,1.5,.4,{k:'hfeed',id:k,l:'Feed $'+hfeedCost(S,k),ic:'feed',d:2}); } else { const d=doorOf(k); tryIt(d.x,d.z,1.6,.4,{k:'home',id:k,l:'Buy',ic:'h:'+k,d:0}); } }
+  if (hm&&S.homes[hm]) for (const a of S.homes[hm].hogs) tryIt(a.x,a.z,1.5,1.1,{k:'pet',id:a.i,l:'Cuddle',ic:'heart',d:1.5});
   const f = frontCust(S);
   if ((p.z<REG.z||only) && f) tryIt(REG.x,REG.z-1,2,.2,{k:'serve',id:f.i,l:'Checkout',ic:'coin',d:f.cat?1.6:.85});
   tryIt(BOOK.x,BOOK.z,1.35,.6,{k:'book',id:'book',l:'Book',ic:'book',d:0});
@@ -266,7 +271,7 @@ function findTarget(S, p, only) {
   if (S.feeder<75||only) tryIt(FEED.x+.4,FEED.z,1.5,.6,{k:'feed',id:0,l:'Feed',ic:'feed',d:2.2});
   for (const b of S.boxes) if (!b.by && b.y<=0) tryIt(b.x,b.z,1.6,.6,{k:'pick',id:b.i,l:'Pick up',ic:b.my?'mystery':b.k.startsWith('cat:')?b.k:'box',d:.05});
   for (const m of S.mess) tryIt(m.x,m.z,1.4,.6,{k:'clean',id:m.i,l:'Clean',ic:'clean',d:1.7});
-  for (const a of S.cats) if (!a.by && a.m!=='adopt' && a.m!=='fly') {
+  for (const a of S.cats) if (!a.by && a.m!=='adopt' && a.m!=='fly' && a.m!=='bath') {
     if (only) { if (only.id===a.i) tryIt(a.x,a.z,1.6,1,only); }
     else if (a.m==='naughty'||a.m==='escape') tryIt(a.x,a.z,1.7,.3,{k:'catch',id:a.i,l:'Catch',ic:'cat:'+a.b,d:.08});
     else if (a.c<45) tryIt(a.x,a.z,1.6,.7,{k:'lift',id:a.i,l:'Bath time',ic:'tub',d:.08});
@@ -277,33 +282,35 @@ function findTarget(S, p, only) {
   if (only ? only.k==='play' : !best || best.k==='pet') { const z=zoneAt(p.x,p.z); if (z && !(S.zc[z]>0) && S.cats.some(a=>!a.by && zoneAt(a.x,a.z)===z)) best={k:'play',id:z,l:'Play',ic:'z:'+z,d:.35}; }
   return best;
 }
-function nearCat(S,p) { let b=null, bd=1.6; for (const a of S.cats) if (!a.by && a.m!=='adopt' && a.m!=='fly' && a.m!=='shake' && !locked(S,p,a.i)) { const d=dist(p.x,p.z,a.x,a.z); if (d<bd) { bd=d; b=a; } } return b; }
+function nearCat(S,p) { let b=null, bd=1.6; for (const a of allCats(S)) if (!a.by && a.m!=='adopt' && a.m!=='fly' && a.m!=='shake' && a.m!=='bath' && !locked(S,p,a.i)) { const d=dist(p.x,p.z,a.x,a.z); if (d<bd) { bd=d; b=a; } } return b; }
 /* --- qué conviene hacer ahora: guía la flecha, el texto y la voz --- */
 function objective(S, p, id) {
-  const near = L => L.sort((a,b)=>dist(p.x,p.z,a.x,a.z)-dist(p.x,p.z,b.x,b.z))[0], O=(k,x,z,l,ic)=>({k,x,z,l,ic});
+  const near = L => L.sort((a,b)=>dist(p.x,p.z,a.x,a.z)-dist(p.x,p.z,b.x,b.z))[0], O=(k,x,z,l,ic,id)=>({k,x,z,l,ic,id});
   const c=p.carry;
-  if (c && c.t==='cat' && S.cats.some(a=>a.i===c.i&&a.nw)) return outside(p.z)&&dist(p.x,p.z,CITY.coll.x,CITY.coll.z)<9 ? O('coll',CITY.coll.x,CITY.coll.z+1.1,'Sell it to the Collector, or bring it home!','coin') : O('home',-3.6*K,-2.4*K,'Bring it home!','heart');
+  if (c && c.t==='cat' && homeAt(p.x,p.z) && S.homes[homeAt(p.x,p.z)]) return null;
+  if (c && c.t==='cat' && S.cats.some(a=>a.i===c.i&&a.nw)) return outside(p.z)&&dist(p.x,p.z,CITY.coll.x,CITY.coll.z)<9 ? O('coll',CITY.coll.x,CITY.coll.z+1.1,'Sell it to the Collector, or take it to the shop!','coin') : O('home',-3.6*K,-2.4*K,'Take '+S.cats.find(a=>a.i===c.i).n+' to the shop!','heart');
   if (c && c.t==='cat') { const a=S.cats.find(a=>a.i===c.i); if (!a) return null; const w=wants(S,a); if (w>=0) { const h=homeOf(w); return O('give',h.x,h.z+.9,RESID[w]+' wants this hedgehog!','coin'); } return a.c<70 ? O('tub',TUB.x,TUB.z+1.2,'Bath time! Go to the tub.','tub') : null; }
   if (c) { const b=S.boxes.find(b=>b.i===c.i); if (!b) return null; if (b.k.startsWith('cat:')) return O('pen',-3.6*K,-2.4*K,'Bring your new friend to the play area.',b.my?'mystery':b.k); return S.shelf[b.k]>=SHELF ? O('full',SLOTS[4][0],SLOTS[4][1],'That shelf is full. Drop the box.','box') : O('sh'+b.k,PROD[b.k].x,PROD[b.k].z+1.1,'Take the box to '+PROD[b.k].n+'.',b.k); }
-  const near0=(S.wild||[]).slice().sort((a,b)=>dist(p.x,p.z,a.x,a.z)-dist(p.x,p.z,b.x,b.z))[0]; if (outside(p.z) && near0 && !S.cats.some(a=>a.m==='escape')) return O('wild',near0.x,near0.z,'Catch the special hedgehog!','cat:'+near0.b);
+  const near0=(S.wild||[]).slice().sort((a,b)=>dist(p.x,p.z,a.x,a.z)-dist(p.x,p.z,b.x,b.z))[0]; if (outside(p.z) && near0 && !S.cats.some(a=>a.m==='escape')) return O('wild',near0.x,near0.z,'Catch the special hedgehog!','cat:'+near0.b,near0.i);
   const free=S.boxes.filter(b=>!b.by && b.y<=0 && (b.k.startsWith('cat:')||S.shelf[b.k]<SHELF)), others=Object.keys(S.players).filter(i=>+i!==+id).map(i=>S.players[i]);
   const mine=(x,z)=>!others.some(o=>dist(o.x,o.z,x,z)<2);
   const box=()=>{ const b=near(free.filter(b=>mine(b.x,b.z))); return b && O('box',b.x,b.z,b.bb?'A baby hedgehog! Pick it up carefully.':b.k.startsWith('cat:')?'A new friend is here! Pick it up.':'Pick up the box.',b.my?'mystery':b.k.startsWith('cat:')?b.k:'box'); };
   const build=()=>{ const z=forSale(S.own).filter(z=>S.money>=ZONES[z].cost+(S.easy?0:80)&&mine(ZONES[z].x,ZONES[z].z)).sort((a,b)=>ZONES[a].cost-ZONES[b].cost)[0]; return z && O('build'+z,ZONES[z].x,ZONES[z].z+.7,'You can build the '+ZONES[z].n+'!','z:'+z); };
   if (S.phase==='prep') return box() || build() || O('open',SIGN.x,SIGN.z-.5,'Open the shop!','open');
   if (S.phase!=='open') return null;
-  const x=S.cats.find(a=>a.m==='escape' && mine(a.x,a.z)); if (x) return O('escape',x.x,x.z,x.n+' is running away! Catch it!','cat:'+x.b);
-  const n=S.cats.find(a=>a.m==='naughty' && mine(a.x,a.z)); if (n) return O('catch',n.x,n.z+.6,n.n+' ran away! Catch it!','cat:'+n.b);
+  const x=S.cats.find(a=>a.m==='escape' && mine(a.x,a.z)); if (x) return O('escape',x.x,x.z,x.n+' is running away! Catch it!','cat:'+x.b,x.i);
+  const n=S.cats.find(a=>a.m==='naughty' && mine(a.x,a.z)); if (n) return O('catch',n.x,n.z+.6,n.n+' is being naughty! Catch it!','cat:'+n.b,n.i);
   if (frontCust(S) && mine(REG.x,REG.z-1) && !(S.up.auto && S.cust.filter(c=>c.st==='pay').length<3)) return O('serve',REG.x,REG.z-1.05,'Help the customer at the counter!','coin');
   const b=box(); if (b) return b;
   const bz=build(); if (bz) return bz;
   if (S.feeder<30 && mine(FEED.x,FEED.z)) return O('feed',FEED.x+.8,FEED.z,'They are hungry. Fill the food bowl!','feed');
-  const d=near(S.cats.filter(a=>!a.by && a.m!=='adopt' && a.c<40 && mine(a.x,a.z))); if (d) return O('dirty',d.x,d.z,d.n+' needs a bath.','tub');
-  const by=near(S.cats.filter(a=>a.bb&&!a.by&&a.l<70&&a.c>=45&&mine(a.x,a.z))); if (by) return O('pet',by.x,by.z,'Baby '+by.n+' needs a cuddle!','heart');
+  const d=near(S.cats.filter(a=>!a.by && a.m!=='adopt' && a.c<40 && mine(a.x,a.z))); if (d) return O('dirty',d.x,d.z,d.n+' needs a bath.','tub',d.i);
+  const by=near(S.cats.filter(a=>a.bb&&!a.by&&a.l<70&&a.c>=45&&mine(a.x,a.z))); if (by) return O('pet',by.x,by.z,'Baby '+by.n+' needs a cuddle!','heart',by.i);
   const m=near(S.mess.filter(m=>mine(m.x,m.z))); if (m && !S.up.roomba) return O('clean',m.x,m.z,'Clean the floor!','clean');
   if (!S.easy) { const l=Object.keys(PROD).find(k=>S.lvl>=PROD[k].lvl && S.shelf[k]<3 && S.money>=PROD[k].cost && !S.boxes.some(b=>b.k===k)); if (l) return O('buy',PC.x+1.05,PC.z,'Buy more '+PROD[l].n+'.','pc'); if (nCats(S)<3 && S.money>=45 && !S.boxes.some(b=>b.k.startsWith('cat:'))) return O('buy',PC.x+1.05,PC.z,'Buy more hedgehogs.','pc'); }
   if (frontCust(S)) return O('serve',REG.x,REG.z-1.05,'Help the customer at the counter!','coin');
-  const w=near((S.wild||[]).filter(w=>mine(w.x,w.z)&&!S.cust.some(c=>c.st==='pay'))); if (w) return O('wild',w.x,w.z,'A special hedgehog is outside! Catch it!','cat:'+w.b);
+  for (const k in S.homes) if (S.homes[k].bowl<8 && S.homes[k].hogs.some(a=>a.h<45)) { const b=bowlOf(k), q=homeAt(p.x,p.z)===k?b:doorOf(k); if (mine(b.x,b.z)) return O('hfeed'+k,q.x,q.z,'Your hedgehogs at home are hungry!','feed'); }
+  const w=near((S.wild||[]).filter(w=>mine(w.x,w.z)&&!S.cust.some(c=>c.st==='pay'))); if (w) return O('wild',w.x,w.z,'A special hedgehog is outside! Catch it!','cat:'+w.b,w.i);
   const zs=near(Object.keys(S.own).filter(z=>!(S.zc[z]>0) && S.cats.some(a=>!a.by && (a.m==='play' && a.zn===z || a.m==='race' && z==='track'))).map(z=>({x:ZONES[z].x+(z==='track'?1:0),z:ZONES[z].z+(z==='track'?0:.1),id:z})));
   if (zs) return O('z'+zs.id,zs.x,zs.z,ZONES[zs.id].v,'z:'+zs.id);
   const s=near(S.cats.filter(a=>!a.by && a.m!=='adopt' && a.l<70)); return s ? O('pet',s.x,s.z,'Give '+s.n+' a cuddle.','heart') : null;
@@ -312,11 +319,12 @@ function objective(S, p, id) {
 /* --- partida --- */
 let nid = 1;
 function newGame(save, diff=1) {
-  const S = {phase:'prep', diff, easy:diff===0?1:0, sk:{price:0,charm:0,luck:0,hands:0,calm:0}, fx:{}, inv:[], lm:{}, dex:DEX0, dexb:DEX0, req:[null,null,null,null], goal:null, day:1, t:DAYLEN, money:60, xp:0, lvl:1, rep:3, feeder:80,
+  const S = {phase:'prep', diff, easy:diff===0?1:0, sk:{price:0,charm:0,luck:0,hands:0,calm:0}, fx:{}, inv:[], lm:{}, dex:DEX0, dexb:DEX0, req:[null,null,null,null], goals:[], lay:{}, deco:[], homes:{}, day:1, t:DAYLEN, money:60, xp:0, lvl:1, rep:3, feeder:80,
     shelf:{food:8,toy:6,can:0,bed:0,scratch:0}, pr:{food:1,toy:1,can:1,bed:1,scratch:1,cats:1},
     cats:[], cust:[], boxes:[], mess:[], up:{}, players:{}, st:null, robot:null, wild:[], _wt:rnd(25,45), own:{}, zc:{}, ball:{x:ZONES.soccer.x,z:ZONES.soccer.z,vx:0,vz:0}, _spawn:3, _mis:35, _ev:[], _seen:{}};
   S.st = freshStats();
   if (save) {
+    loadDeco(S,save);
     for (const k of ['day','money','xp','lvl','rep','feeder','shelf','pr','up']) if (save[k]!==undefined) S[k]=save[k];
     for (const k in S.sk) if (save.sk&&num(save.sk[k])) S.sk[k]=clamp(save.sk[k]|0,0,10);
     for (const k of ['dex','dexb']) if (typeof save[k]==='string'&&/^[0-9A]+$/.test(save[k])) S[k]=(save[k]+DEX0).slice(0,ALL.length);
@@ -330,18 +338,25 @@ function newGame(save, diff=1) {
     addBox(S,'food',BOXN);
   }
   for (const c of S.cats) dexAdd(S,c.b,c.bb?0:c.q,!!c.bb); if (!save||save.dex===undefined) S._ev=S._ev.filter(e=>e[0]!=='dex');
-  newDay(S);
+  if (!save||save.deco===undefined) S.deco=DECO0();
+  syncWorld(S);
+  if (save&&Array.isArray(save.goals)&&save.goals.length===3&&save.goals.every(g=>g&&Object.hasOwn(GOALS,g.k)&&num(g.n)&&num(g.h)&&num(g.r)&&g.r<=goalPay(S)*2)) S.goals=save.goals.map(g=>({k:g.k,n:g.n,h:g.h,r:g.r,ok:g.ok?1:0})); else if (save) newGoals(S); else newDay(S);
   return S;
 }
 function saveOf(S) {
-  const o={ver:2,diff:S.diff,dex:S.dex,dexb:S.dexb,lm:S.lm,sk:S.sk,req:S.req}; for (const k of ['day','money','xp','lvl','rep','feeder','shelf','pr','up','own']) o[k]=S[k];
+  const o={ver:2,diff:S.diff,dex:S.dex,dexb:S.dexb,goals:S.goals,...saveDeco(S),lm:S.lm,sk:S.sk,req:S.req}; for (const k of ['day','money','xp','lvl','rep','feeder','shelf','pr','up','own']) o[k]=S[k];
   o.cats=S.cats.filter(c=>!c.sold).map(c=>({n:c.n,b:c.b,h:c.h|0,c:c.c|0,l:c.l|0,q:c.q,w:c.w,bb:c.bb?Math.max(1,c.bb|0):undefined})); o.boxes=S.boxes.map(b=>({k:b.k,n:b.n,q:b.q,bb:b.bb,my:b.my}));
   return o;
 }
 /* cada mañana: meta del día y pedidos de los vecinos */
+/* tres misiones por día, distintas entre sí. Cada una paga y completar las tres paga un extra */
+const goalPay = S => Math.round((12+6*S.lvl)/5)*5;
+function newGoals(S) {
+  const was=(S.goals||[]).map(g=>g.k), L=Object.keys(GOALS).filter(k=>(k!=='play'||Object.keys(S.own).length)&&(k!=='invite'&&k!=='wild'||S.day>2)).sort(()=>Math.random()-.5).sort((a,b)=>was.includes(a)-was.includes(b)).slice(0,3);
+  S.goals=L.map(k=>({k,h:0,ok:0,r:Math.round(goalPay(S)*(k==='wild'?1.6:1)/5)*5,n:k==='wild'||k==='invite'?1:k==='feed'?2:k==='items'?Math.min(22,6+S.lvl*2):k==='stock'?Math.min(24,8+S.lvl*2):Math.min(9,Math.max(2,Math.round((3+S.lvl)*GOALS[k].k+1)))}));
+}
 function newDay(S) {
-  S.fx={}; S.inv=[]; const L=Object.keys(GOALS).filter(k=>(k!=='play'||Object.keys(S.own).length)&&(k!=='invite'&&k!=='wild'||S.day>2)&&k!==(S.goal&&S.goal.k)), k=pick(L), n=k==='wild'||k==='invite'?1:Math.min(k==='items'?22:9,Math.max(k==='items'?5:2,Math.round((3+S.lvl)*GOALS[k].k+(k==='items'?3:1))));
-  S.goal={k,n,h:0,r:Math.round((18+11*S.lvl)*(k==='wild'?1.6:1)/5)*5,ok:0};
+  S.fx={}; S.inv=[]; newGoals(S);
   S.req=S.req.map(q=>q&&--q.d>0?q:null); const open=S.day<3?1:S.day<8?2:S.day<20?3:4;
   for (let i=0;i<open;i++) if (!S.req[i] && (S.day===1||Math.random()<.6)) { const own=S.cats.map(a=>a.b).filter(k=>BREED[k].lvl<=S.lvl), b=own.length&&Math.random()<.35?pick(own):pick(JOBS.filter(k=>BREED[k].lvl<=S.lvl)), q=Math.random()<.5?0:Math.random()<.65?1:Math.random()<.7||S.lvl<6?2:3; S.req[i]={b,q,pay:Math.round(BREED[b].sell*RANK[q].x*2.2*mult(S)/5)*5,d:5}; }
 }
@@ -354,7 +369,7 @@ function babyGrow(S,a,v) {
   if (!a.bb) return; a.bb=Math.min(100,a.bb+v); if (a.bb<100) return;
   a.bb=undefined; a.q=Math.max(2,rollRank(S.sk.luck),rollRank(S.sk.luck),rollRank(S.sk.luck)); a.l=100; a._age=99; ev(S,'grown',a.x,a.z,[a.n,a.q]); dexAdd(S,a.b,a.q); gain(S,null,25);
 }
-function goalTick(S,k) { const g=S.goal; if (!g||g.ok||g.k!==k) return; if (++g.h>=g.n) { g.ok=1; S.money+=g.r; S.st.inc+=g.r; ev(S,'goaldone',0,0,g.r); gain(S,null,10+S.lvl*3); } }
+function goalTick(S,k) { const g=S.goals.find(g=>g.k===k&&!g.ok); if (!g||++g.h<g.n) return; g.ok=1; const all=S.goals.every(g=>g.ok), v=g.r, x=all?goalPay(S):0; S.money+=v+x; S.st.inc+=v+x; ev(S,'goaldone',0,0,[v,x]); gain(S,null,6+S.lvl*2); }
 const freshStats = () => ({rent:0, inc:0, out:0, items:0, adopt:0, ok:0, bad:0});
 const ev = (S,e,x,z,v) => { S._ev.push([e, +(x||0).toFixed(1), +(z||0).toFixed(1), v]); };
 function addCat(S,b,x,z,o) {
@@ -373,7 +388,10 @@ function addPlayer(S,id,o) {
     carry:null, fun:0, ak:'', ai:0, pg:0, tk:'', em:0, act:0, _a:'', _g:0, _emt:0, sc:0};
   ev(S,'join',5.5,5.6,S.players[id].n);
 }
+/* un erizo que se muda a una casa deja de estar en venta */
+function moveIn(S,p,k) { const a=S.cats.find(a=>p.carry&&a.i===p.carry.i), H=S.homes[k]; if (!a||!H||a.bb||H.hogs.length>=HOME[k].cap) return false; S.cats.splice(S.cats.indexOf(a),1); p.carry=null; a.by=0; a.nw=0; a.hm=k; a.m='idle'; a._t=1; a._p=null; [a.x,a.z]=collide(p.x+Math.sin(p.r)*.5,p.z+Math.cos(p.r)*.5,.25); H.hogs.push(a); ev(S,'movein',a.x,a.z,[a.n,k]); gain(S,p,8); return true; }
 function dropCarry(S,p) {
+  { const k=homeAt(p.x,p.z); if (p.carry&&p.carry.t==='cat'&&S.homes[k]&&moveIn(S,p,k)) return; }
   const c=p.carry; if (!c) return; p.carry=null;
   const out=outside(p.z), fx=clamp(p.x+Math.sin(p.r)*.7,out?-CITY.x:WEST+.4,out?CITY.x:8.6*K), fz=clamp(p.z+Math.cos(p.r)*.7,out?7*K+.4:-6.5*K,out?CITY.z:6.6*K), [x,z]=collide(fx,fz,.35);
   if (c.t==='box') { const b=S.boxes.find(b=>b.i===c.i); if (b) { b.by=0; b.x=x; b.z=z; b.y=0; p._a=''; } }
@@ -391,18 +409,19 @@ function handle(S,id,m) {
   if (m.t==='p' && num(m.x)&&num(m.z)&&num(m.r)) { [p.x,p.z]=collide(clamp(m.x,-CITY.x,CITY.x),clamp(m.z,-7*K,CITY.z),.24); p.r=m.r; p.mv=m.mv?1:0; }
   else if (m.t==='stop') { p._a=''; p._T=null; }
   else if (busy && (m.t==='a'||m.t==='q'||m.t==='throw')) return;
-  else if (m.t==='a') { p._T=null; const t=findTarget(S,p); p._a=t&&!LOCAL[t.k]?t.k:'?'; p._g=.4; }   /* un toque: la acción se completa sola */
+  else if (m.t==='a') { p._T=null; const t=m.b?findTarget(S,p,{k:'build',id:m.b}):findTarget(S,p); if (t&&t.k==='build'&&!m.b) return; if (m.b&&t) p._T=t; p._a=t&&!LOCAL[t.k]?t.k:'?'; p._g=.4; }   /* un toque: la acción se completa sola */
   else if (m.t==='q') { if (p.carry) dropCarry(S,p); else { const a=nearCat(S,p); if (a) grab(S,p,a); } }
   else if (m.t==='throw') throwCat(S,p,num(m.r)?m.r:p.r,num(m.d)?clamp(m.d,1.6,4.7):4.7);
+  else if (m.t==='deco') decoMsg(S,id,m);
   else if (m.t==='invite') inviteNpc(S,p,m);
   else if (m.t==='em') { p.em=clamp(m.k|0,1,6); p._emt=2.6; if (p.em===1) ev(S,'meow',p.x,p.z); }
   else if (m.t==='price' && Object.hasOwn(S.pr,m.k)) S.pr[m.k]=clamp(m.v|0,0,2);
-  else if (m.t==='next' && S.phase==='end') { S.phase='prep'; const q=MILE[S.day]; S.day++; newDay(S); if (q) { addBox(S,'cat:'+fresh(S),1,q); ev(S,'gift',0,0,q); } babyDay(S); S.t=DAYLEN; S.st=freshStats(); for (const k in S.players) S.players[k].sc=0; ev(S,'day',0,0,S.day); }
+  else if (m.t==='next' && S.phase==='end') { S.phase='prep'; const q=MILE[S.day]; S.day++; homeGift(S); newDay(S); if (q) { addBox(S,'cat:'+fresh(S),1,q); ev(S,'gift',0,0,q); } babyDay(S); S.t=DAYLEN; S.st=freshStats(); for (const k in S.players) S.players[k].sc=0; ev(S,'day',0,0,S.day); }
   else if (m.t==='buy' && typeof m.k==='string') buy(S,id,m.k);
 }
-function grab(S,p,a) { a.by=p.id; a.m='held'; a.top=0; a._p=null; p.carry={t:'cat',i:a.i}; p._a=''; ev(S,'meow',a.x,a.z); }
+function grab(S,p,a) { if (a.hm) { if (nCats(S)>=catCap(S)) return ev(S,'no',0,0,[p.id,'No more room for hedgehogs in the shop']); const H=S.homes[a.hm]; H.hogs=H.hogs.filter(b=>b!==a); a.hm=undefined; S.cats.push(a); } a.by=p.id; a.m='held'; a.top=0; a._p=null; p.carry={t:'cat',i:a.i}; p._a=''; ev(S,'meow',a.x,a.z); }
 /* lanzar un erizo: vuela en arco; otro jugador con las manos libres lo atrapa en el aire */
-const FLY = .62;
+const FLY = .62, BATH = 4.2;
 function throwCat(S,p,r,d) {
   const c=p.carry; if (!c||c.t!=='cat') return; const a=S.cats.find(a=>a.i===c.i); if (a&&a.bb) return ev(S,'no',0,0,[p.id,'Babies need gentle hands!']); p.carry=null; p._a=''; if (!a) return;
   a.by=0; a.m='fly'; a.ft=0; a.thr=p.id; a.x=p.x; a.z=p.z; a.r=r; a._vx=Math.sin(r)*d/FLY; a._vz=Math.cos(r)*d/FLY; a._p=null; ev(S,'throw',p.x,p.z);
@@ -415,7 +434,7 @@ function flying(S,a,dt) {
   if (a.ft<FLY) return;
   if (Math.abs(z-7*K)<.5) z=7*K+(out?.7:-.5);
   [a.x,a.z]=collide(x,z,.25); a.m='idle'; a._t=.6; ev(S,'land',a.x,a.z);
-  if (a.c<95 && dist(x,z,TUB.x,TUB.z)<1.35) { a.c=100; a.x=TUB.x; a.z=TUB.z+1; a.m='shake'; a._t=1.3; ev(S,'wash',TUB.x,TUB.z); goalTick(S,'wash'); }
+  if (a.c<95 && dist(x,z,TUB.x,TUB.z)<1.35) { if (S.cats.some(b=>b!==a&&b.m==='bath')||Object.values(S.players).some(p=>p.ak==='wash')) { [a.x,a.z]=collide(TUB.x+rnd(-.8,.8),TUB.z+1.1,.25); } else { a.m='bath'; a._t=BATH; a.bt=0; a.x=TUB.x; a.z=TUB.z; a.r=0; a.nw=0; ev(S,'splash',TUB.x,TUB.z); } }
   else if (outside(a.z)) { if (a.nw && S.phase==='open') { S.wild.push({i:nid++,b:a.b,q:a.q,n:a.n,x:a.x,z:a.z,r:0,m:'tired',_t:1.4,_life:60,_st:0,_p:null}); a._gone=1; } else { a.nw=0; a.m='home'; a._p=null; } }
   else a.nw=0;
 }
@@ -438,6 +457,7 @@ function buildZone(S,id,z,p) {
 }
 function buy(S,id,k) {
   if (k.startsWith('z:')) { const z=k.slice(2); if (Object.hasOwn(ZONES,z)) buildZone(S,id,z,S.players[id]); return; }
+  if (k.startsWith('h:')) { const q=k.slice(2), o=HOME[q]; if (!Object.hasOwn(HOME,q)||S.homes[q]) return; if (S.money<o.cost) return ev(S,'no',0,0,[+id,'You need $'+o.cost.toLocaleString('en-US')]); S.money-=o.cost; S.st.out+=o.cost; S.homes[q]={bowl:60,hogs:[]}; syncWorld(S); ev(S,'house',doorOf(q).x,doorOf(q).z,q); gain(S,S.players[id],30); return; }
   if (k.startsWith('l:')) { const q=k.slice(2), o=LAND[q]; if (!Object.hasOwn(LAND,q)||S.lm[q]||q!==nextLand(S)) return; if (S.money<o.cost) return ev(S,'no',0,0,[+id,'Not enough money']); S.money-=o.cost; S.st.out+=o.cost; S.lm[q]=1; syncWorld(S); for (const e of [...Object.values(S.players),...S.cust,...S.wild]) { [e.x,e.z]=collide(e.x,e.z,.3); if (e._p&&e._p.length) go(e,...e._p.at(-1)); } ev(S,'landmark',o.x,o.z,q); gain(S,S.players[id],60); return; }
   if (k.startsWith('m:')) { const q=k.slice(2), no=w=>ev(S,'no',0,0,[+id,w]); if (!Object.hasOwn(MBOX,q)) return; const v=mCost(S,q); if (S.money<v) return no('Not enough money'); if (S.boxes.length>=12) return no('Too many boxes waiting'); if (nCats(S)+S.boxes.filter(b=>b.k.startsWith('cat:')).length>=catCap(S)) return no('No more room for hedgehogs');
     const L=q==='any'?THEMED(S.lvl):missing(S); if (!L.length) return no('You have all of them! Level up for more'); S.money-=v; S.st.out+=v; addBox(S,'cat:'+pick(L),1); S.boxes.at(-1).my=1; ev(S,'buy',0,0,+id); return; }
@@ -471,12 +491,14 @@ function doAct(S,p,t) {
     const c=addCat(S,b.k.slice(4),p.x+Math.sin(p.r)*.6,p.z+Math.cos(p.r)*.6,b.bb?{h:70,c:90,l:60,q:0,bb:1}:b.q===undefined?undefined:{h:85,c:90,l:60,q:b.q}); [c.x,c.z]=collide(c.x,c.z,.3); if (c.x>PEN.x1-.4) c.x=PEN.x1-.4;
     ev(S,'newcat',c.x,c.z,[c.n,c.q,c.bb?1:0,c.b]); dexAdd(S,c.b,c.q,!!c.bb); gain(S,p,3);
   }
-  else if (t.k==='stock') {
+  else if (t.k==='stock') { goalTick(S,'stock');
     const b=S.boxes.find(b=>b.i===p.carry.i); S.shelf[t.id]++; b.n--; ev(S,'stock',p.x,p.z,t.id); p.sc+=.5;
     if (b.n<=0) { S.boxes.splice(S.boxes.indexOf(b),1); p.carry=null; gain(S,p,2); }
   }
   else if (t.k==='clean') { const gone=S.mess.find(m=>m.i===t.id); S.mess=S.mess.filter(m=>m.i!==t.id); ev(S,'clean',...(m=>m?[m.x,m.z]:[p.x,p.z])(gone)); goalTick(S,'clean'); gain(S,p,2); }
-  else if (t.k==='pet') { const a=S.cats.find(a=>a.i===t.id); const low=a.l<80; a.l=Math.max(a.l,Math.min(loveCap(S,a),a.l+28)); ev(S,'heart',a.x,a.z); goalTick(S,'pet'); babyGrow(S,a,5); if (low) gain(S,p,1); }
+  else if (t.k==='movein') moveIn(S,p,t.id);
+  else if (t.k==='hfeed') { const H=S.homes[t.id], v=hfeedCost(S,t.id); if (S.money<v) return ev(S,'no',0,0,[p.id,'Not enough money']); S.money-=v; S.st.out+=v; H.bowl=100; const b=bowlOf(t.id); ev(S,'feed',b.x,b.z); H.hogs.filter(a=>a.h<85).forEach((a,i)=>{ a.m='toeat'; go(a,b.x+(i-1)*.36,b.z+.55); }); gain(S,p,2); }
+  else if (t.k==='pet') { const a=allCats(S).find(a=>a.i===t.id); if (!a) return; const low=a.l<80; a.l=Math.max(a.l,Math.min(a.hm?100:loveCap(S,a),a.l+28)); ev(S,'heart',a.x,a.z); goalTick(S,'pet'); babyGrow(S,a,5); if (low) gain(S,p,1); }
   else if (t.k==='play') { const z=ZONES[t.id]; S.zc[t.id]=30; p.fun=1.4; for (const a of S.cats) if (!a.by && zoneAt(a.x,a.z)===t.id) a.l=Math.max(a.l,Math.min(loveCap(S,a),a.l+22));
     if (t.id==='soccer') { const q=Math.atan2(z.x-S.ball.x,(S.ball.z>z.z?1:-1)*z.d/2+z.z-S.ball.z); S.ball.vx=Math.sin(q)*6; S.ball.vz=Math.cos(q)*6; } ev(S,'play',p.x,p.z,t.id); goalTick(S,'play'); pay(S,1,p.x,p.z); gain(S,p,3); }
   else if (t.k==='snatch') { const w=S.wild.find(w=>w.i===t.id); if (!w) return; S.wild=S.wild.filter(q=>q!==w); const c=addCat(S,w.b,w.x,w.z,{n:w.n,h:70,c:80,l:45,q:w.q,w:1}); c.nw=1; goalTick(S,'wild'); c.by=p._id; c.m='held'; p.carry={t:'cat',i:c.i}; ev(S,'snatch',w.x,w.z,[c.n,c.q]); dexAdd(S,c.b,c.q); gain(S,p,8+w.q*4); }
@@ -487,7 +509,7 @@ function doAct(S,p,t) {
   else if (t.k==='catch') { const a=S.cats.find(a=>a.i===t.id); a.m='home'; a._p=null; a.top=0; ev(S,'caught',a.x,a.z,a.n); gain(S,p,3); }
   else if (t.k==='lift') { const a=S.cats.find(a=>a.i===t.id); if (a) grab(S,p,a); }
   else if (t.k==='wash') { const a=S.cats.find(a=>a.i===t.id); a.c=100; a.l=Math.min(100,a.l+10); a.by=0; p.carry=null; a.x=TUB.x; a.z=TUB.z+1; a.r=0; a.m='shake'; a._t=1.3; a._p=null; ev(S,'wash',TUB.x,TUB.z); goalTick(S,'wash'); babyGrow(S,a,6); gain(S,p,3); }
-  else if (t.k==='feed') { const v=S.easy?0:4; if (S.money<v) { ev(S,'no',0,0,[p._id,'Not enough money']); return; } S.money-=v; S.st.out+=v; S.feeder=100; ev(S,'feed',FEED.x,FEED.z); S.cats.filter(a=>!a.by&&a.h<88&&['idle','walk','sleep','play','race','going'].includes(a.m)).sort((a,b)=>a.h-b.h).slice(0,4).forEach((a,i)=>{ a.m='toeat'; a.zn=''; go(a,FEED.x+.62,FEED.z+(i-1.5)*.36); }); gain(S,p,1); }
+  else if (t.k==='feed') { const v=S.easy?0:4; if (S.money<v) { ev(S,'no',0,0,[p._id,'Not enough money']); return; } S.money-=v; S.st.out+=v; S.feeder=100; goalTick(S,'feed'); ev(S,'feed',FEED.x,FEED.z); S.cats.filter(a=>!a.by&&a.h<88&&['idle','walk','sleep','play','race','going','show'].includes(a.m)).sort((a,b)=>a.h-b.h).slice(0,4).forEach((a,i)=>{ a.m='toeat'; a.zn=''; go(a,FEED.x+.62,FEED.z+(i-1.5)*.36); }); gain(S,p,1); }
   else if (t.k==='serve') scan(S,S.cust.find(c=>c.i===t.id),p);
 }
 function scan(S,c,p) {
@@ -518,19 +540,20 @@ function step(S,dt) {
     if (p.fun>0) p.fun=Math.max(0,p.fun-dt); if (p._emt>0 && (p._emt-=dt)<=0) p.em=0;
     let t=null; if (p._a && p._T) { t=findTarget(S,p,p._T); if (!t) { if (p._T.k!=='serve'&&p._T.k!=='stock') p._a=''; p._T=null; } } if (!t && p._a) t=findTarget(S,p);
     const atReg=p._a==='serve'&&dist(p.x,p.z,REG.x,REG.z-1)<2; p._g-=dt;
-    if (t && p._a==='?' && t.k!=='pc') p._a=t.k;
+    if (t && p._a==='?' && !LOCAL[t.k] && t.k!=='build') p._a=t.k;
     if (t && t.k===p._a) {
       const key=t.k+t.id; if (p.tk!==key) { p.tk=key; p.pg=0; }
-      p.pg+=dt/t.d; p.act=1; p.ak=t.k; p.ai=t.id; p._T=t; if (t.k==='pet') { const a=S.cats.find(a=>a.i===t.id); if (a) { a._hold=.25; a.r=Math.atan2(p.x-a.x,p.z-a.z)+.9; } } if (t.k==='serve') served=true;
+      p.pg+=dt/t.d; p.act=1; p.ak=t.k; p.ai=t.id; p._T=t; if (t.k==='pet') { const a=allCats(S).find(a=>a.i===t.id); if (a) { a._hold=.25; a.r=Math.atan2(p.x-a.x,p.z-a.z)+.9; } } if (t.k==='serve') served=true;
       if (p.pg>=1) { p.pg=0; doAct(S,p,t); if (t.k!=='stock'&&t.k!=='serve') { p._a=''; p._T=null; } }
     } else { p.pg=0; p.tk=''; p.act=0; p.ak=''; if (!atReg && p._g<=0) p._a=''; }
   }
   /* modo fácil: el camión repone solo y siempre hay amigos */
   if (S.easy && S.phase!=='end' && (S._aid=(S._aid||0)-dt)<=0) {
     S._aid=2; const n=S.boxes.length;
-    for (const k in PROD) if (S.lvl>=PROD[k].lvl && S.shelf[k]<4 && S.boxes.length<4 && !S.boxes.some(b=>b.k===k)) { const v=PROD[k].cost; if (S.money>=v) { S.money-=v; S.st.out+=v; ev(S,'paid',0,0,[k,v]); } addBox(S,k,BOXN); break; }
+    for (const k in PROD) if (S.lvl>=PROD[k].lvl && S.shelf[k]<4 && S.boxes.length<4 && !S.boxes.some(b=>b.k===k)) { ev(S,'paid',0,0,k); addBox(S,k,BOXN); break; }   /* en fácil es regalo: tu dinero solo baja si tú compras */
     if (S.boxes.length===n && n<5 && nCats(S)+S.boxes.filter(b=>b.k.startsWith('cat:')).length<3+(S.lvl>2)+(S.lvl>4)) addBox(S,'cat:'+pick(POOL(S.lvl)),1);
   }
+  { const w=S.phase==='end'?0:(S.phase==='open'?1:.35)*D(S).wear; stepHomes(S,dt,w); }
   /* cajas */
   for (const b of S.boxes) if (!b.by && b.y>0) { b._v+=18*dt; b.y=Math.max(0,b.y-b._v*dt); if (!b.y) ev(S,'thud',b.x,b.z); }
   /* gatos */
@@ -547,15 +570,18 @@ function step(S,dt) {
     if (a._hold>0) { a._hold-=dt; continue; }
     a._t-=dt;
     if (a.m==='fly') { flying(S,a,dt); continue; }
-    if (a.m==='shake') { if (a._t<=0) { a.m='home'; a._p=null; } }
+    if (a.m==='bath') { a.bt=clamp(1-a._t/BATH,0,1); if (a._t<=0) { a.bt=undefined; a.c=100; a.l=Math.min(100,a.l+14); a.x=TUB.x; a.z=TUB.z+1; a.m='shake'; a._t=1.3; ev(S,'wash',TUB.x,TUB.z); goalTick(S,'wash'); babyGrow(S,a,6); } }
+    else if (a.m==='shake') { if (a._t<=0) { a.m='home'; a._p=null; } }
     else if (a.m==='idle'||a.m==='sleep') {
       if (a._t<=0) {
         if (a.h<55 && S.feeder>5) { a.m='toeat'; go(a,FEED.x+.62,FEED.z+rnd(-.55,.55)); }
         else if (Object.keys(S.own).length && !(a._rest>0) && Math.random()<.4) { a._rest=rnd(28,50);   /* de vez en cuando se anima a jugar; el resto del tiempo pasea */
           a.zn=S.own[favOf(a)]&&Math.random()<.8?favOf(a):pick(Object.keys(S.own)); a.m='going'; go(a,...zoneSpot(a.zn)); }
+        else if ((a._sh=(a._sh??rnd(0,3))-1)<=0) { a._sh=rnd(3,7); a.m='show'; a._t=3.6; }
         else { a.m='walk'; go(a,...(openCols(S.own)&&Math.random()<.3?[rnd(WEST+.8,-9*K),rnd(-.35,.35)]:rugSpot())); }
       }
-    } else if (a.m==='walk') { if (stepTo(a,1,dt)) { a.m=Math.random()<.18?'sleep':'idle'; a._t=a.m==='sleep'?rnd(5,9):rnd(.6,2.6); } }
+    } else if (a.m==='show') { if (a._t<=0) { a.m='idle'; a._t=rnd(.6,1.6); } }
+    else if (a.m==='walk') { if (stepTo(a,1,dt)) { a.m=Math.random()<.18?'sleep':'idle'; a._t=a.m==='sleep'?rnd(5,9):rnd(.6,2.6); } }
     else if (a.m==='going') { if (stepTo(a,2.6,dt)) { if (a.zn==='track') { a.m='race'; a._w=Math.atan2((a.z-TRACK.z)/TRACK.b,(a.x-TRACK.x)/TRACK.a); a._t=rnd(4,7); a._v=a.b==='skater'?5:rnd(3.4,4.6); } else { a.m='play'; a._t=rnd(5,9); a._w=rnd(0,6); a.r=a.zn==='art'||a.zn==='garden'?Math.PI:0; } } }
     else if (a.m==='play') {              /* cada zona se juega distinto */
       const o=ZONES[a.zn]; if (a._t<=0 || (a.h<30&&S.feeder>5)) { a.m='idle'; a._t=.5; }
@@ -607,7 +633,7 @@ function step(S,dt) {
     S._esc=rnd(25,37); const L=S.cats.filter(a=>a.q<3&&!a.by&&!a.bb&&!(a._hold>0)&&!S.fx.honey&&['idle','walk'].includes(a.m)&&(a._age||0)>40), a=pick(L);
     if (a && nCats(S)>1 && !S.cats.some(a=>a.m==='escape') && Math.random()<.54*D(S).esc*(1.25-a.l/100)*(S.up.tree?.5:1)) { a.m='escape'; a._st=1; go(a,DOOR.x,8.3*K); ev(S,'escape',a.x,a.z,a.n); }
   }
-  const push=a=>!a.by && inPen(a.x,a.z) && a.m!=='naughty' && a.m!=='escape' && a.m!=='adopt' && a.m!=='fly' && a.m!=='shake' && !(a.m==='play' && (a.zn==='pool'||a.zn==='moon'));
+  const push=a=>!a.by && inPen(a.x,a.z) && a.m!=='naughty' && a.m!=='escape' && a.m!=='adopt' && a.m!=='fly' && a.m!=='shake' && a.m!=='bath' && !(a.m==='play' && (a.zn==='pool'||a.zn==='moon'));
   for (const a of S.cats) for (const b of S.cats) if (a.i<b.i && push(a) && push(b)) {
     const d=dist(a.x,a.z,b.x,b.z); if (d<.65) { const s=(.65-d)*4*dt, ux=d>.01?(a.x-b.x)/d:1, uz=d>.01?(a.z-b.z)/d:0; [a.x,a.z]=collide(a.x+ux*s,a.z+uz*s,.2); [b.x,b.z]=collide(b.x-ux*s,b.z-uz*s,.2); }
   }
@@ -621,7 +647,7 @@ function step(S,dt) {
     S._mis-=dt;
     if (S._mis<=0) {
       S._mis=rnd(32,55)*(S.easy?1.3:1)*(S.up.tree?1.7:1)/(1+.12*(np-1));
-      const cs=S.cats.filter(a=>!a.bb&&!(a._hold>0)&&['idle','walk','race','play'].includes(a.m)), sh=Object.keys(PROD).filter(k=>S.shelf[k]>1);
+      const cs=S.cats.filter(a=>!a.bb&&!(a._hold>0)&&['idle','walk','race','play','show'].includes(a.m)), sh=Object.keys(PROD).filter(k=>S.shelf[k]>1);
       if (cs.length && sh.length) { cs.sort((a,b)=>a.l-b.l); const a=cs[0], k=pick(sh); a.m='naughty'; a.tg=k; a.top=0; go(a,PROD[k].x+rnd(-.6,.6),PROD[k].z+.85); ev(S,'naughty',a.x,a.z,a.n); }
     }
   }
@@ -635,13 +661,13 @@ function step(S,dt) {
   if (open) {
     S.t-=dt; S._spawn-=dt;
     if (S._spawn<=0 && S.t>12 && S.cust.filter(c=>c.st!=='out'&&!c.ni).length<(S.easy?3+2*np:9)+(S.lvl/4|0)) {
-      S._spawn=rnd(.75,1.25)*(S.easy?14:14.5)/(1+.05*(S.lvl-1)+.05*Object.keys(S.own).length+.3*(np-1)+(S.rep-3)*.12+(S.up.sign?.3:0)+.05*(S.sk.charm||0)+.07*Object.keys(S.lm).length);
+      S._spawn=rnd(.75,1.25)*(S.easy?14:14.5)/(1+.05*(S.lvl-1)+.05*Object.keys(S.own).length+.3*(np-1)+(S.rep-3)*.12+(S.up.sign?.3:0)+.05*(S.sk.charm||0)+.07*Object.keys(S.lm).length+charm(S));
       spawn(S);
     }
     if (S.t<=0) { S.t=0; for (const c of S.cust) if (c.st!=='out'&&c.st!=='pay') { const r=S.rep; leave(S,c,true); S.st.ok--; c.mood=0; S.rep=r; } if (!S.cust.some(c=>c.st==='pay')) { S.phase='end'; if (!S.easy) { const v=Math.min(Math.floor(S.money),Math.round((12+9*Object.keys(S.own).length+S.day*1.6)*D(S).bill)); S.money-=v; S.st.out+=v; S.st.rent=v; } ev(S,'end',0,0); for (const a of S.cats) if (a.m==='naughty'||a.m==='escape'||a.nw&&!a.by) { a.m='home'; a.nw=0; a._p=null; } } }
   }
   const line=S.cust.filter(c=>c.st==='pay').sort((a,b)=>a._q-b._q);
-  line.forEach((c,i)=>{ if (c.q!==i) { c.q=i; c.at=0; go(c,REG.x+i*.95,REG.z+1.05+(i?.1:0)); } });
+  line.forEach((c,i)=>{ if (c.q!==i) { c.q=i; c.at=0; go(c,...queueAt(i)); } });
   const slow=(1-.05*(S.sk.calm||0))*(S.fx.tea?.5:1);
   for (const c of [...S.cust]) {
     c._t-=dt;
@@ -652,7 +678,7 @@ function step(S,dt) {
       const w=c.want[0];
       if (w==='cat') {
         if (S.pr.cats===2 && !c._ok && Math.random()<.35) { leave(S,c,false,'Too expensive!'); continue; } c._ok=1;
-        const a=S.cats.filter(a=>['idle','walk','sleep','eat','race','play','going'].includes(a.m)&&!a.by&&!a.bb&&!(a._hold>0)&&(a._age||0)>70&&happy(a)>=45).sort((a,b)=>happy(b)-happy(a))[0];
+        const a=S.cats.filter(a=>['idle','walk','sleep','eat','race','play','going','show'].includes(a.m)&&!a.by&&!a.bb&&!(a._hold>0)&&(a._age||0)>70&&happy(a)>=45).sort((a,b)=>happy(b)-happy(a))[0];
         if (a) { a.m='adopt'; a._p=null; c.cat=a.i; c.want.shift(); c.no=0; ev(S,'heart',a.x,a.z); toPay(S,c); } else { c.no=1; c._w=(c._w||0)+dt; if (!S.easy) c.p-=dt*1.6*slow; else if (c._w>25) { const q=S.rep; leave(S,c,true,'See you later!'); S.st.ok--; c.mood=0; S.rep=q; } }
       } else {
         const f=S.pr[w];
