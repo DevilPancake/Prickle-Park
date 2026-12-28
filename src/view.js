@@ -41,7 +41,9 @@ const LOOK={ painter:{a:'#e8c27a',t:'#ff7f6b',s:'#8a4fa8'}, gardener:{a:'#f0b92c
   runner:{a:'#ef7f2e',t:'#ffd9a0',s:'#128a86'}, skater:{a:'#8f62cf',t:'#e6d0ff',s:'#ffb52e'}, dj:{a:'#d8508f',t:'#ffe06b',s:'#2a2d44'}, astro:{a:'#1f7f86',t:'#ffd76b',s:'#f4f6f8'} };
 const SCARF=Object.fromEntries(HERO.map(k=>[k,LOOK[k].s]));
 const RAIN=['#ff6b5e','#ffb03d','#ffe066','#6ccf70','#4fb8e0','#a878e0'], SKN='#fbe3c2';
-const bolt=(x,y,z,s,c='#fffdf2')=>[[bx(.05*s,.1*s,.03*s),c,[x+.012*s,y+.04*s,z],[0,0,-.45]],[bx(.05*s,.1*s,.03*s),c,[x-.012*s,y-.04*s,z],[0,0,-.45]],[bx(.09*s,.028*s,.03*s),c,[x,y,z],[0,0,.2]]];
+/* estrella redondeada: emblema del parque en monedas, delantales, cuadros y podio */
+const STAR=(()=>{ const h=new T3.Shape(); for (let i=0;i<10;i++) { const a=i*Math.PI/5, q=i%2?.052:.1; h[i?'lineTo':'moveTo'](Math.sin(a)*q,Math.cos(a)*q); } h.closePath(); return new T3.ExtrudeGeometry(h,{depth:.012,bevelEnabled:true,bevelSize:.012,bevelThickness:.008,bevelSegments:3}); })();
+const bolt=(x,y,z,s,c='#fffdf2')=>[[STAR,c,[x,y,z],[0,0,0],[s,s,Math.min(s,1.6)]]];
 /* púas cortas repartidas sobre una bola; keep decide dónde hay púas */
 function spines(n,rad,c,keep,ca,ct,len=.095) {
   const out=[], q=new T3.Quaternion(), up=V(0,1,0), d=V(), e=new T3.Euler();
@@ -122,7 +124,7 @@ const HATN=['Orejas','Gorra','Lazo','Corona','Chef'];
 function makeHuman(o) {   /* o:{skin,hair,wear,pants,apron,hat,style} */
   const g=new T3.Group(), k=new T3.Group(), pv=(y,x,parts)=>{ const m=mesh(parts); m.position.set(x,y,0); k.add(m); return m; }; g.add(k);
   const B=[[rb(.5,.56,.32,.15),o.wear,[0,.72,0]],[rb(.46,.16,.3,.07),o.pants,[0,.46,0]],[cy(.07,.08,.12),o.skin,[0,1.02,0]]];
-  if (o.apron) B.push([rb(.4,.5,.08,.04),o.apron,[0,.64,.15]],[rb(.2,.13,.04,.02),'#fff4e0',[0,.56,.2]],[bx(.05,.24,.35),o.apron,[-.14,.92,.0]],[bx(.05,.24,.35),o.apron,[.14,.92,.0]],...bolt(0,.56,.225,1.1,o.apron));
+  if (o.apron) B.push([rb(.4,.5,.08,.04),o.apron,[0,.64,.15]],[rb(.2,.13,.04,.02),'#fff4e0',[0,.56,.2]],[bx(.05,.24,.35),o.apron,[-.14,.92,.0]],[bx(.05,.24,.35),o.apron,[.14,.92,.0]],...bolt(0,.56,.216,.55,o.apron));
   g.body=mesh(B); k.add(g.body);
   const H=[[sp(.29,26,18),o.skin,[0,0,0],[0,0,0],[1,.96,.95]],[sp(.04),'#231a1c',[-.105,-.005,.262],[0,0,0],[.85,1.25,.5]],[sp(.04),'#231a1c',[.105,-.005,.262],[0,0,0],[.85,1.25,.5]],
     [sp(.012),'#fff',[-.095,.02,.285]],[sp(.012),'#fff',[.115,.02,.285]],[sp(.045),'#f08f7f',[-.18,-.085,.21],[0,0,0],[1,.6,.4]],[sp(.045),'#f08f7f',[.18,-.085,.21],[0,0,0],[1,.6,.4]],
@@ -222,7 +224,7 @@ function initView(cv) {
   { const P=OUT.track=[], seg=44, el=(k,i)=>[TRACK.x+Math.cos(i/seg*6.2832)*(TRACK.a+k),TRACK.z+Math.sin(i/seg*6.2832)*(TRACK.b+k)];
     for (let i=0;i<seg;i++) for (const [k,w,c,y] of [[0,.72,'#e2603a',.064],[.36,.05,'#fff6e2',.067],[-.36,.05,'#fff6e2',.067]]) { const [x,z]=el(k,i),[x2,z2]=el(k,i+1); P.push([bx(Math.hypot(x2-x,z2-z)+.06,.008,w),c,[(x+x2)/2,y,(z+z2)/2],[0,-Math.atan2(z2-z,x2-x),0]]); }
     for (let i=0;i<6;i++) for (let j=0;j<2;j++) P.push([bx(.12,.01,.12),(i+j)%2?'#2c2430':'#ffffff',[TRACK.x-.06+j*.12,.07,TRACK.z+TRACK.b-.3+i*.12]]);
-    P.push(...bolt(TRACK.x,.07,TRACK.z,0).slice(3),[bx(.34,.012,.7),'#f2a33a',[TRACK.x+.1,.066,TRACK.z-.26],[0,-.5,0]],[bx(.34,.012,.7),'#f2a33a',[TRACK.x-.1,.066,TRACK.z+.26],[0,-.5,0]]); }
+    P.push([STAR,'#f2a33a',[TRACK.x,.06,TRACK.z],[-Math.PI/2,0,0],[6,6,.6]]); }
   P.push([rb(2.9,.05,3.6,.02),'#8b8f97',[7.7,.02,2.8]]); for (let i=0;i<5;i++) P.push([bx(.3,.012,.5),'#ffc933',[6.55+i*.58,.05,1.15],[0,.5,0]],[bx(.3,.012,.5),'#ffc933',[6.55+i*.58,.05,4.42],[0,.5,0]]);
   P.push([rb(2,.03,1,.01),'#b5432f',[5.5,.015,6.2]]);
   stat=mesh(P,1); stat.castShadow=false; WG.add(stat);
@@ -315,7 +317,7 @@ function thumbs() {
   X('z:garden',[[cy(.02,.025,.45),'#4f9e52',[0,.25,0]],...[0,1,2,3,4].map(j=>[sp(.12),'#ff7f6b',[Math.cos(j*1.257)*.15,.6+Math.sin(j*1.257)*.15,0],[0,0,0],[1,1,.5]]),[sp(.1),'#ffcf3d',[0,.6,.06]]],.45,1.9); X('z:art',[[cy(.34,.34,.05,28),'#c98552',[0,.35,0],[1.4,0,0],[1.15,1,1]],...RAIN.map((c,i)=>[sp(.07),c,[Math.cos(i)*.22,.36+Math.sin(i)*.2,.05],[0,0,0],[1,1,.5]])],.35,1.7);
   X('z:dance',[[new T3.TorusGeometry(.27,.035,8,24,Math.PI),'#2a2d44',[0,.35,0]],...[-1,1].flatMap(k=>[[rb(.13,.26,.2,.05),'#8a3fa0',[k*.27,.27,0]],[rb(.05,.2,.16,.02),'#ffcf3d',[k*.2,.27,0]]])],.36,1.75);
   X('box',[[rb(.62,.5,.52,.03),'#cf9b62',[0,.25,0]],[bx(.63,.02,.12),'#ecd3ab',[0,.5,0]],[bx(.12,.2,.01),'#ecd3ab',[0,.42,.262]]],.25,1.7);
-  X('coin',[[cy(.3,.3,.08,30),'#ffc933',[0,.3,0],[1.57,0,0]],[to(.27,.035),'#e79a00',[0,.3,.04]],...bolt(0,.3,.06,3,'#fff6d0')],.3,1.45);
+  X('coin',[[cy(.3,.3,.08,30),'#ffc933',[0,.3,0],[1.57,0,0]],[to(.27,.035),'#e79a00',[0,.3,.04]],...bolt(0,.3,.05,2.1,'#fff6d0')],.3,1.45);
   X('heart',[[sp(.17),'#ff4f74',[-.12,.38,0],[0,0,.5],[1,1.2,.7]],[sp(.17),'#ff4f74',[.12,.38,0],[0,0,-.5],[1,1.2,.7]],[cn(.235,.36,20),'#ff4f74',[0,.16,0],[Math.PI,0,0],[1,1,.65]]],.28,1.55);
   X('clean',[[cy(.03,.03,.7),'#c98552',[.12,.55,0],[0,0,-.35]],[rb(.42,.12,.14,.04),'#1fa3a3',[-.02,.2,0],[0,0,-.35]],[rb(.4,.2,.12,.03),'#ffdf6b',[-.07,.06,0],[0,0,-.35]]],.42,2.2);
   X('feed',[[cy(.36,.26,.2,26),'#1fa3a3',[0,.1,0]],[sp(.3),(x,y,z)=>hash(x*30|0,y*30|0,z*30|0)>.5?'#c98238':'#a4622b',[0,.18,0],[0,0,0],[1,.4,1]]],.14,1.75);

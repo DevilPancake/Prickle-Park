@@ -75,7 +75,7 @@ const say=t=>{ $('msg').textContent=t; };
 const busy=b=>{ for (const i of ['bPlay','bJoin']) $(i).disabled=b; };
 function prof() { const o={n:$('name').value.trim().slice(0,14)||'Player',c:myCol,h:myHat}; store.set('me',o); return o; }
 function host(save) {
-  audio(); const me0=prof(); store.set('easy',easy); role='host'; myId=1; roomCode=''; S=newGame(save,easy); addPlayer(S,1,me0); enter(); saveNow();
+  audio(); const me0=prof(); role='host'; myId=1; roomCode=''; S=newGame(save,easy); addPlayer(S,1,me0); enter(); saveNow();
   if (typeof Peer==='undefined') return; let tries=0;
   const open=()=>{
     const code=mkCode(); peer=new Peer(PRE+code,peerOpts());
@@ -212,7 +212,7 @@ function pause() {
   const sv=savedAt?'Progress saved':'Not saved yet';
   modal('Paused',el('button',{className:'main',textContent:'Keep playing',style:'width:100%',on:closeM}),
     el('div',{className:'opts'},tog('Sound',()=>snd,()=>{ audio(); snd=!snd; store.set('snd',snd); if (master) master.gain.value=snd?.5:0; }),tog('Voice',()=>voiceOn,()=>{ voiceOn=!voiceOn; store.set('voiceEn',voiceOn); if (!voiceOn) synth?.cancel(); else talk('Hello!',1); }),
-      role==='host'?tog('Easy mode',()=>!!S.easy,()=>{ S.easy=S.easy?0:1; easy=!!S.easy; store.set('easy',easy); }):null, el('button',{textContent:'How to play',on:help}), el('button',{textContent:'Exit to start',on(){ saveNow(); if (role==='guest') { try { link.send('{"t":"bye"}'); } catch {} } role=''; location.hash=''; location.reload(); }})),
+      el('button',{textContent:'How to play',on:help}), el('button',{textContent:'Exit to start',on(){ saveNow(); if (role==='guest') { try { link.send('{"t":"bye"}'); } catch {} } role=''; location.hash=''; location.reload(); }})),
     el('p',{className:'sv',textContent:sv+'. Day '+S.day+', level '+S.lvl+', '+soles(S.money)+'.'}),
     el('div',{className:'opts sm'},el('button',{textContent:'Download backup',on(){ const a=el('a',{href:URL.createObjectURL(new Blob([JSON.stringify({...saveOf(S),easy:S.easy})],{type:'application/json'})),download:'prickle-park-day-'+S.day+'.json'}); a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),4000); }})));
 }
@@ -335,10 +335,10 @@ function frame(now) {
   sync(D,myId,t,dt); stepParts(dt); labels(); R.render(SC,CAM);
 }
 let actSnd=0; const ACT_T={wash:230,clean:300,feed:65,build:435,pet:380};
-let myCol=0, myHat=0, easy=store.get('easy')!==false;
+let myCol=0, myHat=0, easy=false;   /* una sola dificultad: normal */
 function menu() {
   const p=store.get('me')||{c:Math.random()*8|0,h:0}; myCol=clamp(p.c|0,0,7); myHat=clamp(p.h|0,0,4); $('name').value=typeof p.n==='string'?p.n:'';
-  const d=()=>{ $('cols').replaceChildren(...KIDS.map((b,i)=>el('button',{className:i===myCol?'on':'','aria-label':b,on(){ myCol=i; d(); }},el('img',{src:TH['face:'+i],alt:''})))); $('who').textContent=KIDS[myCol]; $('mode').replaceChildren(...[['Easy',true],['Normal',false]].map(([t,v])=>el('button',{textContent:t,className:easy===v?'on':'',on(){ easy=v; d(); }}))); $('modeT').textContent=easy?'For ages 5 and up: nobody gets upset and boxes arrive on their own.':'Customers are in a hurry and you order the supplies.'; if (demo&&demo.players[1]) { demo.players[1].c=myCol; demo.players[1].hat=myHat; } }; d();
+  const d=()=>{ $('cols').replaceChildren(...KIDS.map((b,i)=>el('button',{className:i===myCol?'on':'','aria-label':b,on(){ myCol=i; d(); }},el('img',{src:TH['face:'+i],alt:''})))); $('who').textContent=KIDS[myCol]; if (demo&&demo.players[1]) { demo.players[1].c=myCol; demo.players[1].hat=myHat; } }; d();
   const get=k=>{ const o=store.get(k); return okSave(o)?o:null; }, sv=get('save'), cp=get('copy');
   if (sv) { $('bPlayT').textContent='Continue'; $('bPlayS').textContent=`Day ${sv.day}, level ${sv.lvl}`; $('bNew').hidden=false; } if (cp&&(!sv||cp.at>(sv.at||0))) { $('bCopy').hidden=false; $('bCopy').textContent=`Continue ${String(cp.from||'a friend').slice(0,14)}'s park (day ${cp.day})`; }
   const swap=(o,q)=>{ if (sv) modal(q,el('p',{textContent:`You have a park on day ${sv.day}. Continuing will replace it.`}),el('div',{className:'opts'},el('button',{className:'main',textContent:'Yes, replace it',on(){ closeM(); host(o); }}),el('button',{textContent:'No, go back',on:closeM}))); else host(o); };
