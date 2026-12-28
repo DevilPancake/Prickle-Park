@@ -1,0 +1,6 @@
+{
+  "name": "rosy-paws",
+  "private": true,
+  "scripts": { "build": "node build.js && cp dist/index.html dist/version.json ." },
+  "dependencies": { "peerjs": "1.5.4", "three": "0.159.0", "@fontsource/cherry-bomb-one": "*", "@fontsource-variable/fredoka": "*" }
+}
