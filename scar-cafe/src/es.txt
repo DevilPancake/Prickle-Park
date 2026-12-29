@@ -1546,3 +1546,52 @@ Plaza Street ~ Calle de la Plaza
 Rosy Plaza ~ Plaza Rosa
 Park Street ~ Calle del Parque
 Playground ~ Columpios
+Decorate ~ Decorar
+Furniture ~ Muebles
+Wallpaper ~ Papel de pared
+Plain ~ Liso
+Photos on the wall ~ Fotos en la pared
+Tap a frame, then choose a happy family. ~ Toca un marco y elige una familia feliz.
+When a family adopts a pet, you can hang the photo here. ~ Cuando una familia adopte una mascota, podrás colgar su foto aquí.
+Frame {n} ~ Marco {0}
+Take it down ~ Quitar foto
+Put away ~ Quitar
+Place it ~ Colocar
+Turn ~ Girar
+Drag the furniture to move it. Tap one to turn it. ~ Arrastra los muebles para moverlos. Toca uno para girarlo.
+Plan of your house ~ Plano de tu casita
+It does not fit there ~ Ahí no entra
+Leave the door free ~ Deja libre la puerta
+Something is already there ~ Ya hay algo ahí
+It closes the way ~ Tapa el paso
+There is no room for it. Put something away ~ No hay espacio. Quita algo primero
+Somebody is standing there ~ Hay alguien parado ahí
+It does not fit if you turn it. Move it first ~ Si lo giras no entra. Muévelo primero
+Big bed ~ Cama grande
+Dresser ~ Cómoda
+Potted plant ~ Maceta
+Floor lamp ~ Lámpara de pie
+Bean bag ~ Puff
+Star rug ~ Alfombra de estrella
+Tea table ~ Mesita de té
+Pink sofa ~ Sofá rosado
+Bookshelf ~ Librero
+Record player ~ Tocadiscos
+Dressing table ~ Tocador
+Pet tower ~ Torre para mascotas
+TV ~ Tele
+Fish tank ~ Pecera
+Egg swing ~ Columpio de huevo
+Cozy fireplace ~ Chimenea
+{} and {} are best friends now! ~ ¡{0} y {1} ya son mejores amigos!
+{} misses {} ~ {0} extraña a {1}
+Best friend: {} ~ Mejor amigo: {0}
+Best friends! They go together, and the family pays 25% more ~ ¡Mejores amigos! Se van juntos y la familia paga 25% más
+{} are going home with {}! ~ ¡{0} se van a casa con {1}!
+{} will miss {} ~ {0} extrañará a {1}
+{} is not ready yet, and will miss {} ~ {0} aún no está listo y extrañará a {1}
+Take both ~ Los dos
+Only {} ~ Solo {0}
+Yes! Adopt both ~ ¡Sí! Adoptar a los dos
+Two pets that spend time together become best friends. They sleep in one bed, and a family can adopt both and pay more. ~ Dos mascotas que pasan tiempo juntas se vuelven mejores amigas. Duermen en una camita, y una familia puede adoptar a las dos y pagar más.
+Decorate your own little house: move the furniture, change the walls and hang photos of your pets. ~ Decora tu casita: mueve los muebles, cambia las paredes y cuelga fotos de tus mascotas.
