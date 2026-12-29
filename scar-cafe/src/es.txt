@@ -1716,3 +1716,9 @@ Do a little more tomorrow to win another star ~ Mañana haz un poquito más para
 Prize for your stars: +{} ~ Premio por tus estrellas: +{0}
 Start day {n} ~ Empezar el día {0}
 {n} of 5 stars ~ {0} de 5 estrellas
+Good morning! ~ ¡Buenos días!
+A new day begins at Scar Cafe ~ Empieza un nuevo día en Scar Cafe
+Good afternoon! ~ ¡Buenas tardes!
+The café is full of life ~ El café está lleno de vida
+Good night! ~ ¡Buenas noches!
+No new guests will come. Time to cuddle your pets ~ Ya no llegan clientes. Hora de mimar a tus mascotas

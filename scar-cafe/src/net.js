@@ -109,7 +109,7 @@ let last=performance.now(), nFast=0, fq=0, nSnap=0, nPos=0, nSave=0;
 function tick() {
   const now=performance.now(); let dt=Math.min(.25,(now-last)/1000); last=now;
   if (role==='host') {
-    if (kindM==='sum'&&alone()) dt=0; /* jugando solo, el juego espera mientras lees el resumen */
+    if ((kindM==='sum'||ND)&&alone()) dt=0; /* jugando solo, el juego espera mientras lees el resumen */
     while (dt>0) { const d=Math.min(dt,1/30); step(S,d); dt-=d; }
     if (now-nFast>62) { nFast=now; let s=''; for (const i in conns) { const c=conns[i]; if (c.gone) continue; if (!s) { const p={}; for (const j in S.players) { const q=S.players[j]; if (q.off) continue; const w=+j===1&&me?me:q, T=TRK[j], l=T&&T.B[T.B.length-1]; p[j]=[+w.x.toFixed(2),+w.z.toFixed(2),+w.r.toFixed(2),Math.round(l?l.t+T.off:now)]; } s=JSON.stringify({t:'m',q:++fq,T:+S.T.toFixed(2),p}); } sendFast(c.c,s); } }
     if (now-nSnap>90) { nSnap=now; const evs=S._ev; S._ev=[]; if (evs.length) onEvents(evs);
