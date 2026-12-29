@@ -1474,3 +1474,72 @@ This one ~ Esta
 until tomorrow ~ hasta mañana
 until later today ~ hasta más tarde
 {}, day {n}. {} ~ {0*}, día {1}. {2*}
+Little cages ~ Jaulitas
+Into the cage ~ A la jaulita
+{} is resting in the little cage ~ {0} descansa en su jaulita
+Take the dirty blanket ~ Quitar la cobija sucia
+Wash the blanket ~ Lavar la cobija
+The blanket is clean and warm! ~ ¡La cobija quedó limpia y calentita!
+{} is so cozy now! ~ ¡{0} está muy calentito ahora!
+The blanket of {} got dirty. Wash it upstairs ~ La cobija de {0} se ensució. Lávala arriba
+The blanket of {} is dirty. Take it to wash it ~ La cobija de {0} está sucia. Llévala a lavar
+Take a blanket for {} ~ Lleva una cobija para {0}
+Wash the blanket in the washing machine ~ Lava la cobija en la lavadora
+Go upstairs to wash the blanket ~ Sube a lavar la cobija
+Start now! ~ ¡Empezar ya!
+It is a tie! The judges toss a coin ~ ¡Empate! El jurado lanza una moneda
+It is a tie! {}. The judges toss a coin! ~ ¡Empate! {0}. ¡El jurado lanza una moneda!
+Waiting for your friends. Or start now at the table ~ Esperando a tus amigos. O empieza ya en la mesa
+Pet Games Park ~ Parque de juegos
+Go to the games ~ Ir a los juegos
+Bring a pet here to play the games ~ Trae una mascota para jugar aquí
+Pick a game for {} ~ Elige un juego para {0}
+Play with {} ~ Jugar con {0}
+How to play ~ Cómo jugar
+Pet race ~ Carrera
+Parkour ~ Parkour
+Do not wake the cat ~ No despiertes al gato
+Donut trampoline ~ Trampolín de donas
+Bubble bump ~ Choque de burbujas
+Press the button when the star is in the pink zone. A perfect press makes your pet fly! ~ Aprieta el botón cuando la estrella esté en la zona rosada. ¡Si le das justo, tu mascota vuela!
+Your pet runs by itself. Press just before every jump! ~ Tu mascota corre sola. ¡Aprieta justo antes de cada salto!
+Hold the button to walk. When the giant cat looks, let go! If it sees you move, you go back. ~ Mantén apretado para caminar. ¡Cuando el gato gigante mire, suelta! Si te ve moverte, retrocedes.
+Press when your pet touches the trampoline. The higher it jumps, the more donuts it eats. ~ Aprieta cuando tu mascota toque el trampolín. Mientras más alto salta, más donas come.
+Move your pet and push the others out of the island. The last one wins! ~ Mueve a tu mascota y empuja a las demás fuera de la isla. ¡Gana la última que quede!
+Go! ~ ¡Ya!
+Jump! ~ ¡Salta!
+Hold to walk ~ Mantén para caminar
+Bounce! ~ ¡Rebota!
+Too tired. Let it rest ~ Está cansado. Que descanse
+Wait for the next round ~ Espera la próxima ronda
+All full ~ Todo lleno
+Get ready! ~ ¡Prepárate!
+Leave ~ Salir
+Waiting for your friends. {n} of 4 pets are ready ~ Esperando a tus amigos. {0} de 4 mascotas listas
+Drag on the screen to move your pet. Push the others out! ~ Arrastra en la pantalla para mover a tu mascota. ¡Empuja a las demás!
+Use the arrows to move your pet. Push the others out! ~ Usa las flechas para mover a tu mascota. ¡Empuja a las demás!
+You win! ~ ¡Ganaste!
+New record! ~ ¡Nuevo récord!
+Perfect! ~ ¡Perfecto!
+Good! ~ ¡Bien!
+Oops! ~ ¡Uy!
+Finished! ~ ¡Llegaste!
+Place {n} of 4 ~ Puesto {0} de 4
+Jump now! ~ ¡Salta ahora!
+Stop! It is looking! ~ ¡Quieto! ¡Está mirando!
+Careful... ~ Cuidado...
+Walk! ~ ¡Camina!
+{n} donuts ~ {0} donas
+You are out! Wait for the end ~ ¡Saliste! Espera el final
+{n} pets on the island ~ {0} mascotas en la isla
+Come with a healthy pet in your arms. All your friends can bring one too. ~ Ven con una mascota sana en brazos. Todos tus amigos también pueden traer una.
+First place: ${n}, second: ${n}, third: ${n}. ~ Primer puesto: ${0}, segundo: ${1}, tercero: ${2}.
+First place: ${n}, second: ${n}, third: ${n}. The big prize comes back tomorrow. ~ Primer puesto: ${0}, segundo: ${1}, tercero: ${2}. El premio grande vuelve mañana.
+Last winner: {}, with {} ~ Último ganador: {0}, con {1}
+Record: {} seconds, {} with {} ~ Récord: {0} segundos, {1} con {2}
+Record: {n} donuts, {} with {} ~ Récord: {0} donas, {1} con {2}
+{} and {} are ready to play: {} ~ {0} y {1} están listos para jugar: {2}
+Did you see the Pet Games Park? It is behind Rainbow Street. Bring a pet! ~ ¿Viste el Parque de juegos? Está detrás de la calle Arcoíris. ¡Lleva una mascota!
+Take a pet to the Pet Games Park, at the north of the town. There are 5 games, and you can play with your friends. ~ Lleva una mascota al Parque de juegos, al norte del pueblo. Hay 5 juegos y puedes jugar con tus amigos.
+Put a pet in a little cage, behind the playroom, when you need a break. It stays there until you take it out. ~ Pon una mascota en una jaulita, detrás de la salita de juegos, cuando necesites un respiro. Se queda ahí hasta que la saques.
+Old pets love blankets. When a blanket gets dirty, take it and wash it upstairs. ~ Los viejitos aman las cobijas. Cuando una se ensucie, quítala y lávala arriba.
