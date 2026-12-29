@@ -416,11 +416,11 @@ on Main Street ~ en la calle principal
 inside the mall ~ dentro del mall
 on Rainbow Street ~ en la calle Arcoíris
 Easy ~ Fácil
-Pets ask for little and guests are very patient ~ Las mascotas piden poco y los clientes tienen mucha paciencia
+For little kids. Nobody hurries and pets never die ~ Para niños pequeños. Nadie se apura y ninguna mascota muere
 Normal ~ Normal
-A calm day at the café ~ Un día tranquilo en el café
+For people who play video games. Always something to do ~ Para quien ya juega videojuegos. Siempre hay algo que hacer
 Hard ~ Difícil
-Busy days, tricky people. Families pay 25% more ~ Días movidos y gente tramposa. Las familias pagan 25% más
+For experts of this game. No time to rest ~ Para expertos en este juego. No hay descanso
 Cozy corner ~ Rincón cálido
 Nursery ~ Guardería
 Salon ~ Salón de belleza
@@ -964,6 +964,8 @@ We will always remember {}. The clue was: “{}” ~ Siempre recordaremos a {0}.
 {} needs the vet and a lot of love. The clue was: “{}” ~ {0} necesita al veterinario y mucho cariño. La pista era: “{1*}”
 {} needs a lot of love. ~ {0} necesita mucho cariño.
 {} needs a lot of love. The clue was: “{}” ~ {0} necesita mucho cariño. La pista era: “{1*}”
+You found the perfect family. Everything matched! ~ ¡Encontraste la familia perfecta! Todo coincidió.
+Guests pay when they finish eating. If you serve them too late, they leave without paying. ~ Los clientes pagan cuando terminan de comer. Si los atiendes muy tarde, se van sin pagar.
 Next time, match every picture. ~ La próxima, fíjate en que coincidan todos los dibujos.
 Goodbye, {} ~ Adiós, {0}
 Upgrades ~ Mejoras
