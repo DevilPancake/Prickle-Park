@@ -69,10 +69,10 @@ const VNAMES='Ana,Sofia,Valeria,Camila,Emma,Julia,Grace,Mateo,Diego,Clara,Lucia,
 /* XG: pared izquierda de la planta baja, justo al borde de la salita de juegos (arriba sigue siendo X0) */
 const X0=-13.5, XG=-11.6, X1=12.5, DOORX=8.5, DOORZ=-5, ROOMS=[{k:'vet',n:'Pet playroom',a:XG,b:-4.5},{k:'ken',n:'Scar Cafe',a:-4.5,b:4.5},{k:'rec',n:'Reception',a:4.5,b:12.5}];
 /* el segundo piso vive en el mismo plano, 30 m más allá: así choques y caminos funcionan igual. La escalera une los dos */
-const F2=30, H2=4.4, SX=10.78, up=p=>p.z>F2-6, ST0=5.4, ST1=0, onStair=(x,z)=>x>SX-.05&&(z>F2-6?z-F2:z)>ST1&&(z>F2-6?z-F2:z)<ST0, stairY=(x,z)=>{ if (!onStair(x,z)) return 0; const u=z>F2-6, h=(ST0-(u?z-F2:z))/(ST0-ST1)*H2; return u?h-H2:h; };
+const F2=30, H2=4.4, SX=10.78, up=p=>p.z>F2-6, ST0=5.4, ST1=0, onStair=(x,z)=>x>SX-.05&&x<X1+.1&&(z>F2-6?z-F2:z)>ST1&&(z>F2-6?z-F2:z)<ST0, stairY=(x,z)=>{ if (!onStair(x,z)) return 0; const u=z>F2-6, h=(ST0-(u?z-F2:z))/(ST0-ST1)*H2; return u?h-H2:h; };
 /* la escalera va pegada a la pared de la recepción, entre la puerta y las camitas */
 const PUP=[[11.65,2.15],[11.65,F2+2.1]], PDN=[[11.65,F2+2.56],[11.65,2.66]];
-const crossed=(x,z)=>x>SX?z<2.2&&z>1?z+F2:z>F2+2.5&&z<F2+ST0?z-F2:null:null;
+const crossed=(x,z)=>x>SX&&x<X1+.1?z<2.2&&z>1?z+F2:z>F2+2.5&&z<F2+ST0?z-F2:null:null;
 const DESK={x:10.7,z:-2.3}, PHOTO={x:5.5,z:-4.2}, MEET={x:7.5,z:3.1}, SOFA={x:10.2,z:2.6}, COMP={x:5.15,z:2.95}, BOOKP={x:11.8,z:-4.35}, CAMP={x:5.0,z:4.4}, SIGN={x:7.05,z:-4.35}, BIN={x:3.95,z:-4.4}, PARTYP={x:11.7,z:-12.3}, FEED={x:-1.35,z:5.95}, WATR={x:1.75,z:5.95};
 /* arriba: cada tarea en su propio mueble */
 const WASH={x:10.6,z:F2-4.45}, RECO=[[2,F2+3],[3.9,F2+3]];
@@ -145,8 +145,8 @@ function obst(S) {
   for (const k in BAR) o.push([BAR[k].x,BAR[k].z,.8,.45]); for (let i=0;i<tabN(S);i++) { o.push([...TBL[i],.5,0]); for (let j=0;j<seatN(S);j++) o.push([...SEAT(i*6+j),.24,0]); } for (const k in HABP) if (S.up[k]) o.push([...HABP[k],.5,0]); for (const [k,q] of [['piano',[-5.5,11.5,.75,.55]],['aqua',[-11.1,8.45,.5,1]],['paw',[-5.4,5.95,.6,0]]]) if (S.deco.includes(k)) o.push(q); for (const [k,q] of [['gumb',[10.15,4.45,.26,0]],['easel',[-1.3,F2+3.95,.42,.3]],['carou',[-6.35,F2+2.15,.72,0]],['statue',[5.75,-8.3,.55,0]],['choco',[9.35,F2+3.2,.5,0]],['crystal',[12.2,-14.6,.4,0]]]) if (S.deco.includes(k)) o.push(q); if (S.deco.includes('balloons')) o.push([DOORX-1.55,DOORZ+.36,.22,0],[DOORX+1.55,DOORZ+.36,.22,0]); if (S.deco.includes('bear')) o.push([4.8,12.1,.5,.35]); for (const x of [-4.5,4.5]) o.push([x,-3.4,.1,1.6],[x,3.6,.1,1.4]);
   /* paredes del refugio y lo que queda a los lados */
   const L=DOORX-1.05, Q=DOORX+1.05; o.push([(XG+L)/2,-5.14,(L-XG)/2,.16],[(Q+X1)/2,-5.14,(X1-Q)/2,.16],[XG-.16,0,.16,5.3],[X1+.16,0,.16,5.3]);
-  { const [u,v]=ANXD, w=HALL.a; o.push([(XG-60)/2,9,(60+XG)/2,4],[(XG+w)/2,5.12,(w-XG)/2,.1],[w,(5+u)/2,.1,(u-5)/2],[w,(v+HALL.d)/2,.1,(HALL.d-v)/2]); for (const [x,z] of CAGE) o.push([x,z,.55,.52]); }
-  o.push([(HALL.b+60)/2,9,(60-HALL.b)/2,4],[0,HALL.d+1,60,1]);
+  { const [u,v]=ANXD, w=HALL.a; o.push([(XG-60)/2,8.55,(60+XG)/2,4.45],[(XG+w)/2,5.12,(w-XG)/2,.1],[w,(5+u)/2,.1,(u-5)/2],[w,(v+HALL.d)/2,.1,(HALL.d-v)/2]); for (const [x,z] of CAGE) o.push([x,z,.55,.52]); }
+  o.push([(HALL.b+60)/2,8.55,(60-HALL.b)/2,4.45],[0,HALL.d+1,60,1]);
   /* casitas */
   S.hs.forEach((h,k)=>{ if (!h) return; const b=hbox(h,k), m=(HZ+HB0)/2, x=HX[k]; o.push([b.x,HB0,b.w/2,.14],[b.L,m,.14,HD/2],[b.R,m,.14,HD/2],[(b.L+x-.95)/2,HZ,(x-.95-b.L)/2,.14],[(b.R+x+.95)/2,HZ,(b.R-x-.95)/2,.14],[x-1.75,HB0+1.2,.75,1.05],[x+1.55,HB0+.55,.95,.4]); if (h.up.right) o.push([x+4.4,HB0+.95,.95,.55]); if (h.up.left) o.push([x-4.6,HB0+.5,.9,.35]); });
   /* patio, cerca y jardín */
