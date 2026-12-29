@@ -1,0 +1,1244 @@
+Care for the pets and choose the best family for each one. ~ Cuida a las mascotas y elige la mejor familia para cada una.
+Your name ~ Tu nombre
+Play ~ Jugar
+Outfit ~ Traje
+Join a friend ~ Jugar con un amigo
+Controls ~ Controles
+Options ~ Opciones
+New game ~ Partida nueva
+CODE ~ CÓDIGO
+Room code ~ Código de la sala
+Join ~ Entrar
+Day and goals ~ Día y metas
+My pets ~ Mis mascotas
+Map ~ Mapa
+Invite friends ~ Invitar amigos
+Pause ~ Pausa
+Say hi ~ Saludar
+More ~ Más
+Pick up or put down ~ Cargar o bajar
+Run ~ Correr
+Action ~ Acción
+LIVE ~ EN VIVO
+Close cameras ~ Cerrar cámaras
+Coming back to the room… ~ Volviendo a la sala…
+Opening the shelter… ~ Abriendo el refugio…
+Language ~ Idioma
+Cat ~ Gato
+Dog ~ Perro
+Hamster ~ Hámster
+Duck ~ Pato
+Frog ~ Rana
+Bunny ~ Conejo
+Hedgehog ~ Erizo
+Turtle ~ Tortuga
+Guinea pig ~ Cuy
+Piglet ~ Cerdito
+Lamb ~ Corderito
+Squirrel ~ Ardilla
+Fox ~ Zorro
+Skunk ~ Zorrillo
+Raccoon ~ Mapache
+Penguin ~ Pingüino
+Owl ~ Búho
+Otter ~ Nutria
+Red panda ~ Panda rojo
+Koala ~ Koala
+Eats a lot ~ Come mucho
+Drinks a lot ~ Toma mucha agua
+Gets dirty fast ~ Se ensucia rápido
+Needs lots of exercise ~ Necesita mucho ejercicio
+Needs lots of love ~ Necesita mucho cariño
+is hurt ~ tiene heridas
+has a fever ~ tiene fiebre
+has a cold ~ tiene gripe
+has itchy spots ~ tiene manchas que pican
+is sick ~ se enfermó
+Heal the wounds ~ Curar las heridas
+Give medicine ~ Dar medicina
+Warm syrup ~ Jarabe tibio
+Skin cream ~ Crema para la piel
+Needs a big wildlife reserve ~ Necesita una reserva grande para animales salvajes
+has no space to live ~ no tiene espacio para vivir
+Needs a garden to run ~ Necesita un jardín para correr
+misses having a garden ~ extraña tener un jardín
+Hates being alone all day ~ No le gusta pasar el día sin compañía
+feels alone all day ~ pasa el día sin compañía
+Needs a quiet home ~ Necesita un hogar tranquilo
+gets scared of the noise ~ se asusta con el ruido
+Wants to be the only pet ~ Quiere ser la única mascota
+does not get along with the other pet ~ no se lleva bien con la otra mascota
+Loves kids and other pets ~ Adora a los niños y a otras mascotas
+has nobody to play with ~ no tiene con quién jugar
+House with a garden ~ Casa con jardín
+Small apartment, no garden ~ Departamento pequeño, sin jardín
+Big wildlife reserve, with a permit ~ Reserva grande para animales salvajes, con permiso
+At home all day ~ En casa todo el día
+At home every evening ~ En casa todas las noches
+Away from home all day ~ Fuera de casa todo el día
+Two little kids ~ Dos niños pequeños
+Lives alone, very calm ~ Vive sin nadie más, todo muy tranquilo
+Lives with grandma, very calm ~ Vive con su abuela, todo muy tranquilo
+Has a big dog ~ Tiene un perro grande
+Has another cat ~ Tiene otro gato
+Had a dog for 12 years ~ Tuvo un perro por 12 años
+Goes to the vet every spring ~ Va al veterinario cada primavera
+This is the first pet ~ Es su primera mascota
+Lost a dog last year. It was 16 years old ~ Perdió a su perro el año pasado. Tenía 16 años
+Found a hurt bird and fixed its wing ~ Encontró un pajarito herido y le curó el ala
+Took care of a neighbor's cat all summer ~ Cuidó al gato de un vecino todo el verano
+Says the last cat "went to live on a farm" ~ Dice que su último gato "se fue a vivir a una granja"
+Had five dogs in the last two years ~ Tuvo cinco perros en los últimos dos años
+Does not remember the name of the last pet ~ No recuerda el nombre de su última mascota
+The last two pets "ran away" ~ Sus últimas dos mascotas "se escaparon"
+Sold some puppies last year, for good money ~ Vendió unos cachorros el año pasado, por buen dinero
+A neighbor once called the police about a dog ~ Un vecino llamó una vez a la policía por un perro
+I want a friend for life. ~ Quiero un amigo para toda la vida.
+I already bought a bed and two bowls. ~ Ya compré una camita y dos platitos.
+Sorry, I am nervous. I never did this before. ~ Perdón, tengo nervios. Nunca hice esto antes.
+Can you teach me how to brush it? ~ ¿Me enseñas a cepillarlo?
+I do not mind if it is old or a bit sick. ~ No me importa si es viejito o está un poco enfermo.
+My house is a mess, but it is full of love. ~ Mi casa es un desorden, pero está llena de amor.
+Can I visit a few times before we decide? ~ ¿Puedo visitarlo unas veces antes de decidir?
+Is the food expensive? I want to plan for it. ~ ¿La comida es cara? Quiero organizarme bien.
+I do not smile much. Animals like me anyway. ~ No sonrío mucho. Igual les caigo bien a los animales.
+I left work early to be here. What does it need? ~ Salí temprano del trabajo para venir. ¿Qué necesita?
+It will look amazing in my videos! ~ ¡Se verá increíble en mis videos!
+It is a surprise gift. She has no idea! ~ Es un regalo sorpresa. ¡Ella no sabe nada!
+I love babies! When they grow up, I get a new one. ~ ¡Amo a los bebés! Cuando crecen, consigo otro.
+It can live on my balcony. The view is great! ~ Puede vivir en mi balcón. ¡Tiene linda vista!
+I can pay double if we skip the papers. ~ Pago el doble si nos saltamos los papeles.
+I need it by Friday. My party will be so cute! ~ Lo necesito para el viernes. ¡Mi fiesta se verá linda!
+It will eat pizza and chocolate with me, yum! ~ Comerá pizza y chocolate conmigo, ¡qué rico!
+No vet, please. I cure everything with tea. ~ Sin veterinario, por favor. Yo curo todo con té.
+I travel every week, but it is strong. It can wait. ~ Viajo todas las semanas, pero es fuerte. Puede esperar.
+It will be a star! Shows all day, every day. ~ ¡Será una estrella! Shows todo el día, todos los días.
+A boy and a girl, please. I want many babies. ~ Un macho y una hembra, por favor. Quiero muchas crías.
+A strong one, to guard my yard all night. ~ Uno fuerte, para que cuide mi patio toda la noche.
+All my friends have one. I need one too! ~ Todos mis amigos tienen uno. ¡Yo también quiero!
+Brought a soft blanket from home ~ Trajo una mantita suave de su casa
+Has mud on the boots ~ Tiene barro en las botas
+Keeps looking at the clock ~ Mira el reloj a cada rato
+Took ten photos already ~ Ya tomó diez fotos
+Has pet treats in the pocket ~ Tiene premios para mascotas en el bolsillo
+Has small scratches on the arms ~ Tiene arañazos pequeños en los brazos
+Talks very little ~ Habla muy poco
+The key tag says: Tower 3, apartment 12 ~ Su llavero dice: Torre 3, departamento 12
+The wildlife permit has no stamp ~ Su permiso de la reserva no tiene sello
+A plane ticket sticks out of the bag ~ Se asoma un pasaje de avión en su bolso
+The phone rings: "Boss, I am coming!" ~ Suena su celular: "¡Jefe, ya voy!"
+There is a baby bottle in the bag ~ Hay un biberón en su bolso
+Has big bite marks on the shoes ~ Tiene mordidas grandes en los zapatos
+There is cat hair on the coat ~ Hay pelos de gato en su abrigo
+Here is a photo of the front door. ~ Aquí tienes una foto de la entrada.
+You can come and see it any day. ~ Puedes venir a verla cualquier día.
+A photo? My phone has no battery. ~ ¿Una foto? Mi celular no tiene batería.
+Well… it is a bit different, but it is fine. ~ Bueno… es un poco diferente, pero está bien.
+Yes. You can ask my neighbor. ~ Sí. Puedes preguntarle a mi vecino.
+Yes, that is how my days are. ~ Sí, así son mis días.
+Hmm… most days. Some days. It depends. ~ Mmm… casi siempre. A veces. Depende.
+Can I answer that later? ~ ¿Puedo responder eso después?
+Yes. Look, this is our family photo. ~ Sí. Mira, esta es nuestra foto familiar.
+Yes, just like I said. ~ Sí, tal como te dije.
+That noise? That is… the TV. ~ ¿Ese ruido? Es… la tele.
+Nobody else. Well, almost nobody. ~ Nadie más. Bueno, casi nadie.
+I still keep the collar. ~ Todavía guardo su collar.
+I can give you the name of my vet. ~ Te puedo dar el nombre de mi veterinario.
+Ask me anything. I like to talk about it. ~ Pregúntame lo que quieras. Me gusta hablar de eso.
+I do not like that question. ~ No me gusta esa pregunta.
+It was a long time ago. Does it matter? ~ Fue hace mucho. ¿Importa?
+I will tell you another day. ~ Te lo cuento otro día.
+I thought about it for months. ~ Lo pensé por meses.
+Because my home feels empty. ~ Porque mi casa se siente vacía.
+I want to do this well. ~ Quiero hacerlo bien.
+Is this an exam? ~ ¿Esto es un examen?
+Why so many questions? ~ ¿Por qué tantas preguntas?
+Because I want it. Is that not enough? ~ Porque lo quiero. ¿No basta?
+Sad news ~ Malas noticias
+Nobody took care of {} for a long time. {} died. ~ Nadie cuidó a {0} por mucho tiempo. {0} murió.
+{} got very sick. {} never went to the vet. {} died. ~ {0} se enfermó mucho. {1} nunca fue al veterinario. {0} murió.
+{} ate something bad on the street and died. ~ {0} comió algo malo en la calle y murió.
+{} slept outside in the rain and the cold. {} died. ~ {0} durmió afuera, con lluvia y frío. {0} murió.
+{} left the door open. A car hit {}. {} died. ~ {0} dejó la puerta abierta. Un auto atropelló a {1}. {1} murió.
+{} took {} to Peru. Nobody ever heard from them again. ~ {0} se llevó a {1} a Perú. Nadie volvió a saber de ellos.
+{} is gone ~ {0} ya no está
+{} ran away and nobody went to look. {} is lost. ~ {0} se escapó y nadie salió a buscar. {0} se perdió.
+{} is lost ~ {0} se perdió
+{} sold {} at a market. Nobody knows who has {} now. ~ {0} vendió a {1} en un mercado. Nadie sabe quién tiene a {1} ahora.
+{} was sold ~ Vendieron a {0}
+{} fell from a balcony and got hurt. A neighbor brought {} back. ~ {0} se cayó de un balcón y se lastimó. Un vecino trajo a {0} de vuelta.
+{} is hurt ~ {0} tiene heridas
+{} left {} alone with a big dog. {} is hurt and came back. ~ {0} dejó a {1} a solas con un perro grande. {1} volvió con heridas.
+{} forgot to feed {}. {} came back thin and sick. ~ {0} olvidó dar de comer a {1}. {1} volvió con hambre y mal de salud.
+{} is back ~ {0} volvió
+{} left {} in a box on the street. {} is back at our door. ~ {0} dejó a {1} en una caja en la calle. {1} volvió a nuestra puerta.
+{} sold {} to a circus. We could not get {} back. ~ {0} vendió a {1} a un circo. No pudimos recuperar a {1}.
+{} had no space for {}. The police found {} locked in a room. ~ {0} no tenía espacio para {1}. La policía encontró a {1} bajo llave en un cuarto.
+Cushion ~ Cojín
+Cloud bed ~ Cama nube
+Strawberry ~ Fresa
+Seashell ~ Concha de mar
+Canopy bed ~ Cama con dosel
+Castle bed ~ Cama castillo
+Cake display ~ Vitrina de pasteles
+Guests can order cake too ~ Los clientes también pueden pedir pastel
+Two more tables ~ Dos mesas más
+More guests at the same time ~ Más clientes a la vez
+Pink coffee machine ~ Cafetera rosada
+Drinks are ready at once, and guests pay more ~ Las bebidas salen al instante y los clientes pagan más
+Milkshake machine ~ Máquina de malteadas
+Guests can order milkshakes. They pay the most! ~ Los clientes pueden pedir malteadas. ¡Son las que más pagan!
+Two flower tables ~ Dos mesas flor
+Cozy den ~ Guarida acogedora
+A corner for foxes, raccoons and skunks ~ Un rincón para zorros, mapaches y zorrillos
+Leafy tree ~ Árbol frondoso
+A corner for squirrels, owls, koalas and red pandas ~ Un rincón para ardillas, búhos, koalas y pandas rojos
+Ice corner ~ Rincón de hielo
+A corner for penguins and otters ~ Un rincón para pingüinos y nutrias
+Sandbox ~ Arenero
+Pets dig, dig, dig next to a sand castle ~ Las mascotas cavan y cavan junto a un castillo de arena
+Swings ~ Columpios
+Pets fly high on two pink swings ~ Las mascotas vuelan alto en dos columpios rosados
+Plush corner ~ Rincón de peluches
+A mountain of teddies to hug and nap on ~ Una montaña de peluches para abrazar y dormir
+Trampoline ~ Trampolín
+Boing! Pets jump up high and do flips ~ ¡Boing! Las mascotas saltan alto y dan volteretas
+Swimming pool ~ Piscina
+Pets float on pink rings and splash ~ Las mascotas flotan en aros rosados y chapotean
+Rainbow slide ~ Tobogán arcoíris
+Up the ladder and down the slide ~ Suben la escalera y bajan por el tobogán
+Big feeders ~ Comederos grandes
+The food and water last much longer ~ La comida y el agua duran mucho más
+Bubble spa ~ Spa de burbujas
+Baths are twice as fast ~ Los baños toman la mitad del tiempo
+Modern clinic ~ Clínica moderna
+Everything at the vet is twice as fast ~ Todo en el veterinario toma la mitad del tiempo
+Heart sofa ~ Sofá de corazones
+Guests and families wait longer ~ Los clientes y las familias esperan más
+Donation box ~ Caja de donaciones
+Guests leave double tips, and $20 every morning ~ Los clientes dejan el doble de propina, y $20 cada mañana
+Rose garden ~ Jardín de rosas
+More people visit. See it from the windows! ~ Viene más gente. ¡Se ve desde las ventanas!
+Water fountain ~ Bebedero infinito
+The water never runs out ~ El agua nunca se acaba
+Cleaning robot ~ Robot de limpieza
+The floor stays clean for much longer ~ El piso queda limpio por mucho más tiempo
+Volunteer ~ Voluntaria
+She fills the food and the water by herself ~ Ella sola llena la comida y el agua
+Big heart sign ~ Letrero de corazón
+Families leave 15% more money ~ Las familias dejan 15% más de dinero
+Slide too! ~ ¡Deslízate!
+Push! ~ ¡Empuja!
+Jump too! ~ ¡Salta tú también!
+Splash! ~ ¡Chapotea!
+Dig too! ~ ¡Cava tú también!
+Hug teddies ~ Abrazar peluches
+Shelter apron ~ Mandil del refugio
+Princess ~ Princesa
+Bunny pajamas ~ Pijama de conejo
+Pet nurse ~ Enfermera de mascotas
+Ballerina ~ Bailarina
+Raincoat ~ Impermeable
+Kitty pajamas ~ Pijama de gatito
+Baker ~ Pastelero
+Little bee ~ Abejita
+Fairy ~ Hada
+Sunflower ~ Girasol
+Sweet witch ~ Brujita dulce
+Mermaid ~ Sirena
+Unicorn ~ Unicornio
+Pop star ~ Estrella pop
+Pet room ~ Cuarto de mascotas
+A new room. Space for 3 more pets ~ Un cuarto nuevo. Espacio para 3 mascotas más
+Toy box ~ Caja de juguetes
+Pets feel loved for longer ~ El cariño les dura más tiempo
+Garden with pool ~ Jardín con piscina
+Pets play outside and get tired less ~ Las mascotas juegan afuera y se aburren menos
+Kitchen and bathroom ~ Cocina y baño
+Smart bowls ~ Platos inteligentes
+Bigger bowls. Fill them from the home cameras ~ Platos más grandes. Llénalos desde las cámaras de tu casa
+Second floor ~ Segundo piso
+A tall house. Space for 2 more pets ~ Una casa alta. Espacio para 2 mascotas más
+Rose arch ~ Arco de rosas
+Pink roses over your door path. Pets at home feel loved longer ~ Rosas sobre tu entrada. A tus mascotas les dura más el cariño
+Fairy lights ~ Lucecitas
+Your house shines at night ~ Tu casa brilla de noche
+Princess tower ~ Torre de princesa
+A tower on the roof. Space for 2 more pets ~ Una torre en el techo. Espacio para 2 mascotas más
+Dream balloon ~ Globo de ensueño
+A big heart balloon over your house ~ Un gran globo de corazón sobre tu casa
+Pink ~ Rosado
+Lilac ~ Lila
+Soft peach ~ Melocotón
+Mint ~ Menta
+Sky ~ Cielo
+Lemon cake ~ Pastel de limón
+Blueberry ~ Arándano
+Chocolate ~ Chocolate
+Rose gold ~ Oro rosa
+White pearl ~ Perla blanca
+Golden dream ~ Sueño dorado
+Hearts ~ Corazones
+Lilac stripes ~ Rayas lilas
+Pink gingham ~ Cuadritos rosados
+Mint dots ~ Puntitos menta
+Little stars ~ Estrellitas
+Roses ~ Rosas
+Clouds ~ Nubes
+Strawberries ~ Fresas
+Golden dots ~ Puntitos dorados
+Rainbow ~ Arcoíris
+Night sky ~ Cielo de noche
+Pink checks ~ Cuadros rosados
+Blush wood ~ Madera rosada
+Heart tiles ~ Losetas de corazón
+Lilac marble ~ Mármol lila
+Fluffy carpet ~ Alfombra suave
+Mint checks ~ Cuadros menta
+Flower tiles ~ Losetas de flores
+Caramel wood ~ Madera caramelo
+Golden marble ~ Mármol dorado
+White lace ~ Encaje blanco
+Raspberry ~ Frambuesa
+Lemon ~ Limón
+Royal purple ~ Morado real
+Champagne ~ Champán
+Heart rug ~ Alfombra de corazón
+Window flowers ~ Flores de ventana
+Giant teddy ~ Oso gigante
+Balloon arch ~ Arco de globos
+Chandelier ~ Candelabro
+Pink piano ~ Piano rosado
+Aquarium ~ Acuario
+Golden paw ~ Patita dorada
+Pet playroom ~ Sala de juegos
+Scar Cafe ~ Scar Cafe
+Reception ~ Recepción
+1. Check-up ~ 1. Revisión
+2. Vaccine ~ 2. Vacuna
+3. Microchip ~ 3. Microchip
+4. Medicine ~ 4. Medicina
+Bath ~ Baño
+Brushing ~ Cepillado
+Dressing ~ Vestidor
+hot cocoa ~ chocolate caliente
+flower tea ~ té de flores
+berry cake ~ pastel de fresa
+milkshake ~ malteada
+Rose House ~ Casa Rosa
+Pet Shop ~ Tienda de mascotas
+Cocoa Café ~ Café Cacao
+Toy Store ~ Juguetería
+Sunny House ~ Casa Sol
+Mint House ~ Casa Menta
+Lilac House ~ Casa Lila
+Flower Shop ~ Florería
+Rosy Mall ~ Rosy Mall
+Bakery ~ Pastelería
+Honey House ~ Casa Miel
+Berry House ~ Casa Fresa
+Candy House ~ Casa Caramelo
+Cloud House ~ Casa Nube
+Home Center ~ Tienda del hogar
+Peach House ~ Casa Durazno
+Pet School ~ Escuelita
+Pet Salon ~ Peluquería
+Tulip House ~ Casa Tulipán
+Ice Cream ~ Heladería
+Wild Food ~ Comida salvaje
+Pet Fashion ~ Moda mascota
+Habitats ~ Hábitats
+Pharmacy ~ Farmacia
+Food for cats, dogs and all the small pets. ~ Comida para gatos, perros y todas las mascotas pequeñas.
+Warm things that help you and your visitors. ~ Cosas calentitas que te ayudan a ti y a tus visitas.
+With a toy, a pet gets bored and lonely more slowly. ~ Con un juguete, tu mascota tarda más en aburrirse.
+Pretty things make families pay more. ~ Con cosas bonitas, las familias pagan más.
+Sweets that win hearts fast. ~ Dulces que ganan corazones rápido.
+Every trick makes families pay more. ~ Con cada truco, las familias pagan más.
+Clean pets, without the work. ~ Mascotas limpias, sin trabajo para ti.
+Bring more families to the shelter. ~ Trae más familias al refugio.
+Wild animals do not eat pet food! ~ ¡Los animales salvajes no comen comida de mascotas!
+A dressed up pet gets $12 more from families. ~ Por una mascota vestida, las familias dan $12 más.
+Wild animals need their own corner in your shelter. ~ Los animales salvajes necesitan su propio rincón en el refugio.
+Keep everybody healthy. ~ Para que todos estén sanos.
+No food left. Buy more at the Pet Shop in town! ~ No queda comida. ¡Compra más en la tienda de mascotas del pueblo!
+No {} left. Buy it at Wild Food in the mall! ~ Se acabó: {0_}. ¡Cómpralo en Comida salvaje, en el mall!
+Pet food ~ Comida de mascotas
+12 meals ~ 12 porciones
+Big food sack ~ Saco grande de comida
+40 meals ~ 40 porciones
+Fresh fish ~ Pescado fresco
+10 meals for penguins and otters ~ 10 porciones para pingüinos y nutrias
+Green leaves ~ Hojas verdes
+10 meals for koalas and red pandas ~ 10 porciones para koalas y pandas rojos
+Treats ~ Premios
+4 treats. A shy animal gets its first heart ~ 4 premios. Un animal tímido gana su primer corazón
+First aid kit ~ Botiquín
+2 uses. Heals a sick or hurt animal on the street ~ 2 usos. Cura a un animal enfermo o herido en la calle
+Bubble soap ~ Jabón de burbujas
+3 baths. The pet stays clean for a whole day ~ 3 baños. La mascota queda limpia por un día entero
+Ball ~ Pelota
+A gift for a pet. Less bored, less lonely ~ Un regalo para una mascota. Se aburre menos
+Teddy ~ Osito
+Rubber duck ~ Patito de goma
+Flower crown ~ Corona de flores
+Dress up a pet: families pay $12 more ~ Viste a una mascota: las familias pagan $12 más
+Sun hat ~ Sombrero de sol
+Tiara ~ Tiara
+Party hat ~ Gorrito de fiesta
+Training class ~ Clase de trucos
+Bring a pet with you. It learns a trick, and families pay $8 more ~ Trae una mascota. Aprende un truco y las familias pagan $8 más
+Spa day ~ Día de spa
+Bring a pet with you. Bath, brush and love ~ Trae una mascota. Baño, cepillado y cariño
+You walk much faster for a while ~ Caminas mucho más rápido por un rato
+Cookies for guests ~ Galletas para las visitas
+Families wait twice as long, for one day ~ Las familias esperan el doble, por un día
+Flowers for the desk ~ Flores para el mostrador
+Families pay 15% more, for one day ~ Las familias pagan 15% más, por un día
+Party cake ~ Torta de fiesta
+Every pet in the shelter feels loved right now ~ Todas las mascotas del refugio reciben cariño ahora mismo
+Free ice cream ~ Helados gratis
+Two guests go to your shelter right now ~ Dos clientes van a tu refugio ahora mismo
+Vitamins ~ Vitaminas
+No pet of the shelter gets sick, for one day ~ Ninguna mascota del refugio se enferma, por un día
+Comfort ~ Consolar
+Feed ~ Dar comida
+Help ~ Ayudar
+Bandage ~ Vendar
+sad ~ triste
+hungry ~ con hambre
+sick ~ con malestar
+hurt ~ con heridas
+behind Rose House ~ detrás de la Casa Rosa
+next to the Pet Shop ~ junto a la tienda de mascotas
+next to the café ~ junto al Café Cacao
+by the Toy Store ~ cerca de la juguetería
+next to the Toy Store ~ junto a la juguetería
+by Sunny House ~ cerca de la Casa Sol
+behind Mint House ~ detrás de la Casa Menta
+by the Flower Shop ~ cerca de la florería
+behind Lilac House ~ detrás de la Casa Lila
+next to the mall ~ junto al mall
+in the park ~ en el parque
+in the forest ~ en el bosque
+behind the mall ~ detrás del mall
+on Main Street ~ en la calle principal
+inside the mall ~ dentro del mall
+by the Home Center ~ cerca de la tienda del hogar
+by the Pet School ~ cerca de la escuelita
+by the Pet Salon ~ cerca de la peluquería
+behind Peach House ~ detrás de la Casa Durazno
+behind Tulip House ~ detrás de la Casa Tulipán
+near Rosy Park ~ cerca del parque
+behind Honey House ~ detrás de la Casa Miel
+behind the Bakery ~ detrás de la pastelería
+on Rainbow Street ~ en la calle Arcoíris
+Easy ~ Fácil
+Pets ask for little and guests are very patient ~ Las mascotas piden poco y los clientes tienen mucha paciencia
+Normal ~ Normal
+A calm day at the café ~ Un día tranquilo en el café
+Hard ~ Difícil
+Busy days, tricky people. Families pay 25% more ~ Días movidos y gente tramposa. Las familias pagan 25% más
+Cozy corner ~ Rincón cálido
+Nursery ~ Guardería
+Salon ~ Salón de belleza
+Clinic ~ Clínica
+Upstairs ~ Segundo piso
+Bedroom ~ Dormitorio
+Play yard ~ Patio de juegos
+Garden ~ Jardín
+Rosy Lane ~ Callecita Rosa
+Main Street ~ Calle principal
+Rosy Park ~ Parque Rosa
+Rosy Town ~ Pueblo Rosa
+Rainbow St ~ Calle Arcoíris
+Forest ~ Bosque
+Mall Street ~ Calle del mall
+Free lot ~ Lote libre
+Friend lot ~ Lote para amigos
+Check-up ~ Revisión
+Vaccine ~ Vacuna
+Microchip ~ Microchip
+Rescue {n} animals ~ Rescata {0} animales
+Rescue {n} animal ~ Rescata {0} animal
+Serve {n} guests ~ Atiende a {0} clientes
+Serve {n} guest ~ Atiende a {0} cliente
+Find {n} families ~ Encuentra {0} familias
+Find {n} family ~ Encuentra {0} familia
+Cuddle {n} times ~ Acaricia {0} veces
+Cuddle {n} time ~ Acaricia {0} vez
+Get {n} happy letters ~ Recibe {0} cartas felices
+Get {n} happy letter ~ Recibe {0} carta feliz
+Give {n} baths ~ Da {0} baños
+Give {n} bath ~ Da {0} baño
+Take {n} photos ~ Toma {0} fotos
+Take {n} photo ~ Toma {0} foto
+Teach {n} tricks ~ Enseña {0} trucos
+Teach {n} trick ~ Enseña {0} truco
+Know {} kinds of animals ~ Conoce {0} tipos de animales
+Spring ~ Primavera
+Summer ~ Verano
+Autumn ~ Otoño
+Winter ~ Invierno
+Egg party ~ Fiesta de huevos
+Find 8 painted eggs in town every day ~ Busca 8 huevos pintados en el pueblo cada día
+Beach party ~ Fiesta de playa
+Find 8 sea shells in town every day ~ Busca 8 conchitas en el pueblo cada día
+Halloween ~ Halloween
+Find 8 candies in town every day ~ Busca 8 caramelos en el pueblo cada día
+Christmas ~ Navidad
+Find 8 Christmas stars in town every day ~ Busca 8 estrellas de Navidad en el pueblo cada día
+Valentine’s Day ~ San Valentín
+Find 8 roses in town every day ~ Busca 8 rosas en el pueblo cada día
+eggs ~ huevos
+egg ~ huevo
+shells ~ conchitas
+shell ~ conchita
+candies ~ caramelos
+candy ~ caramelo
+stars ~ estrellas
+star ~ estrella
+roses ~ rosas
+rose ~ rosa
+Super shiny ~ Súper brillante
+Clean and brushed pets get double points for shine ~ Las mascotas limpias y cepilladas ganan doble puntaje de brillo
+Best outfit ~ Mejor traje
+Pets with a pretty outfit get double points for style ~ Las mascotas bien vestidas ganan doble puntaje de estilo
+Big charm ~ Puro encanto
+Loved pets that know tricks get double points for charm ~ Las mascotas queridas y con trucos ganan doble puntaje de encanto
+Shine ~ Brillo
+Style ~ Estilo
+Charm ~ Encanto
+Rainy day ~ Día de lluvia
+Animals run everywhere in town. Bring them inside! ~ Hay animales corriendo por todo el pueblo. ¡Llévalos adentro!
+Snow day ~ Día de nieve
+Everything is white, and every drink pays 50% more ~ Todo está blanco y cada bebida paga 50% más
+Town festival ~ Festival del pueblo
+Many guests come to the café today ~ Hoy vienen muchos clientes al café
+Photo day ~ Día de fotos
+Family photos pay five times more ~ Las fotos familiares pagan cinco veces más
+Thank-you day ~ Día de las gracias
+Happy letters bring double gifts ~ Las cartas felices traen el doble de regalo
+Sweet day ~ Día dulce
+Every drink pays double ~ Cada bebida paga el doble
+Lazy day ~ Día de flojera
+Pets and guests are very calm ~ Las mascotas y los clientes están muy tranquilos
+Big sale ~ Gran oferta
+Everything in the town shops costs half ~ Todo en las tiendas del pueblo cuesta la mitad
+Magic day ~ Día mágico
+You level up twice as fast today ~ Hoy subes de nivel el doble de rápido
+Love day ~ Día del amor
+Families pay 30% more for a pet ~ Las familias pagan 30% más por una mascota
+{} {p} ran away from a truck! Find them in town ~ ¡{0} {1%} se escaparon de un camión! Búscalos en el pueblo
+{} is coming to your café! Serve her well, she pays a lot ~ ¡{0*} viene a tu café! Atiéndela bien, paga mucho
+Princess Rosalie ~ Princesa Rosalie
+Queen Violet ~ Reina Violeta
+Lady Peony ~ Lady Peonía
+Miss Glitter ~ Miss Brillitos
+A present fell from the sky! Look for it outside ~ ¡Cayó un regalo del cielo! Búscalo afuera
+The food truck left you free pet food! ~ ¡El camión de comida te dejó comida gratis!
+Your pets are having a party! ~ ¡Tus mascotas están de fiesta!
+Lucky coins ~ Monedas de la suerte
+Drinks and families pay 50% more ~ Las bebidas y las familias pagan 50% más
+Bright ideas ~ Ideas brillantes
+You level up twice as fast ~ Subes de nivel el doble de rápido
+Sweet dreams ~ Dulces sueños
+Pets ask for half as much ~ Las mascotas piden la mitad
+Everybody is talking about you ~ Todos hablan de ti
+Guests arrive twice as often ~ Llega el doble de clientes
+Happy feet ~ Pies felices
+Everybody walks and works faster ~ Todos caminan y trabajan más rápido
+Secret recipes ~ Recetas secretas
+Drinks and cakes pay 8% more ~ Las bebidas y los pasteles pagan 8% más
+Famous café ~ Café famoso
+Guests arrive more often ~ Los clientes llegan más seguido
+Golden menu ~ Menú dorado
+Every guest leaves $1 more ~ Cada cliente deja $1 más
+Loving care ~ Cuidado con amor
+Pets ask for things more slowly ~ Las mascotas piden cosas más lento
+Happy families ~ Familias felices
+Families pay 5% more ~ Las familias pagan 5% más
+Deep bowls ~ Platos hondos
+Four more portions in each food and water bowl ~ Cuatro porciones más en cada plato de comida y agua
+Cozy home ~ Hogar dulce hogar
+$4 more every morning, and pets at home stay happy longer ~ $4 más cada mañana, y tus mascotas en casa siguen felices más tiempo
+Comfy shoes ~ Zapatos cómodos
+Everybody walks a little faster ~ Todos caminan un poco más rápido
+Quick hands ~ Manos rápidas
+Every task takes less time ~ Cada tarea toma menos tiempo
+Animal friend ~ Amistad animal
+You learn 4% faster ~ Aprendes 4% más rápido
+Little helper ~ Ayudante
+Pet friend ~ Amigo de las mascotas
+Kind heart ~ Corazón amable
+Animal hero ~ Héroe animal
+Café star ~ Estrella del café
+Town favorite ~ Favorito del pueblo
+Golden heart ~ Corazón de oro
+Pet angel ~ Ángel de las mascotas
+Queen of cuddles ~ Reina de los mimos
+Living legend ~ Leyenda viva
+Café party ~ Fiesta en el café
+Friend ~ Amigo
+Player ~ Jugador
+It smells your treat. It is not scared now! ~ Olió tu premio. ¡Ya no tiene miedo!
+Clean up ~ Limpiar
+Cuddle ~ Acariciar
+Brush ~ Cepillar
+Play ball ~ Jugar pelota
+Teach a trick ~ Enseñar truco
+Take out ~ Cargar
+Give a treat ~ Dar un premio
+Give a toy ~ Dar juguete
+Dress up ~ Vestir
+Wash ~ Lavar
+Give a bath ~ Bañar
+Already done ~ Ya está hecho
+First: {} ~ Primero: {0_}
+Not sick ~ No tiene nada
+So clean! ~ ¡Qué limpieza!
+Knows all tricks ~ Sabe todos los trucos
+Tired. Try later ~ Descansando. Luego
+No outfits yet ~ Aún no hay trajes
+Take the photo! ~ ¡Toma la foto!
+Catch! ~ ¡Atrapar!
+Throw it away ~ Botar
+Serve {} ~ Servir a {0*}
+Put it back ~ Devolver
+Give the blanket ~ Dar la manta
+Take out {} ~ Sacar a {0}
+Give to {} ~ Dar a {0}
+Run and play! ~ ¡A correr!
+Take a photo ~ Tomar foto
+Live here! ~ ¡Vivir aquí!
+Too small. Grow first ~ Muy pequeño aún
+Vet first ~ Primero al vet
+Your house is full ~ Tu casa está llena
+You are in already! ~ ¡Ya participas!
+Has a family ~ Ya tiene familia
+Enter the contest ~ Entrar al concurso
+Already so happy! ~ ¡Ya es muy feliz!
+All full ~ Todo lleno
+Into the crib ~ A la cunita
+To the armchair ~ Al sillón
+{} is in there! ~ ¡{0} está ahí!
+Into the bin? ~ ¿Al basurero?
+Wants a {s} ~ Quiere {0#}
+Put down ~ Bajar
+Mop up ~ Trapear
+Pick up ~ Cargar
+Meet {} ~ Hablar con {0*}
+Make {} ~ Hacer {0*}
+cocoa ~ chocolate
+tea ~ té
+cake ~ pastel
+Cuddle the baby ~ Mimar al bebé
+Cuddle and warm ~ Mimar y abrigar
+Throw the ball ~ Lanzar pelota
+Fill the food ~ Llenar comida
+Fill the water ~ Llenar agua
+No food left ~ No hay comida
+Fill the bowls ~ Llenar platos
+Pick up the trash ~ Recoger basura
+Close the café ~ Cerrar el café
+Open the café ~ Abrir el café
+Take a blanket ~ Tomar manta
+About the contest ~ Ver el concurso
+Shelter computer ~ Computadora del refugio
+Home cameras ~ Cámaras de casa
+Animal book ~ Libro de animales
+{} is waiting for the new family ~ {0} está esperando a su nueva familia
+{} knows every trick! ~ ¡{0} sabe todos los trucos!
+{} is tired. Try again soon ~ {0} necesita descansar. Prueba en un rato
+No treats. Buy some at the Pet Shop ~ No hay premios. Compra en la tienda de mascotas
+No toys. Buy some at the Toy Store ~ No hay juguetes. Compra en la juguetería
+No outfits. Go to Pet Fashion in the mall ~ No hay trajes. Ve a Moda mascota, en el mall
+You caught {}! ~ ¡Atrapaste a {0}!
+The shelter has {} pets. Find a family for one first ~ El refugio tiene {0} mascotas. Primero busca familia para una
+Fresh water! ~ ¡Agua fresca!
+Dinner is ready! ~ ¡La comida está servida!
+The bowls are full! ~ ¡Los platos están llenos!
+All better! The first aid kit worked ~ ¡Como nuevo! El botiquín funcionó
+Yum! It trusts you already ~ ¡Qué rico! Ya confía en ti
+{} done! ~ ¡Listo: {0_}!
+{} and needs medicine ~ {0*} y necesita medicina
+{} will rest and get better ~ {0} va a descansar y mejorar
+You need level {} ~ Necesitas el nivel {0}
+First buy: {} ~ Primero compra: {0_}
+You need ${} more ~ Te faltan ${0}
+Open the café first ~ Primero abre el café
+There is already a party today! ~ ¡Hoy ya hay una fiesta!
+All your beds are as nice as this one ~ Todas tus camitas ya son así de lindas
+You win it at the {} ~ Se gana en la fiesta: {0*}
+Bring a pet with you! ~ ¡Trae una mascota contigo!
+All the tables are busy right now ~ Todas las mesas están ocupadas
+Bring a pet to the shelter first ~ Primero lleva una mascota al refugio
+A gift from the shop. {} ~ Un regalo de la tienda. {0*}
+A gift from the shop. {}! ~ ¡Un regalo de la tienda: {0_}!
+Good call! That was not a safe home. ~ ¡Bien hecho! Ese no era un hogar seguro.
+{} was a good family. Look at the pictures! ~ {0} era una buena familia. ¡Fíjate en los dibujos!
+Good idea. That was not the right home. ~ Buena idea. No era el hogar correcto.
+Yes! Go and give {} to {} ~ ¡Sí! Ve y dale a {0} a {1*}
+{} came back alone ~ {0} volvió por su cuenta
+Hug ~ Abrazo
+Kiss ~ Beso
+High five ~ Chócala
+Dance ~ Bailar
+Hold hands ~ De la mano
+Get closer to {} ~ Acércate más a {0}
+Your hands are busy ~ Tienes las manos ocupadas
+{} is busy right now ~ {0} está haciendo otra cosa
+Doctor ~ Doctor
+Vet ~ Veterinario
+Nurse ~ Enfermero
+Police officer ~ Policía
+Firefighter ~ Bombero
+Builder ~ Constructor
+Farmer ~ Granjero
+Chef ~ Chef
+Painter ~ Pintor
+Mail carrier ~ Cartero
+Astronaut ~ Astronauta
+Pilot ~ Piloto
+Flight attendant ~ Tripulante de avión
+Teacher ~ Docente
+Scientist ~ Científico
+Mechanic ~ Mecánico
+Gardener ~ Jardinero
+Waiter ~ Mesero
+Musician ~ Músico
+Soccer player ~ Futbolista
+Office worker ~ Oficinista
+Photographer ~ Fotógrafo
+Detective ~ Detective
+Sailor ~ Marinero
+Magician ~ Mago
+Hairdresser ~ Estilista
+Park ranger ~ Guardaparque
+Student ~ Estudiante
+Delivery driver ~ Repartidor
+Dentist ~ Dentista
+Spring fairy ~ Hada de primavera
+Beach day ~ Día de playa
+Pumpkin ~ Calabaza
+Little Santa ~ Pequeño Santa
+Cupid ~ Cupido
+{} feels great again! ~ ¡{0} ya se siente bien!
+needs its own corner ~ necesita su propio rincón
+is hungry ~ tiene hambre
+is thirsty ~ tiene sed
+made a mess ~ ensució el piso
+needs a bath ~ necesita un baño
+wants to play ~ quiere jugar
+feels lonely ~ quiere compañía
+is so dirty ~ necesita un buen baño
+made a mess on the floor ~ ensució el piso
+looks hungry and sad ~ tiene hambre y pena
+{} is hungry. {} ~ {0} tiene hambre. {1*}
+Fill the bowls for {} ~ Llena los platos de {0}
+{} at home {}! Go home ~ {0} {1*} en tu casa. ¡Ve allá!
+{} at home {}! ~ ¡{0} {1*} en tu casa!
+Catch {}! It is running away ~ ¡Atrapa a {0}! Se está escapando
+Take the {} to {} ~ Lleva {0@} a {1*}
+Take {} out of the bin first ~ Primero saca a {0} del basurero
+Throw it in the bin ~ Bótalo en el basurero
+Give the blanket to {} ~ Dale la manta a {0}
+Happy birthday! Take {} to {} ~ ¡Feliz cumpleaños! Lleva a {0} con {1}
+Happy birthday! ~ ¡Feliz cumpleaños!
+Take {} back to {} ~ Lleva a {0} con {1*}
+{} can live here! ~ ¡{0} puede vivir aquí!
+Your house is full. Make it bigger ~ Tu casa está llena. Hazla más grande
+Take {} to the contest in the plaza ~ Lleva a {0} al concurso en la plaza
+Take {} to the shelter ~ Lleva a {0} al refugio
+Wait a moment. {} is busy ~ Espera un momento. Ocupado: {0_}
+{} for {} ~ {0*} para {1}
+Go upstairs: {} for {} ~ Sube: {0_} para {1}
+Take {} to the nursery upstairs ~ Lleva a {0} a la guardería, arriba
+Take {} to the cozy corner upstairs ~ Lleva a {0} al rincón cálido, arriba
+Goal: give {} a bath ~ Meta: baña a {0}
+Goal: take a photo of {} ~ Meta: toma una foto de {0}
+Take {} to the play yard ~ Lleva a {0} al patio de juegos
+Put {} down. It can walk around ~ Baja a {0} para que pasee
+This way to your house ~ Por aquí a tu casa
+The contest is on! Watch the judges ~ ¡Empezó el concurso! Mira a los jueces
+And the winners are... ~ Y los ganadores son...
+The contest starts in a moment ~ El concurso empieza en un momento
+Find the {}! {} left ~ ¡Busca {0*}! Faltan {1}
+A present! Go and open it ~ ¡Un regalo! Ve a abrirlo
+{} eats {}. Buy it at Wild Food in the mall ~ {0} come {1_}. Hay en Comida salvaje, en el mall
+Buy the {} at Habitats in the mall ~ Compra {0@} en Hábitats, en el mall
+Buy food at the Pet Shop ~ Compra comida en la tienda de mascotas
+Pick up the {s} ~ Carga {0&}
+A {} {s} needs you {} ~ {1#^} {0*} te necesita {2*}
+The shelter is full. Go back and find families ~ El refugio está lleno. Vuelve y busca familias
+{} is in the trash bin! Take it out ~ ¡{0} está en el basurero! Sácalo
+Give {} to {} ~ Dale a {0} a {1*}
+Take a photo of {} and {}! ~ ¡Toma una foto de {0} y {1*}!
+{} wants to adopt! Go to the desk ~ ¡{0*} quiere adoptar! Ve al mostrador
+{} would like a {} ~ {0*} quiere {1#}
+{} wants a cuddle ~ {0} quiere cariño
+{}! Take it upstairs ~ {0*}. ¡Llévalo arriba!
+{} needs a check-up upstairs ~ {0} necesita una revisión arriba
+Fill the water for the pets ~ Llena el agua de las mascotas
+Fill the food for the pets ~ Llena la comida de las mascotas
+Mop up the pee before somebody slips ~ Trapea la pipí antes de que alguien se resbale
+Clean up the poop before somebody steps on it ~ Limpia la caca antes de que alguien la pise
+Pick up {} to give it to {} ~ Carga a {0} para dárselo a {1}
+Pick up {} to go to the contest ~ Carga a {0} para ir al concurso
+Cuddle {} so it grows up ~ Acaricia a {0} para que crezca
+Cuddle {} in the cozy corner ~ Acaricia a {0} en el rincón cálido
+Pick up {} to take it to the nursery ~ Carga a {0} para llevarlo a la guardería
+Pick up {} to take it to the cozy corner ~ Carga a {0} para llevarlo al rincón cálido
+Clean the table ~ Limpia la mesa
+Cuddle {} to win its heart ~ Acaricia a {0} para ganar su corazón
+Pick up {} to give it a bath ~ Carga a {0} para bañarlo
+Pick up {} to take its photo ~ Carga a {0} para su foto
+Teach {} a trick ~ Enséñale un truco a {0}
+Get the {} at the shelter computer ~ Compra {0@} en la computadora del refugio
+The café is closed. Open it! ~ El café está cerrado. ¡Ábrelo!
+Almost no food. Go to the Pet Shop in town ~ Casi no hay comida. Ve a la tienda de mascotas
+Animals need help in town. Go out! ~ Hay animales que necesitan ayuda en el pueblo. ¡Sal!
+You reached every goal! +{} ~ ¡Cumpliste todas las metas! +{0}
+Goal {} done! +{} ~ ¡Meta {0} cumplida! +{1}
+Party time! Guests are on the way ~ ¡Hora de la fiesta! Los clientes ya vienen
+{} is ready for a family ~ {0} ya puede tener una familia
+Everything is in the pantry! ~ ¡Todo está en la despensa!
+{} got a {}! ~ ¡{0} ahora tiene {1#}!
+{} lives with {} now! ~ ¡{0} ahora vive con {1}!
+{} is going out to play ~ {0} sale a jugar
+What a pretty photo of {}! ~ ¡Qué linda foto de {0}!
+{} learned to sit! ~ ¡{0} aprendió a sentarse!
+{} learned to give a paw! ~ ¡{0} aprendió a dar la patita!
+{} learned to spin! ~ ¡{0} aprendió a girar!
+{} loves {}! ~ ¡{0} adora a {1*}!
+{} is not sure about {} ~ {0} no se decide con {1*}
+{} is scared of {}! ~ ¡{0} le tiene miedo a {1*}!
+{}! Take it to the vet ~ {0*}. ¡Llévalo al veterinario!
+It is scared and runs away! Run after it, or bring treats ~ ¡Tiene miedo y huye! Corre detrás, o trae premios
+{} is running away! Catch it! ~ ¡{0} se escapa! ¡Atrápalo!
+New in your book: {}! +{} ~ ¡Nuevo en tu libro: {0*}! +{1}
+New color of {}! +{} ~ ¡Nuevo color de {0_}! +{1}
+You found all {} animals! +$1,500 ~ ¡Encontraste los {0} animales! +$1,500
+{} wants a photo with {} ~ {0*} quiere una foto con {1}
+{} hugs {} ~ {0} abraza a {1}
+{} gives a kiss to {} ~ {0} le da un beso a {1}
+{} high-fives {} ~ {0} choca la mano con {1}
+{} dances with {} ~ {0} baila con {1}
+{} holds hands with {} ~ {0} va de la mano con {1}
+{} fell in love with {} ~ {0*} se enamoró de {1}
+Your shelter is now a café! ~ ¡Tu refugio ahora es un café!
+Pets walk around freely, and you have 20 little beds. Guests sit down, drink something warm and play with the pets. ~ Las mascotas pasean libres y tienes 20 camitas. Los clientes se sientan, toman algo calentito y juegan con las mascotas.
+{n} big animals moved to a nature reserve. The reserve sent you {}. ~ {0} animales grandes se fueron a una reserva natural. La reserva te mandó {1}.
+One big animal moved to a nature reserve. The reserve sent you {}. ~ Un animal grande se fue a una reserva natural. La reserva te mandó {0}.
+You also get back {} from your old kennels. ~ También recuperas {0} de tus jaulitas antiguas.
+Yay! ~ ¡Yupi!
+{} is going home with {}! ~ ¡{0} se va a casa con {1*}!
+Eww! {}. {} is leaving ~ ¡Puaj! {0*}. {1*} se va
+{} got tired of waiting ~ {0*} se cansó de esperar
+Scar Cafe is open! ~ ¡Scar Cafe está abierto!
+Scar Cafe is closed. No new guests will come ~ Scar Cafe está cerrado. No vendrán más clientes
+Today is the pet beauty contest! Take your prettiest pet to the plaza before night ~ ¡Hoy es el concurso de belleza! Lleva a tu mascota más linda a la plaza antes de la noche
+{} is in the contest! Good luck, {}! ~ ¡{0} está en el concurso! ¡Suerte, {1}!
+The beauty contest is starting! ~ ¡Empieza el concurso de belleza!
+The beauty contest is over. Bring a pet next time! ~ Terminó el concurso de belleza. ¡La próxima trae una mascota!
+{} wins first place! +{} ~ ¡{0} ganó el primer puesto! +{1}
+{} wins second place! +{} ~ ¡{0} ganó el segundo puesto! +{1}
+{} wins third place! +{} ~ ¡{0} ganó el tercer puesto! +{1}
+{} did great! Next time will be better ~ ¡{0} lo hizo muy bien! La próxima será mejor
+{} and {} win the contest! ~ ¡{0} y {1} ganan el concurso!
+{} is here! {} ~ ¡Llegó: {0*}! {1*}
+{}, day {n}. {} ~ {0*}, día {1}. {2*}
+{n} {} left ~ Faltan {0} {1*}
+{n} egg left ~ Falta 1 huevo
+{n} shell left ~ Falta 1 conchita
+{n} candy left ~ Falta 1 caramelo
+{n} star left ~ Falta 1 estrella
+{n} rose left ~ Falta 1 rosa
+You found all 8! +{} ~ ¡Encontraste los 8! +{0}
+You found all 8! +{}. New costume: {}! ~ ¡Encontraste los 8! +{0}. Traje nuevo: ¡{1*}!
+{} slipped on the pee! {} is leaving angry ~ ¡{0*} se resbaló con la pipí! Se va con enojo
+Yuck! {} stepped on the poop and is leaving angry ~ ¡Qué asco! {0*} pisó la caca y se va con enojo
+{} loves the crib! Cuddle it many times and it grows up ~ ¡{0} adora la cunita! Dale muchos mimos y crecerá
+{} is warm and happy here. Give it many cuddles ~ {0} está feliz y calentito aquí. Dale muchos mimos
+{} is all grown up! Families pay more for a pet you raised ~ ¡{0} ya creció! Las familias pagan más por una mascota que tú criaste
+{} has a golden heart now! Families love wise old pets ~ ¡{0} ahora tiene un corazón de oro! Las familias adoran a los viejitos sabios
+{} does not like the bin! Take it out ~ ¡A {0} no le gusta el basurero! Sácalo
+{} is dying! Take it to the vet now! ~ ¡{0} se muere! ¡Llévalo al veterinario ya!
+{} is dying! Take it out of the bin! ~ ¡{0} se muere! ¡Sácalo del basurero!
+{} is dying! Fill the food and water! ~ ¡{0} se muere! ¡Llena la comida y el agua!
+{} is very weak. It needs the vet ~ {0} está muy débil. Necesita al veterinario
+{} is very weak. Take it out of the bin ~ {0} está muy débil. Sácalo del basurero
+{} is very weak. It needs food and water ~ {0} está muy débil. Necesita comida y agua
+{}’s birthday is {}. The wish: a {s} ~ El cumpleaños de {0} es {1*}. Su deseo: {2#}
+tomorrow ~ mañana
+in {n} days ~ en {0} días
+later today ~ más tarde hoy
+Today is {}’s birthday! The wish: a {s} ~ ¡Hoy es el cumpleaños de {0}! Su deseo: {1#}
+{} loves {}! {}: {} for one day ~ ¡{0} adora a {1}! {2*}: {3_} por un día
+{} is over ~ Se acabó: {0_}
+{} opened a present! +{} ~ ¡{0} abrió un regalo! +{1}
+Level {n} ~ Nivel {0}
+Level {n}! +{} ~ ¡Nivel {0}! +{1}
+Level {n}! +{}. New: {} ~ ¡Nivel {0}! +{1}. Nuevo: {2,}
+Level {n}: {}! +{} ~ ¡Nivel {0}: {1*}! +{2}
+Level {n}: {}! +{}. New: {} ~ ¡Nivel {0}: {1*}! +{2}. Nuevo: {3,}
+Day {n}. Good morning gift +{} ~ Día {0}. Regalo de buenos días: +{1}
+Today is {}’s birthday! Bring a {s} to the party next to the shelter ~ ¡Hoy es el cumpleaños de {0}! Lleva {1#} a la fiesta junto al refugio
+{} is here! ~ ¡Llegó {0*}!
+{} left ~ {0} se fue
+Close ~ Cerrar
+{n} of 5 hearts ~ {0} de 5 corazones
+Food ~ Comida
+Water ~ Agua
+Tidy ~ Limpieza
+Exercise ~ Ejercicio
+Love ~ Cariño
+Name ~ Nombre
+A new friend! ~ ¡Nuevo integrante!
+Pet file ~ Ficha
+Eats {}. {} ~ Come {0_}. {1.}
+Eats {} ~ Come {0_}
+Loves the {} ~ Adora {0@}
+Needs the {} ~ Necesita {0@}
+Photo ~ Foto
+3 hearts ~ 3 corazones
+Lives at home. ~ Vive en tu casa.
+A baby! After the vet, take it to the nursery upstairs and cuddle it. It grows up, and then a family can adopt it. ~ ¡Un bebé! Después del veterinario, llévalo a la guardería de arriba y dale mimos. Crecerá, y luego una familia podrá adoptarlo.
+The new family is here! Give them {}. ~ ¡Llegó su nueva familia! Dales a {0}.
+Ready for a family! ~ ¡Ya puede tener una familia!
+To be adopted: the vet, the vaccine, the microchip and 3 hearts. ~ Para su adopción: veterinario, vacuna, microchip y 3 corazones.
+To be adopted: the vet, the vaccine, the microchip and 3 hearts, and the {}. ~ Para su adopción: veterinario, vacuna, microchip, 3 corazones y {0@}.
+Let's go home! ~ ¡Vamos a casa!
+To the vet! ~ ¡Al veterinario!
+OK ~ OK
+baby ~ bebé
+old and golden ~ mayor de oro
+old ~ mayor
+you raised it ~ lo criaste tú
+champion ~ de campeonato
+knows {n} trick ~ sabe {0} truco
+knows {n} tricks ~ sabe {0} trucos
+Ask about {} ~ Preguntar por {0*}
+Ask ~ Preguntar
+Who is {}? ~ ¿Quién es {0*}?
+the reason ~ el motivo
+the home ~ la casa
+the day ~ el día
+the family ~ la familia
+other pets ~ otras mascotas
+You notice: ~ Notas:
+You can ask {n} questions. ~ Puedes hacer {0} preguntas.
+You can ask {n} question. ~ Puedes hacer {0} pregunta.
+No more questions. What do you think? ~ No hay más preguntas. ¿Qué opinas?
+Fell in love with {} ~ Se enamoró de {0}
+Would love a pet ~ Quiere una mascota
+No pet is ready yet ~ Aún no hay mascotas listas
+Pets need the vet and 3 hearts first. ~ Primero necesitan el veterinario y 3 corazones.
+{} loved the visit! ~ ¡A {0} le encantó la visita!
+{} was not sure. ~ {0} no se decidió.
+{} was scared. ~ {0} tuvo miedo.
+Let them meet first ~ Que se conozcan primero
+Not today ~ Hoy no
+Yes! Adopt {} ~ ¡Sí! Adoptar a {0}
+Give it a bath and brush it upstairs ~ Báñala y cepíllala arriba
+Dress it up upstairs and give it a toy ~ Vístela arriba y dale un juguete
+Cuddle it often and teach it tricks ~ Acaríciala seguido y enséñale trucos
+Pet beauty contest ~ Concurso de belleza
+Beauty contest ~ Concurso de belleza
+Sign up here ~ Inscripciones
+Blankets ~ Mantas
+Open ~ Abierto
+Closed ~ Cerrado
+Tomorrow, in the plaza in front of the mall! ~ ¡Mañana, en la plaza frente al mall!
+It is over for today. See you next week! ~ Por hoy terminó. ¡Nos vemos la próxima semana!
+Today, in the plaza in front of the mall! ~ ¡Hoy, en la plaza frente al mall!
+First place wins {}. Second {}, third {}. ~ El primer puesto gana {0}. El segundo {1}, el tercero {2}.
+Theme: {} ~ Tema: {0*}
+Theme: {}. Tap to see more ~ Tema: {0*}. Toca para ver más
+Your best pet now: {} ~ Tu mejor mascota ahora: {0}
+What the judges look at ~ Lo que miran los jueces
+{n} of {n} ~ {0} de {1}
+Carry the pet to the sign up table in the plaza, before night. ~ Lleva a tu mascota a la mesa de inscripciones de la plaza, antes de la noche.
+I will be there! ~ ¡Ahí estaré!
+You won! ~ ¡Ganaste!
+Contest results ~ Resultados del concurso
+1st: {} ~ 1.º {0}
+2nd: {} ~ 2.º {0}
+3rd: {} ~ 3.º {0}
+{n}th: {} ~ {0}.º {1}
+1st {} ~ 1.º {0}
+2nd {} ~ 2.º {0}
+3rd {} ~ 3.º {0}
+with {}. {} ~ con {0}. {1,}
+Prize +{} ~ Premio +{0}
+{} is a champion now! Families pay 30% more for a champion. ~ ¡{0} ganó el campeonato! Las familias pagan 30% más por una mascota campeona.
+{} is so happy with {}! ~ ¡{0} es muy feliz con {1}!
+{} is fine, but {}. ~ {0} está bien, pero {1*}.
+A postcard! ~ ¡Una postal!
+A letter ~ Una carta
+Gift +{} ~ Regalo +{0}
+The town gave you a fine: {} ~ El pueblo te puso una multa: {0}
+We will always remember {}. ~ Siempre recordaremos a {0}.
+We will always remember {}. The clue was: “{}” ~ Siempre recordaremos a {0}. La pista era: “{1*}”
+{} needs the vet and a lot of love. ~ {0} necesita al veterinario y mucho cariño.
+{} needs the vet and a lot of love. The clue was: “{}” ~ {0} necesita al veterinario y mucho cariño. La pista era: “{1*}”
+{} needs a lot of love. ~ {0} necesita mucho cariño.
+{} needs a lot of love. The clue was: “{}” ~ {0} necesita mucho cariño. La pista era: “{1*}”
+Next time, match every picture. ~ La próxima, fíjate en que coincidan todos los dibujos.
+Goodbye, {} ~ Adiós, {0}
+Upgrades ~ Mejoras
+Beds ~ Camitas
+Outfits ~ Trajes
+Decor ~ Decoración
+My house ~ Mi casa
+Level up ~ Niveles
+In use ~ En uso
+Yours ~ Ya es tuyo
+Use ~ Usar
+Locked ~ Bloqueado
+Your money makes the place nicer. Better café, more guests! ~ Tu dinero mejora el lugar. ¡Mejor café, más clientes!
+Café ~ Café
+Many more guests come today. You can do it again another day ~ Hoy vienen muchos más clientes. Puedes repetirla otro día
+Corners for wild pets ~ Rincones para animales salvajes
+Shelter ~ Refugio
+These never end! Each level costs a little more, and it always helps everybody in your game. ~ ¡Estas no se acaban! Cada nivel cuesta un poco más y siempre ayuda a todos en tu partida.
+Houses ~ Casas
+You and your friends ~ Tú y tus amigos
+Your 20 beds are in 4 groups. You change 5 beds at once. Families pay more for a pet with a nice bed. ~ Tus 20 camitas están en 4 grupos. Cambias 5 a la vez. Las familias pagan más por una mascota con una linda camita.
+5 beds. You have {}. Families pay {}% more ~ 5 camitas. Tienes {0}. Las familias pagan {1}% más
+Costumes are for everybody in your game. You are wearing: {} ~ Los trajes son para todos en tu partida. Llevas puesto: {0_}
+Win it at the {} ~ Gánalo en la {0_}
+Win it at {} ~ Gánalo en {0*}
+Families leave 4% more ~ Las familias dejan 4% más
+Walls ~ Paredes
+Curtains ~ Cortinas
+Floor ~ Piso
+All 4 houses have an owner in this game. ~ Las 4 casas ya tienen dueño en esta partida.
+Pets at home: {} of {}. Happy pets give you $3 every morning. ~ Mascotas en casa: {0} de {1}. Cada una feliz te da $3 cada mañana.
+Paint ~ Pintura
+House ~ Casa
+Animal book: {} of {} ~ Libro de animales: {0} de {1}
+At home ~ En casa
+No pets yet. Go out to the town and help one! ~ Aún no hay mascotas. ¡Sal al pueblo y ayuda a una!
+Happy homes: {} ~ Hogares felices: {0}
+Photos of every adopted pet go here. ~ Aquí van las fotos de cada mascota adoptada.
+Always in our hearts ~ Siempre en nuestro corazón
+Sleeps most of the day. ~ Duerme casi todo el día.
+Its nose print is unique, like a fingerprint. ~ La huella de su nariz es única, como una huella digital.
+Jumps and twists in the air when it is happy. ~ Salta y gira en el aire cuando es feliz.
+Hops like popcorn when it is excited. ~ Salta como canchita cuando se emociona.
+Carries food in its cheeks. ~ Guarda comida en los cachetes.
+Its feathers keep the water out. ~ Sus plumas no dejan pasar el agua.
+Rolls into a ball when it is scared. ~ Se hace bolita cuando se asusta.
+Its shell is part of its body. ~ Su caparazón es parte de su cuerpo.
+Hides nuts and sometimes forgets where. ~ Esconde nueces y a veces olvida dónde.
+Uses its fluffy tail as a blanket. ~ Usa su cola esponjosa como manta.
+Cannot fly, but it swims very fast. ~ No puede volar, pero nada muy rápido.
+Pigs are very smart animals. ~ Los cerdos son animales muy inteligentes.
+Can remember the faces of its friends. ~ Recuerda las caras de sus amigos.
+Has very clever paws. ~ Tiene patitas muy hábiles.
+Sleeps about 20 hours a day. ~ Duerme unas 20 horas al día.
+Drinks water through its skin. ~ Toma agua por la piel.
+Can turn its head almost all the way around. ~ Puede girar la cabeza casi por completo.
+Holds hands with a friend while it sleeps. ~ Duerme de la mano con su pareja.
+Stands up tall when something surprises it. ~ Se para en dos patas cuando algo lo sorprende.
+Stamps its feet before it sprays. ~ Zapatea antes de lanzar su olor.
+{n} of {n} animals ~ {0} de {1} animales
+{n} of {n} colors. New animals and new colors give you a prize. Find all {} for $1,500! ~ {0} de {1} colores. Los animales y colores nuevos te dan un premio. ¡Encuentra los {2} por $1,500!
+{n} of {n} colors. New animals and new colors give you a prize. You found them all! ~ {0} de {1} colores. Los animales y colores nuevos te dan un premio. ¡Los encontraste todos!
+Not found yet ~ Aún sin encontrar
+It comes at level {} ~ Aparece en el nivel {0}
+You have not met this animal yet ~ Aún no conoces a este animal
+Found ~ Visto
+Families pay about ${} ~ Las familias pagan unos ${0}
+{n} found a home ~ {0} con hogar
+None has a home yet ~ Ninguno tiene hogar aún
+Back to the book ~ Volver al libro
+How to play ~ Cómo jugar
+Go out to the town. Help an animal and bring it home. You have 20 beds! ~ Sal al pueblo. Ayuda a un animal y tráelo. ¡Tienes 20 camitas!
+Take it upstairs: check-up, vaccine and microchip, one place for each. ~ Llévalo arriba: revisión, vacuna y microchip, cada uno en su lugar.
+Babies go to the nursery upstairs, and old pets to the cozy corner. Cuddle them many times! ~ Los bebés van a la guardería de arriba, y los viejitos al rincón cálido. ¡Dales muchos mimos!
+Then put it down. Pets walk around freely. ~ Luego bájalo. Las mascotas pasean libres.
+Keep the food and water bowls full, next to the tables. Pets eat by themselves. ~ Mantén llenos los platos de comida y agua, junto a las mesas. Las mascotas comen solas.
+Use the sign at the door to open or close the café. No guests come when it is closed. ~ Usa el letrero de la puerta para abrir o cerrar el café. Cerrado no vienen clientes.
+Pets make a mess sometimes. Clean it fast! Guests can step on it or slip, and they leave angry. ~ A veces las mascotas ensucian. ¡Limpia rápido! Los clientes pueden pisar o resbalarse, y se van molestos.
+Dirty tables? Throw the trash in the bin. ~ ¿Mesas sucias? Bota la basura en el basurero.
+Tap the day to see the calendar. Neighbors want a pet on their birthday! ~ Toca el día para ver el calendario. ¡Los vecinos quieren una mascota en su cumpleaños!
+Every 7 days there is a beauty contest in the plaza. Wash, brush, dress and cuddle your pet, and win money! ~ Cada 7 días hay un concurso de belleza en la plaza. ¡Baña, cepilla, viste y mima a tu mascota, y gana dinero!
+Each season has a party. Find the 8 hidden things in town and win a costume. ~ Cada estación tiene su fiesta. Encuentra las 8 cosas escondidas en el pueblo y gana un traje.
+Never forget a pet for a long time. It can die, and you get a fine. ~ Nunca olvides a una mascota por mucho tiempo. Puede morir, y te ponen una multa.
+Guests sit down and ask for a drink. Make it at the counter and serve it. ~ Los clientes se sientan y piden algo. Prepáralo en la barra y sírvelo.
+Pets go to the guests for cuddles. Sometimes a guest falls in love! ~ Las mascotas se acercan a los clientes por mimos. ¡A veces alguien se enamora!
+Meet that person at the desk. Read the card, ask questions, and say yes or not today. ~ Habla con esa persona en el mostrador. Lee su ficha, haz preguntas y di sí o hoy no.
+Some people lie. Look at what you notice. Bad homes end badly! ~ Algunas personas mienten. Fíjate en lo que notas. ¡Los malos hogares terminan mal!
+After you say yes, give them the pet. ~ Después de decir sí, entrégales la mascota.
+Take their photo. A good family sends you a gift later. ~ Tómales la foto. Una buena familia te manda un regalo después.
+Dirty or sick? Then nobody wants to adopt it. Every task has its own place upstairs. ~ ¿Sucio o enfermo? Así nadie lo adopta. Cada tarea tiene su lugar arriba.
+Next to a friend, press Friends to hug, kiss, dance or hold hands. ~ Junto a un amigo, toca Amigos para abrazar, besar, bailar o ir de la mano.
+Wild animals pay more, but they need special food and a corner of their own. ~ Los animales salvajes pagan más, pero necesitan comida especial y su propio rincón.
+The computer makes the place nicer: café, play yard, beds and decor. ~ La computadora mejora el lugar: café, patio, camitas y decoración.
+The house button is your own little house. Pets can live there too. ~ El botón de la casa es tu propia casita. Ahí también pueden vivir mascotas.
+There are 20 animals and many colors. Find them all! ~ Hay 20 animales y muchos colores. ¡Encuéntralos todos!
+Drag anywhere to walk, or tap things. The big round button does the action, the blue one runs. ~ Arrastra el dedo para caminar, o toca las cosas. El botón grande hace la acción, el azul corre.
+Walk with WASD or the arrows, or click things. E or Space does the action. Shift runs, F picks up or puts down a pet, Q opens More, M opens the map. ~ Camina con WASD o las flechas, o haz clic en las cosas. E o Espacio hace la acción. Shift corre, F carga o baja una mascota, Q abre Más, M abre el mapa.
+Map of the town ~ Mapa del pueblo
+The little pictures are animals that need help. ~ Los dibujitos son animales que necesitan ayuda.
+Go to the shelter ~ Ir al refugio
+Go to my house ~ Ir a mi casa
+{} volume ~ Volumen: {0_}
+{} down ~ Bajar: {0_}
+{} up ~ Subir: {0_}
+Music ~ Música
+Effects ~ Efectos
+Computer ~ Computadora
+Phone or tablet ~ Celular o tablet
+Drag anywhere on the screen to walk ~ Arrastra el dedo por la pantalla para caminar
+Tap a place, an animal or a thing to go there ~ Toca un lugar, un animal o una cosa para ir ahí
+Big button: do the action it shows ~ Botón grande: hace la acción que muestra
+Pick up or put down an animal ~ Cargar o bajar un animal
+More: brush, play, teach tricks and dress up ~ Más: cepillar, jugar, enseñar trucos y vestir
+Buttons at the top: house, pets, map, friends and pause ~ Botones de arriba: casa, mascotas, mapa, amigos y pausa
+Walk. The arrow keys work too ~ Caminar. También sirven las flechas
+Click ~ Clic
+Go to a place, an animal or a thing ~ Ir a un lugar, un animal o una cosa
+Space ~ Espacio
+Do the action on the big button ~ Hacer la acción del botón grande
+Shift ~ Shift
+Say hi to your friends ~ Saludar a tus amigos
+Next to a friend: hug, kiss, high five, dance, hold hands ~ Junto a un amigo: abrazo, beso, chócala, bailar, ir de la mano
+Wheel ~ Rueda
+Move the camera closer or farther ~ Acercar o alejar la cámara
+Esc ~ Esc
+Pause, or close a window ~ Pausar o cerrar una ventana
+Sound: on ~ Sonido: sí
+Sound: off ~ Sonido: no
+Only the host can change this ~ Solo el anfitrión puede cambiar esto
+How do you want to play? ~ ¿Cómo quieres jugar?
+You can change it later in the pause menu. ~ Puedes cambiarlo después en el menú de pausa.
+Paused ~ En pausa
+Keep playing ~ Seguir jugando
+Save and exit ~ Guardar y salir
+Your game is saved on this device. ~ Tu partida está guardada en este dispositivo.
+Your game saves by itself. ~ Tu partida se guarda sola.
+Connecting… The room is not open yet. Check your internet and try again in a moment. ~ Conectando… La sala aún no está abierta. Revisa tu internet y prueba de nuevo en un momento.
+Copy link ~ Copiar enlace
+Copy code ~ Copiar código
+Copied! ~ ¡Copiado!
+Write it down: {} ~ Anótalo: {0}
+Up to 4 people can play together. Your code is: ~ Pueden jugar hasta 4 personas juntas. Tu código es:
+Talk to {} ~ Hablar con {0}
+What a lovely day for a walk! ~ ¡Qué lindo día para pasear!
+I love your shelter. Thank you for helping! ~ Me encanta tu refugio. ¡Gracias por ayudar!
+The mall has very pretty hats for pets. ~ En el mall hay gorritos muy lindos para mascotas.
+Hot cocoa ~ Chocolate caliente
+Hot cocoa makes me run faster! ~ ¡El chocolate caliente me hace correr más rápido!
+The park is my favorite place. ~ El parque es mi lugar favorito.
+I saw a {} {s} {}. Can you help? ~ Vi {1#} {0*} {2*}. ¿Puedes ayudar?
+Look! {} is so happy here. Thank you! ~ ¡Mira! {0} es muy feliz aquí. ¡Gracias!
+Look! {} is so happy here. {} ~ ¡Mira! {0} es muy feliz aquí. {1*}
+This is the best birthday ever! Thank you for {}! ~ ¡Es el mejor cumpleaños! ¡Gracias por {0}!
+It is my birthday! I really want a {s}. Healthy, with the vaccine and the microchip, please! ~ ¡Es mi cumpleaños! Me haría feliz recibir {0#}. Con buena salud, vacuna y microchip, ¡por favor!
+{} lives here now ~ {0} ahora vive aquí
+Come see my pets! ~ ¡Ven a ver mis mascotas!
+The café is closed. Open it first ~ El café está cerrado. Ábrelo primero
+{} is going to your shelter! ~ ¡{0} va a tu refugio!
+Show me where ~ Muéstrame dónde
+Bye! ~ ¡Chau!
+Living room ~ Sala
+Other side ~ El otro lado
+You have no house yet ~ Aún no tienes casa
+is looking around ~ mira por ahí
+is walking ~ pasea
+is sleeping ~ duerme
+is playing ~ juega
+is eating ~ come
+gets a cuddle ~ recibe mimos
+is happy ~ es feliz
+is sick! Take it to the vet ~ se enfermó. ¡Llévalo al veterinario!
+{}'s house ~ Casa de {0}
+{}'s house · {} ~ Casa de {0} · {1*}
+No pets live here yet. Take one home from the shelter! ~ Aún no vive ninguna mascota aquí. ¡Trae una del refugio!
+No pets live here yet. ~ Aún no vive ninguna mascota aquí.
+Next camera ~ Otra cámara
+Send food ({}) ~ Enviar comida ({0})
+Send water ~ Enviar agua
+Big sale! Everything costs half today ~ ¡Gran oferta! Hoy todo cuesta la mitad
+Active ~ Activo
+Gift ~ Regalo
+{}. You have {n} ~ {0*}. Tienes {1}
+Costumes for you ~ Trajes para ti
+Follow the arrow to your house ~ Sigue la flecha a tu casa
+Hello! ~ ¡Hola!
+So cute! ~ ¡Qué lindo!
+To the desk! ~ ¡Al mostrador!
+Help! ~ ¡Ayuda!
+Get closer to a friend first ~ Primero acércate a un amigo
+Friends ~ Amigos
+With {} ~ Con {0}
+Let go ~ Soltar
+Pet beauty contest today! ~ ¡Hoy es el concurso de belleza!
+Pet beauty contest tomorrow ~ Mañana es el concurso de belleza
+{n} {} left to find in town today ~ Hoy faltan {0} {1*} en el pueblo
+You found everything today! ~ ¡Hoy encontraste todo!
+Done! ~ ¡Listo!
+Day {n} ~ Día {0}
+{}, until {} ~ {0*}, hasta {1*}
+{}’s birthday is today ~ Hoy es el cumpleaños de {0}
+The wish: a {s}. Bring it to the party next to the shelter ~ Su deseo: {0#}. Llévalo a la fiesta junto al refugio
+Goal {n} ~ Meta {0}
+Prize: {} ~ Premio: {0}
+Level {n}. At level {n} you become: {} ~ Nivel {0}. En el nivel {1} serás: {2_}
+Today ~ Hoy
+Calendar ~ Calendario
+Tomorrow ~ Mañana
+In {n} days ~ En {0} días
+Day {n}, birthday of {} ~ Día {0}, cumpleaños de {1}
+Back ~ Atrás
+Month before ~ Mes anterior
+Month {n}: {} and {} ~ Mes {0}: {1_} y {2_}
+Next ~ Sigue
+Next month ~ Mes siguiente
+Coming soon ~ Muy pronto
+Birthdays ~ Cumpleaños
+{} wants a {s} ~ {0} quiere {1#}
+The best birthday ever! ~ ¡El mejor cumpleaños!
+Your prize for one day: {} ~ Tu premio por un día: {0_}
+You will know the wish 3 days before ~ Sabrás su deseo 3 días antes
+On the birthday, take a healthy pet to the party in the garden, next to the shelter. ~ El día del cumpleaños, lleva una mascota sana a la fiesta del jardín, junto al refugio.
+{n} days! ~ ¡{0} días!
+You did it! {} days taking care of everybody. Thank you! ~ ¡Lo lograste! {0} días cuidando a todos. ¡Gracias!
+pets found a home ~ mascotas con hogar
+guests served ~ clientes atendidos
+animals rescued ~ animales rescatados
+animals in your book ~ animales en tu libro
+The café stays open, and there is always more to do. ~ El café sigue abierto y siempre hay más por hacer.
+Reputation {} of 5 ~ Reputación: {0} de 5
+In your bag: {} ~ En tu bolsa: {0}
+Cocoa power! ~ ¡Poder de cacao!
+{} and {} ~ {0} y {1*}
+Smile! ~ ¡Sonríe!
+Continue, day {} ~ Continuar, día {0}
+Start a new shelter? ~ ¿Empezar un refugio nuevo?
+Your shelter of day {} will be deleted from this device. ~ Se borrará de este dispositivo tu refugio del día {0}.
+Keep it ~ Conservarlo
+Start new ~ Empezar de nuevo
+Choose your outfit ~ Elige tu traje
+Buy it in the game ~ Cómpralo en el juego
+Done ~ Listo
+You are invited! Press Join. ~ ¡Te invitaron! Toca Entrar.
+This browser cannot show 3D. Try Chrome or Safari, up to date. ~ Este navegador no puede mostrar 3D. Prueba con Chrome o Safari, actualizados.
+The code has 5 characters. ~ El código tiene 5 caracteres.
+Looking for the room… ~ Buscando la sala…
+Could not load the connection. ~ No se pudo cargar la conexión.
+Could not connect. Check the code, or try another wifi network. ~ No se pudo conectar. Revisa el código o prueba con otra red wifi.
+Room not found. Check the code. ~ No encontramos la sala. Revisa el código.
+The room server is not responding. ~ El servidor de salas no responde.
+Looking for the room… try {} ~ Buscando la sala… intento {0}
+This room already has 4 players. ~ Esta sala ya tiene 4 jugadores.
+You are back! ~ ¡Volviste!
+The room closed ~ La sala se cerró
+The host left the game. Your copy is saved, and you can continue it from the start screen. ~ El anfitrión salió del juego. Tu copia está guardada y puedes continuarla desde el inicio.
+Join again ~ Volver a entrar
+Go to start ~ Ir al inicio
+a friend ~ un amigo
+This browser is blocking saves. Use a normal window, not a private one ~ Este navegador bloquea el guardado. Usa una ventana normal, no privada
