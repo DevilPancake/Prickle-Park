@@ -1,13 +1,13 @@
 /* --- red --- */
-const ABC='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', PRE='rosypaws-v20-', SELF=(()=>{ try { let t=sessionStorage.getItem('rp_tk'); if (!t) sessionStorage.setItem('rp_tk',t=Math.random().toString(36).slice(2,12)); return t; } catch { return Math.random().toString(36).slice(2,12); } })();
+const ABC='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', PRE='rosypaws-v21-', SELF=(()=>{ try { let t=sessionStorage.getItem('rp_tk'); if (!t) sessionStorage.setItem('rp_tk',t=Math.random().toString(36).slice(2,12)); return t; } catch { return Math.random().toString(36).slice(2,12); } })();
 const mkCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(5)),b=>ABC[b%32]).join('');
 const local=/^(localhost|127\.0\.0\.1)$/.test(location.hostname), srv=local&&new URLSearchParams(location.search).get('srv');
 const peerOpts=()=>srv?{host:'127.0.0.1',port:+srv,path:'/',secure:false,config:{iceServers:[]}}:{};
 const say=t=>{ $('msg').textContent=tr(t); };
-const busy=b=>{ for (const i of ['bPlay','bJoin']) $(i).disabled=b; };
+const busy=b=>{ for (const i of ['bPlay','b100','bJoin']) $(i).disabled=b; };
 function prof() { const o={n:$('name').value.trim().slice(0,14)||'Player',c:myCol,h:UID,f:myFit}; store.set('me',o); return o; }
-function host(save,d) {
-  audio(); const me0=prof(); role='host'; myId=1; roomCode=''; S=newGame(save); if (d!==undefined) S.dif=d; addPlayer(S,1,me0); enter(); saveNow();
+function host(save,d,md) {
+  audio(); const me0=prof(); role='host'; myId=1; roomCode=''; S=newGame(save,md); if (d!==undefined) S.dif=d; addPlayer(S,1,me0); enter(); saveNow();
   if (typeof Peer==='undefined') return; let tries=0;
   const open=again=>{                       /* again: la sala ya existía; se vuelve a registrar con el mismo código */
     const code=again||mkCode(), p=peer=new Peer(PRE+code,peerOpts());
@@ -97,7 +97,7 @@ const track=(i,ts,x,z,r)=>{ (TRK[i]=TRK[i]||new Track(70)).push(ts,x,z,r); };
 let saveBad=false, savedAt=0;
 function saveNow() {
   if (!S||!role||role==='lost') return; const o=saveOf(S); o.at=Date.now();
-  if (role==='guest') { o.from=S.players[1]?S.players[1].n:'a friend'; store.set('copy',o); } else store.set('save',o);
+  if (role==='guest') { o.from=S.players[1]?S.players[1].n:'a friend'; store.set('copy',o); } else store.set(S.md?'save100':'save',o);
   try { localStorage.setItem('rosypaws_t','1'); savedAt=performance.now(); } catch { if (!saveBad) toast('This browser is blocking saves. Use a normal window, not a private one','bad',6000); saveBad=true; }
 }
 

@@ -1435,3 +1435,42 @@ It will take the place of your own shelter of day {n}. ~ Tomará el lugar de tu 
 Keep mine ~ Conservar el mío
 Play the copy ~ Jugar la copia
 Your shelter of day {n} will be deleted. ~ Tu refugio del día {0} se borrará.
+
+Endless ~ Infinito
+100 days ~ 100 días
+No end ~ Sin final
+5 big goals ~ 5 metas grandes
+Your best: bronze ~ Tu mejor: bronce
+Your best: silver ~ Tu mejor: plata
+Your best: gold ~ Tu mejor: oro
+You have 100 days to reach 5 big goals and win a medal. Prices and levels are made for 100 days. ~ Tienes 100 días para lograr 5 metas grandes y ganar una medalla. Los precios y niveles están hechos para 100 días.
+Later you can only make it easier. ~ Después solo podrás hacerlo más fácil.
+In 100 days you can only make it easier ~ En 100 días solo puedes hacerlo más fácil
+Day {n} of 100 ~ Día {0} de 100
+Day {n}/100 ~ Día {0}/100
+100-day goals ~ Metas de los 100 días
+Small goal {n} ~ Meta pequeña {0}
+On time ~ A tiempo
+A bit late ~ Algo atrasado
+Buy {n} shelter upgrades ~ Compra {0} mejoras del refugio
+{n} of 15 stars. Medals: bronze 5, silver 9, gold 13 ~ {0} de 15 estrellas. Medallas: bronce 5, plata 9, oro 13
+{n} of 3 stars ~ {0} de 3 estrellas
+100 days done! ~ ¡100 días completos!
+Bronze medal! ~ ¡Medalla de bronce!
+Silver medal! ~ ¡Medalla de plata!
+Gold medal! ~ ¡Medalla de oro!
+You got {n} of 15 stars after 100 days taking care of everybody. Thank you! ~ Lograste {0} de 15 estrellas después de 100 días cuidando a todos. ¡Gracias!
+You can keep playing in this shelter with no end, or start again from the menu. ~ Puedes seguir jugando en este refugio sin final, o empezar otra vez desde el menú.
+Wait for the host to continue. ~ Espera a que el anfitrión continúe.
+Go to the menu ~ Ir al menú
+Day {n} review: {n} of 5 goals on time. +{} ~ Revisión del día {0}: {1} de 5 metas a tiempo. +{2}
+Day {n} review: {n} of 5 goals on time ~ Revisión del día {0}: {1} de 5 metas a tiempo
+{n} days left ~ Quedan {0} días
+This is the last day! ~ ¡Este es el último día!
+The one you choose starts again from day 1. The other one stays the same. ~ La que elijas empieza otra vez desde el día 1. La otra queda igual.
+Day {n} will be deleted ~ Se borrará el día {0}
+The other one ~ La otra
+This one ~ Esta
+until tomorrow ~ hasta mañana
+until later today ~ hasta más tarde
+{}, day {n}. {} ~ {0*}, día {1}. {2*}
