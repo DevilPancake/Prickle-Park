@@ -1099,6 +1099,8 @@ Only the host can change this ~ Solo el anfitrión puede cambiar esto
 How do you want to play? ~ ¿Cómo quieres jugar?
 You can change it later in the pause menu. ~ Puedes cambiarlo después en el menú de pausa.
 Paused ~ En pausa
+Full screen ~ Pantalla completa
+Leave full screen ~ Salir de pantalla completa
 Keep playing ~ Seguir jugando
 Save and exit ~ Guardar y salir
 Your game is saved on this device. ~ Tu partida está guardada en este dispositivo.

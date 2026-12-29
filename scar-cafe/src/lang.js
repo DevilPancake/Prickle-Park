@@ -1,5 +1,5 @@
 /* ===== idiomas: el juego está escrito en inglés y cada jugador lo ve en su idioma. Los textos en español están en es.txt ===== */
-let LANG=(()=>{ try { return JSON.parse(localStorage.getItem('rosypaws_lang'))==='es'?'es':'en'; } catch { return 'en'; } })(), ESD=null, EST=null; const TRC=new Map(), TRMISS=new Set();
+let LANG=(()=>{ const ph=()=>{ try { return matchMedia('(pointer:coarse)').matches&&/^es/i.test(navigator.language)?'es':'en'; } catch { return 'en'; } }; try { const l=JSON.parse(localStorage.getItem('rosypaws_lang')); return l==='es'||l==='en'?l:ph(); } catch { return ph(); } })(), ESD=null, EST=null; const TRC=new Map(), TRMISS=new Set();
 const FEMS=new Set('pelota,corona,tiara,malteada,tortuga,rana,ardilla,nutria,guarida,comida,cama,galleta,boina,bufanda,cadena,capa,alas,camita,concha,piscina,caja,torre'.split(',')), low1=s=>s.charAt(0).toLowerCase()+s.slice(1), up1=s=>s.replace(/^([¡¿"“]*)(\p{L})/u,(m,a,b)=>a+b.toUpperCase());
 function langLoad() {
   ESD=new Map(); EST=[]; const N=Object.values(SPEC).map(q=>q.n).sort((a,b)=>b.length-a.length), sp='((?:baby |old )?(?:'+N.join('|')+'))', pl='('+N.map(plural).join('|')+')', esc=s=>s.replace(/[.*+?^$()|[\]\\]/g,'\\$&');
