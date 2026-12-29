@@ -410,29 +410,10 @@ sad ~ triste
 hungry ~ con hambre
 sick ~ con malestar
 hurt ~ con heridas
-behind Rose House ~ detrás de la Casa Rosa
 next to the Pet Shop ~ junto a la tienda de mascotas
-next to the café ~ junto al Café Cacao
-by the Toy Store ~ cerca de la juguetería
-next to the Toy Store ~ junto a la juguetería
-by Sunny House ~ cerca de la Casa Sol
-behind Mint House ~ detrás de la Casa Menta
-by the Flower Shop ~ cerca de la florería
-behind Lilac House ~ detrás de la Casa Lila
 next to the mall ~ junto al mall
-in the park ~ en el parque
-in the forest ~ en el bosque
-behind the mall ~ detrás del mall
 on Main Street ~ en la calle principal
 inside the mall ~ dentro del mall
-by the Home Center ~ cerca de la tienda del hogar
-by the Pet School ~ cerca de la escuelita
-by the Pet Salon ~ cerca de la peluquería
-behind Peach House ~ detrás de la Casa Durazno
-behind Tulip House ~ detrás de la Casa Tulipán
-near Rosy Park ~ cerca del parque
-behind Honey House ~ detrás de la Casa Miel
-behind the Bakery ~ detrás de la pastelería
 on Rainbow Street ~ en la calle Arcoíris
 Easy ~ Fácil
 Pets ask for little and guests are very patient ~ Las mascotas piden poco y los clientes tienen mucha paciencia
@@ -453,8 +434,6 @@ Main Street ~ Calle principal
 Rosy Park ~ Parque Rosa
 Rosy Town ~ Pueblo Rosa
 Rainbow St ~ Calle Arcoíris
-Forest ~ Bosque
-Mall Street ~ Calle del mall
 Free lot ~ Lote libre
 Friend lot ~ Lote para amigos
 Check-up ~ Revisión
@@ -950,9 +929,9 @@ Sign up here ~ Inscripciones
 Blankets ~ Mantas
 Open ~ Abierto
 Closed ~ Cerrado
-Tomorrow, in the plaza in front of the mall! ~ ¡Mañana, en la plaza frente al mall!
+Tomorrow, in the plaza behind the mall! ~ ¡Mañana, en la plaza detrás del mall!
 It is over for today. See you next week! ~ Por hoy terminó. ¡Nos vemos la próxima semana!
-Today, in the plaza in front of the mall! ~ ¡Hoy, en la plaza frente al mall!
+Today, in the plaza behind the mall! ~ ¡Hoy, en la plaza detrás del mall!
 First place wins {}. Second {}, third {}. ~ El primer puesto gana {0}. El segundo {1}, el tercero {2}.
 Theme: {} ~ Tema: {0*}
 Theme: {}. Tap to see more ~ Tema: {0*}. Toca para ver más
@@ -1490,20 +1469,20 @@ Start now! ~ ¡Empezar ya!
 It is a tie! The judges toss a coin ~ ¡Empate! El jurado lanza una moneda
 It is a tie! {}. The judges toss a coin! ~ ¡Empate! {0}. ¡El jurado lanza una moneda!
 Waiting for your friends. Or start now at the table ~ Esperando a tus amigos. O empieza ya en la mesa
-Pet Games Park ~ Parque de juegos
+Pet Games Park ~ Juegos de mascotas
 Go to the games ~ Ir a los juegos
 Bring a pet here to play the games ~ Trae una mascota para jugar aquí
 Pick a game for {} ~ Elige un juego para {0}
 Play with {} ~ Jugar con {0}
 How to play ~ Cómo jugar
-Pet race ~ Carrera
-Parkour ~ Parkour
-Do not wake the cat ~ No despiertes al gato
-Donut trampoline ~ Trampolín de donas
-Bubble bump ~ Choque de burbujas
+Pet race ~ Carrera de mascotas
+Pet parkour ~ Parkour de mascotas
+Pet tiptoe ~ Mascotas de puntillas
+Pet trampolines ~ Trampolín de mascotas
+Pet bubble bump ~ Burbujas de mascotas
 Press the button when the star is in the pink zone. A perfect press makes your pet fly! ~ Aprieta el botón cuando la estrella esté en la zona rosada. ¡Si le das justo, tu mascota vuela!
 Your pet runs by itself. Press just before every jump! ~ Tu mascota corre sola. ¡Aprieta justo antes de cada salto!
-Hold the button to walk. When the giant cat looks, let go! If it sees you move, you go back. ~ Mantén apretado para caminar. ¡Cuando el gato gigante mire, suelta! Si te ve moverte, retrocedes.
+Hold the button and your pet walks. When the giant cat looks, let go! If it sees your pet move, it goes back. ~ Mantén apretado y tu mascota camina. ¡Cuando el gato gigante mire, suelta! Si ve moverse a tu mascota, ella retrocede.
 Press when your pet touches the trampoline. The higher it jumps, the more donuts it eats. ~ Aprieta cuando tu mascota toque el trampolín. Mientras más alto salta, más donas come.
 Move your pet and push the others out of the island. The last one wins! ~ Mueve a tu mascota y empuja a las demás fuera de la isla. ¡Gana la última que quede!
 Go! ~ ¡Ya!
@@ -1539,7 +1518,31 @@ Last winner: {}, with {} ~ Último ganador: {0}, con {1}
 Record: {} seconds, {} with {} ~ Récord: {0} segundos, {1} con {2}
 Record: {n} donuts, {} with {} ~ Récord: {0} donas, {1} con {2}
 {} and {} are ready to play: {} ~ {0} y {1} están listos para jugar: {2}
-Did you see the Pet Games Park? It is behind Rainbow Street. Bring a pet! ~ ¿Viste el Parque de juegos? Está detrás de la calle Arcoíris. ¡Lleva una mascota!
-Take a pet to the Pet Games Park, at the north of the town. There are 5 games, and you can play with your friends. ~ Lleva una mascota al Parque de juegos, al norte del pueblo. Hay 5 juegos y puedes jugar con tus amigos.
+Did you see the Pet Games Park? It is next to the plaza, behind the mall. Bring a pet! ~ ¿Viste los Juegos de mascotas? Están junto a la plaza, detrás del mall. ¡Lleva una mascota!
+Take a pet to the Pet Games Park, next to the plaza. There are 5 games for pets: race, parkour, tiptoe, trampolines and bubbles. You can play with your friends. ~ Lleva una mascota a los Juegos de mascotas, junto a la plaza. Hay 5 juegos para ellas: carrera, parkour, de puntillas, trampolines y burbujas. Puedes jugar con tus amigos.
 Put a pet in a little cage, behind the playroom, when you need a break. It stays there until you take it out. ~ Pon una mascota en una jaulita, detrás de la salita de juegos, cuando necesites un respiro. Se queda ahí hasta que la saques.
 Old pets love blankets. When a blanket gets dirty, take it and wash it upstairs. ~ Los viejitos aman las cobijas. Cuando una se ensucie, quítala y lávala arriba.
+behind the Pet Shop ~ detrás de la tienda de mascotas
+behind the Pet Salon ~ detrás de la peluquería de mascotas
+behind the Toy Store ~ detrás de la juguetería
+behind the Pet School ~ detrás de la escuela de mascotas
+behind the Home Center ~ detrás de la tienda del hogar
+behind the Flower Shop ~ detrás de la florería
+next to the Pet School ~ junto a la escuela de mascotas
+by the Toy Store ~ cerca de la juguetería
+by the Flower Shop ~ cerca de la florería
+on Plaza Street ~ en la calle de la Plaza
+in the plaza ~ en la plaza
+in the rose garden ~ en el jardín de rosas
+by the pet race ~ cerca de la carrera de mascotas
+by the pet parkour ~ cerca del parkour de mascotas
+by the giant cat ~ cerca del gato gigante
+by the trampolines ~ cerca de los trampolines
+next to the Cocoa Café ~ junto al Café Cacao
+in Rosy Park ~ en el Parque Rosa
+in the playground ~ en los columpios
+next to Peach House ~ junto a la Casa Durazno
+Plaza Street ~ Calle de la Plaza
+Rosy Plaza ~ Plaza Rosa
+Park Street ~ Calle del Parque
+Playground ~ Columpios

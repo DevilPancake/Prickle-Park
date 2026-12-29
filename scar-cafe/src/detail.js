@@ -46,22 +46,21 @@ const PROPM={
 const flags=(x0,x1,z,y=2.42)=>{ const n=Math.round((x1-x0)/.52), L=[], f=u=>y-Math.sin(u*Math.PI)*.42; for (let i=0;i<n;i++) { const u=(i+.5)/n, x=x0+(x1-x0)*u, a=f(i/n), b=f((i+1)/n), w=(x1-x0)/n; L.push([cn(.13,.26,3),['#ff8fbe','#ffffff','#c9a8ef','#ffd86b','#9ddcc8'][i%5],[x,f(u)-.14,z],[Math.PI,0,0],[1,1,.12]],[bx(Math.hypot(w,b-a)+.01,.02,.02),'#ffffff',[x,(a+b)/2,z],[0,0,Math.atan2(b-a,w)]]); } return L; };
 function townP(P) {
   PROPS.forEach(([k,x,z],i)=>k&&P.push(...PROPM[k](x,z,i)));
-  P.push(...flags(-3.95,4.45,-23.25,3.45),...flags(-3.95,4.45,-28.2,3.45));
+  P.push(...flags(-4.6,4.6,-43.5,2.5)); for (const k of [-1,1]) P.push(...flags(Math.min(k*4.6,k*10.6),Math.max(k*4.6,k*10.6),-43.5,2.5),[cy(.05,.07,2.5,10),'#ffffff',[k*10.6,1.2,-43.5]],[sp(.11),'#ffd34d',[k*10.6,2.55,-43.5]]);
   /* caminos con borde de piedritas (el grupo está 10 cm más abajo) */
-  for (const x of [14.3,-15.2]) P.push(...edgeZ(x,1.06,-15.6,.2).map(q=>(q[2][1]=.0,q))); for (const x of [-31.8,12.4,34.6]) P.push(...edgeZ(x,1.26,-56.6,-39.2).map(q=>(q[2][1]=.0,q)));
+  for (const x of [14.3,-15.2]) P.push(...edgeZ(x,1.06,-15.6,.2).map(q=>(q[2][1]=.0,q)));
   /* chorritos de la fuente */
-  for (let i=0;i<8;i++) { const a=i*.785, c=Math.cos(a), s=Math.sin(a); P.push([tube([[c*.12,1.55,s*.12],[c*.42,1.82,s*.42],[c*.62,1.5,s*.62]],.018),'#e6f9ff',[0,0,-19.6]],[tube([[c*.72,1.4,s*.72],[c*.98,1.3,s*.98],[c*1.12,.56,s*1.12]],.02),'#e6f9ff',[0,0,-19.6]]); }
+  { const O=[FOUN.x,0,FOUN.z]; for (let i=0;i<8;i++) { const a=i*.785, c=Math.cos(a), s=Math.sin(a); P.push([tube([[c*.12,1.55,s*.12],[c*.42,1.82,s*.42],[c*.62,1.5,s*.62]],.018),'#e6f9ff',O.slice()],[tube([[c*.72,1.4,s*.72],[c*.98,1.3,s*.98],[c*1.12,.56,s*1.12]],.02),'#e6f9ff',O.slice()]); } }
   /* laguna: piedras alrededor y juncos */
-  for (let i=0;i<34;i++) { const a=i*.1848; P.push([ballG(.2+hash(i,1,6)*.12,i,1),i%3?'#f3e9f0':'#e2d3e6',[23+Math.cos(a)*4.72,.06,-48+Math.sin(a)*3.92],[0,i,0],[1.25,.8,1]]); } for (let i=0;i<16;i++) { const a=2.6+i*.07, x=23+Math.cos(a)*4.2, z=-48+Math.sin(a)*3.5; P.push([cn(.03,.6+hash(i,2,2)*.3,5),'#7cc486',[x,.35,z],[0,0,(hash(i,3,3)-.5)*.3],[1,1,1],5]); if (i%3===0) P.push([cy(.035,.035,.16,8),'#c98d6a',[x+.05,.78,z]]); }
-  /* arbustos en las esquinas de las casas y piedras sueltas en el pasto */
-  let n=0; for (const b of TOWN) for (const k of [-1,1]) { const x=b.x+k*(b.w/2+.62); if (TREES.some(t=>Math.abs(t[0]-x)<.9&&Math.abs(t[1]-b.z+1.2)<1.6)||Math.abs(x)<3.6) continue; P.push(...bushP(x,0,b.z-.75,.34,n++,['#ff7fb0','#ffffff','#ffd34d','#c39bf0'][n%4])); }
-  for (let i=0;i<60;i++) { const x=-43+hash(i,1,14)*54, z=-51-hash(i,2,14)*6.4; if (Math.abs(x+31.8)<1.6||Math.abs(x)>43) continue; P.push([ballG(.13+hash(i,3,14)*.1,i,1),i%2?'#e2d6e6':'#f0e6ee',[x,.03,z],[0,i,0],[1.3,.7,1]]); if (i%4===0) P.push(...bushP(x+.7,0,z+.3,.3,i)); }
+  for (let i=0;i<34;i++) { const a=i*.1848; P.push([ballG(.2+hash(i,1,6)*.12,i,1),i%3?'#f3e9f0':'#e2d3e6',[POND.x+Math.cos(a)*4.72,.06,POND.z+Math.sin(a)*3.92],[0,i,0],[1.25,.8,1]]); } for (let i=0;i<16;i++) { const a=4.1+i*.07, x=POND.x+Math.cos(a)*4.2, z=POND.z+Math.sin(a)*3.5; P.push([cn(.03,.6+hash(i,2,2)*.3,5),'#7cc486',[x,.35,z],[0,0,(hash(i,3,3)-.5)*.3],[1,1,1],5]); if (i%3===0) P.push([cy(.035,.035,.16,8),'#c98d6a',[x+.05,.78,z]]); }
+  /* arbustos entre edificio y edificio, nunca en una vereda */
+  let n=0; for (const b of TOWN) for (const k of [-1,1]) { const x=b.x+k*(b.w/2+.55), z=b.z-.9; if (paved(x,z,.3)) continue; P.push(...bushP(x,0,z,.3,n++,['#ff7fb0','#ffffff','#ffd34d','#c39bf0'][n%4])); }
 }
 /* sombra suave donde cada cosa toca el piso: sale sola de la lista de choques, así nada queda flotando */
 let SOFTM=null, SOFTK='', BLOB=null; const SOFTX=.42;
 const softMat=()=>new T3.ShaderMaterial({transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1,uniforms:{o:{value:.3}},vertexShader:'attribute vec4 q; varying vec4 v; void main(){ v=q; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',fragmentShader:'varying vec4 v; uniform float o; void main(){ float d=v.w<.001?length(v.xy)-v.z:length(max(abs(v.xy)-v.zw,0.)); float a=1.-smoothstep(0.,'+SOFTX.toFixed(2)+',d); gl_FragColor=vec4(.36,.1,.28,a*a*o); }'});
 function softStep(S) {
-  const O=obst(S); if (S._ok!==SOFTK) { SOFTK=S._ok; if (SOFTM) { SC.remove(SOFTM); SOFTM.geometry.dispose(); } const P=[], Q=[]; for (const [x,z,w,d0] of O) { if (w>12||x===23&&z===-48) continue; const d=d0||0, a=w+SOFTX, b=(d||w)+SOFTX, y=(z>-5.35&&z<12.9||z>F2-6)&&x>-14&&x<13?.011:-.05; for (const [i,j] of [[-1,-1],[-1,1],[1,1],[-1,-1],[1,1],[1,-1]]) { P.push(x+i*a,y,z+j*b); Q.push(i*a,j*b,w,d); } }
+  const O=obst(S); if (S._ok!==SOFTK) { SOFTK=S._ok; if (SOFTM) { SC.remove(SOFTM); SOFTM.geometry.dispose(); } const P=[], Q=[]; for (const [x,z,w,d0] of O) { if (w>12||x===POND.x&&z===POND.z&&w>3) continue; const d=d0||0, a=w+SOFTX, b=(d||w)+SOFTX, y=(z>-5.35&&z<12.9||z>F2-6)&&x>-14&&x<13?.011:-.05; for (const [i,j] of [[-1,-1],[-1,1],[1,1],[-1,-1],[1,1],[1,-1]]) { P.push(x+i*a,y,z+j*b); Q.push(i*a,j*b,w,d); } }
     const g=new T3.BufferGeometry(); g.setAttribute('position',new T3.Float32BufferAttribute(P,3)); g.setAttribute('q',new T3.Float32BufferAttribute(Q,4)); SOFTM=new T3.Mesh(g,SOFTM?SOFTM.material:softMat()); SOFTM.renderOrder=1; SOFTM.frustumCulled=false; SC.add(SOFTM); }
   if (!BLOB) { const g=new T3.PlaneGeometry(1,1); g.rotateX(-Math.PI/2); BLOB=new T3.InstancedMesh(g,new T3.MeshBasicMaterial({map:softTex(),color:'#5c1a48',transparent:true,opacity:.5,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2}),90); BLOB.frustumCulled=false; BLOB.renderOrder=2; BLOB.m=new T3.Matrix4(); SC.add(BLOB); }
   let n=0; const put=(o,r)=>{ const y=o.position.y; if (n>=90||!o.visible||y<-.12||y>.075) return; BLOB.m.makeScale(r,1,r); BLOB.m.setPosition(o.position.x,y+.022,o.position.z); BLOB.setMatrixAt(n++,BLOB.m); };
