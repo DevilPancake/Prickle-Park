@@ -1599,3 +1599,122 @@ Only {} ~ Solo {0}
 Yes! Adopt both ~ ¡Sí! Adoptar a los dos
 Two pets that spend time together become best friends. They sleep in one bed, and a family can adopt both and pay more. ~ Dos mascotas que pasan tiempo juntas se vuelven mejores amigas. Duermen en una camita, y una familia puede adoptar a las dos y pagar más.
 Decorate your own little house: move the furniture, change the walls and hang photos of your pets. ~ Decora tu casita: mueve los muebles, cambia las paredes y cuelga fotos de tus mascotas.
+Round glasses ~ Lentes redondos
+Sunglasses ~ Lentes de sol
+Heart glasses ~ Lentes de corazón
+Flower glasses ~ Lentes de flor
+Star glasses ~ Lentes de estrella
+Diamond glasses ~ Lentes de diamante
+Striped sweater ~ Chompa a rayas
+Polka dot shirt ~ Polo de puntitos
+Heart pajamas ~ Pijama de corazones
+Bee costume ~ Traje de abejita
+Ladybug costume ~ Traje de mariquita
+Ballet tutu ~ Tutú de ballet
+Little raincoat ~ Impermeable
+Star pajamas ~ Pijama de estrellas
+Party suit ~ Traje de fiesta
+Princess dress ~ Vestido de princesa
+Galaxy suit ~ Traje de galaxia
+Natural fur ~ Pelaje natural
+Pink fur ~ Pelaje rosado
+Lilac fur ~ Pelaje lila
+Sky fur ~ Pelaje celeste
+Mint fur ~ Pelaje menta
+Peach fur ~ Pelaje durazno
+Lemon fur ~ Pelaje limón
+Berry fur ~ Pelaje fresa
+Cotton candy fur ~ Pelaje algodón de azúcar
+Galaxy fur ~ Pelaje galaxia
+Golden fur ~ Pelaje dorado
+Bring a pet with you. Its fur gets a new color ~ Trae una mascota contigo. Su pelaje cambia de color
+Bring a pet with you. Its own color comes back ~ Trae una mascota contigo. Vuelve a su color de siempre
+{} has this color already ~ {0} ya tiene ese color
+{} has a new look: {}! ~ ¡{0} tiene nuevo look: {1_}!
+Classic ~ Clásico
+Lilac dream ~ Sueño lila
+Mint candy ~ Caramelo de menta
+Blue sky ~ Cielo azul
+Peach cream ~ Crema de durazno
+Lemon pie ~ Pie de limón
+Red berries ~ Frutos rojos
+Vanilla ~ Vainilla
+Chocolate cake ~ Torta de chocolate
+Mermaid sea ~ Mar de sirenas
+Magic night ~ Noche mágica
+Rose palace ~ Palacio rosa
+All gold ~ Todo dorado
+Tables and chairs ~ Mesas y sillas
+Café counters ~ Mostradores del café
+Food and water bowls ~ Platos de comida y agua
+Reception desk ~ Recepción
+Waiting seats ~ Asientos de espera
+Rugs and photo corner ~ Alfombras y rincón de fotos
+Pet beds ~ Camitas
+Dividers and flower pots ~ Divisiones y macetas
+Door and windows ~ Puerta y ventanas
+Signs ~ Letreros
+Stairs ~ Escalera
+Yard fence ~ Cerca del patio
+Clinic and salon ~ Clínica y salón
+Bath and laundry ~ Baño y lavandería
+Bedroom floor ~ Piso del dormitorio
+Upstairs floor ~ Piso de arriba
+Upstairs walls ~ Paredes de arriba
+Upstairs curtains ~ Cortinas de arriba
+Classic tiles ~ Losetas clásicas
+Same as downstairs ~ Igual que abajo
+Choose a part of the shelter, then its look. Every new color makes families leave 1% more. ~ Elige una parte del refugio y luego cómo se ve. Con cada parte de otro color, las familias dejan 1% más.
+Cameras ~ Cámaras
+Babies ~ Bebés
+Old pets ~ Viejitos
+Playroom ~ Salita de juegos
+is resting ~ está descansando
+is with the vet ~ está con el veterinario
+wants milk ~ quiere leche
+needs a new diaper ~ necesita pañal limpio
+wants a cuddle ~ quiere mimos
+wants warm soup ~ quiere sopita
+wants a massage ~ quiere un masaje
+wants a story ~ quiere un cuento
+needs a check-up ~ necesita revisión
+Nobody is here right now. ~ No hay nadie aquí ahora.
+Your pet runs by itself. Press the space bar or the button to jump over everything! ~ Tu mascota corre sola. ¡Aprieta la barra espaciadora o el botón para saltar todo!
+{n} adoptions in a row! Get to 100 and you win ~ ¡{0} adopciones seguidas! Llega a 100 y ganas
+A client left. Your row of {n} adoptions is over ~ Se fue un cliente. Se cortó tu racha de {0} adopciones
+Win right now: 100 adoptions in a row ~ Gana de una vez: 100 adopciones seguidas
+If a client leaves angry, you start again. Your best: {n} ~ Si un cliente se va molesto, empiezas de nuevo. Tu mejor racha: {0}
+100 pets adopted in a row, and no client left angry. You are the best shelter in the world! ~ 100 mascotas adoptadas seguidas y ningún cliente se fue molesto. ¡Eres el mejor refugio del mundo!
+{} is here just to cuddle your pets ~ {0} vino solo a acariciar a tus mascotas
+{} cuddled {n} pet and leaves very happy ~ {0} acarició a {1} mascota y se va feliz
+{} cuddled {n} pets and leaves very happy ~ {0} acarició a {1} mascotas y se va feliz
+{} died. Its little ghost is leaving its body... ~ {0} murió. Su fantasmita está saliendo de su cuerpo...
+The reaper is here to take {} with love ~ La parca vino a llevarse a {0} con cariño
+Day {n} is over! ~ ¡Terminó el día {0}!
+Today: {} ~ Hoy: {0^}
+Pet of the day ~ Mascota del día
+Tomorrow will be better! ~ ¡Mañana será mejor!
+Good try! Keep going ~ ¡Buen intento! Sigue así
+Nice day! ~ ¡Lindo día!
+Wonderful day! ~ ¡Día maravilloso!
+Perfect day! ~ ¡Día perfecto!
+adoptions ~ adopciones
+cuddles, baths, tricks and photos ~ mimos, baños, trucos y fotos
+cuddles from visitors ~ caricias de visitas
+happy letters ~ cartas felices
+earned ~ ganados
+spent ~ gastados
+level ~ nivel
+levels ~ niveles
+guest left angry ~ cliente se fue molesto
+guests left angry ~ clientes se fueron molestos
+Nobody left angry! ~ ¡Nadie se fue molesto!
+in a row ~ seguidas
+A pet died. Look after the weak ones first ~ Murió una mascota. Cuida primero a las más débiles
+Serve your guests faster, so they do not leave ~ Atiende más rápido a tus clientes para que no se vayan
+Your pets need more food, baths and cuddles ~ Tus mascotas necesitan más comida, baños y mimos
+Get your pets ready, so a family can adopt them ~ Prepara a tus mascotas para que una familia las adopte
+Do a little more tomorrow to win another star ~ Mañana haz un poquito más para ganar otra estrella
+Prize for your stars: +{} ~ Premio por tus estrellas: +{0}
+Start day {n} ~ Empezar el día {0}
+{n} of 5 stars ~ {0} de 5 estrellas
