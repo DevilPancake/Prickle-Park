@@ -45,7 +45,7 @@ const PROPM={
 /* banderines entre dos faroles */
 const flags=(x0,x1,z,y=2.42)=>{ const n=Math.round((x1-x0)/.52), L=[], f=u=>y-Math.sin(u*Math.PI)*.42; for (let i=0;i<n;i++) { const u=(i+.5)/n, x=x0+(x1-x0)*u, a=f(i/n), b=f((i+1)/n), w=(x1-x0)/n; L.push([cn(.13,.26,3),['#ff8fbe','#ffffff','#c9a8ef','#ffd86b','#9ddcc8'][i%5],[x,f(u)-.14,z],[Math.PI,0,0],[1,1,.12]],[bx(Math.hypot(w,b-a)+.01,.02,.02),'#ffffff',[x,(a+b)/2,z],[0,0,Math.atan2(b-a,w)]]); } return L; };
 function townP(P) {
-  PROPS.forEach(([k,x,z],i)=>P.push(...PROPM[k](x,z,i)));
+  PROPS.forEach(([k,x,z],i)=>k&&P.push(...PROPM[k](x,z,i)));
   P.push(...flags(-3.95,4.45,-23.25,3.45),...flags(-3.95,4.45,-28.2,3.45));
   /* caminos con borde de piedritas (el grupo está 10 cm más abajo) */
   for (const x of [14.3,-15.2]) P.push(...edgeZ(x,1.06,-15.6,.2).map(q=>(q[2][1]=.0,q))); for (const x of [-31.8,12.4,34.6]) P.push(...edgeZ(x,1.26,-56.6,-39.2).map(q=>(q[2][1]=.0,q)));

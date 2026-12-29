@@ -188,7 +188,8 @@ Pink coffee machine ~ Cafetera rosada
 Drinks are ready at once, and guests pay more ~ Las bebidas salen al instante y los clientes pagan más
 Milkshake machine ~ Máquina de malteadas
 Guests can order milkshakes. They pay the most! ~ Los clientes pueden pedir malteadas. ¡Son las que más pagan!
-Two flower tables ~ Dos mesas flor
+More chairs ~ Más sillas
+Two more seats at every table ~ Dos asientos más en cada mesa
 Cozy den ~ Guarida acogedora
 A corner for foxes, raccoons and skunks ~ Un rincón para zorros, mapaches y zorrillos
 Leafy tree ~ Árbol frondoso
@@ -858,9 +859,9 @@ You found all 8! +{} ~ ¡Encontraste los 8! +{0}
 You found all 8! +{}. New costume: {}! ~ ¡Encontraste los 8! +{0}. Traje nuevo: ¡{1*}!
 {} slipped on the pee! {} is leaving angry ~ ¡{0*} se resbaló con la pipí! Se va con enojo
 Yuck! {} stepped on the poop and is leaving angry ~ ¡Qué asco! {0*} pisó la caca y se va con enojo
-{} loves the crib! Cuddle it many times and it grows up ~ ¡{0} adora la cunita! Dale muchos mimos y crecerá
+{} loves the crib! Give it milk, clean diapers and cuddles, and it grows up ~ ¡{0} adora la cunita! Dale leche, pañales limpios y mimos, y crecerá
 {} is warm and happy here. Give it many cuddles ~ {0} está feliz y calentito aquí. Dale muchos mimos
-{} is all grown up! Families pay more for a pet you raised ~ ¡{0} ya creció! Las familias pagan más por una mascota que tú criaste
+{} is all grown up! Now it goes downstairs, and a family can adopt it ~ ¡{0} ya creció! Ahora baja, y una familia ya puede adoptarlo
 {} has a golden heart now! Families love wise old pets ~ ¡{0} ahora tiene un corazón de oro! Las familias adoran a los viejitos sabios
 {} does not like the bin! Take it out ~ ¡A {0} no le gusta el basurero! Sácalo
 {} is dying! Take it to the vet now! ~ ¡{0} se muere! ¡Llévalo al veterinario ya!
@@ -903,7 +904,7 @@ Needs the {} ~ Necesita {0@}
 Photo ~ Foto
 3 hearts ~ 3 corazones
 Lives at home. ~ Vive en tu casa.
-A baby! After the vet, take it to the nursery upstairs and cuddle it. It grows up, and then a family can adopt it. ~ ¡Un bebé! Después del veterinario, llévalo a la guardería de arriba y dale mimos. Crecerá, y luego una familia podrá adoptarlo.
+A baby! It lives upstairs in a crib. Give it milk, change its diaper and cuddle it. When it grows up, it goes downstairs and a family can adopt it. ~ ¡Un bebé! Vive arriba, en una cuna. Dale leche, cámbiale el pañal y dale mimos. Cuando crezca, bajará y una familia podrá adoptarlo.
 The new family is here! Give them {}. ~ ¡Llegó su nueva familia! Dales a {0}.
 Ready for a family! ~ ¡Ya puede tener una familia!
 To be adopted: the vet, the vaccine, the microchip and 3 hearts. ~ Para su adopción: veterinario, vacuna, microchip y 3 corazones.
@@ -1057,7 +1058,8 @@ Back to the book ~ Volver al libro
 How to play ~ Cómo jugar
 Go out to the town. Help an animal and bring it home. You have 20 beds! ~ Sal al pueblo. Ayuda a un animal y tráelo. ¡Tienes 20 camitas!
 Take it upstairs: check-up, vaccine and microchip, one place for each. ~ Llévalo arriba: revisión, vacuna y microchip, cada uno en su lugar.
-Babies go to the nursery upstairs, and old pets to the cozy corner. Cuddle them many times! ~ Los bebés van a la guardería de arriba, y los viejitos al rincón cálido. ¡Dales muchos mimos!
+Babies live upstairs in the cribs. Give them milk, change their diapers and cuddle them. When they grow up, they go downstairs and can find a family. ~ Los bebés viven arriba, en las cunas. Dales leche, cámbiales el pañal y dales mimos. Cuando crecen, bajan y ya pueden tener una familia.
+Take old pets to the cozy corner upstairs and cuddle them many times! ~ Lleva a los viejitos al rincón cálido de arriba y dales muchos mimos.
 Then put it down. Pets walk around freely. ~ Luego bájalo. Las mascotas pasean libres.
 Keep the food and water bowls full, next to the tables. Pets eat by themselves. ~ Mantén llenos los platos de comida y agua, junto a las mesas. Las mascotas comen solas.
 Use the sign at the door to open or close the café. No guests come when it is closed. ~ Usa el letrero de la puerta para abrir o cerrar el café. Cerrado no vienen clientes.
@@ -1067,7 +1069,7 @@ Tap the day to see the calendar. Neighbors want a pet on their birthday! ~ Toca 
 Every 7 days there is a beauty contest in the plaza. Wash, brush, dress and cuddle your pet, and win money! ~ Cada 7 días hay un concurso de belleza en la plaza. ¡Baña, cepilla, viste y mima a tu mascota, y gana dinero!
 Each season has a party. Find the 8 hidden things in town and win a costume. ~ Cada estación tiene su fiesta. Encuentra las 8 cosas escondidas en el pueblo y gana un traje.
 Never forget a pet for a long time. It can die, and you get a fine. ~ Nunca olvides a una mascota por mucho tiempo. Puede morir, y te ponen una multa.
-Guests sit down and ask for a drink. Make it at the counter and serve it. ~ Los clientes se sientan y piden algo. Prepáralo en la barra y sírvelo.
+Guests sit down and ask for a drink. Make it at the counter and serve it. You lose money when a guest leaves angry! ~ Los clientes se sientan y piden algo. Prepáralo en la barra y sírvelo. ¡Pierdes dinero cuando un cliente se va molesto!
 Pets go to the guests for cuddles. Sometimes a guest falls in love! ~ Las mascotas se acercan a los clientes por mimos. ¡A veces alguien se enamora!
 Meet that person at the desk. Read the card, ask questions, and say yes or not today. ~ Habla con esa persona en el mostrador. Lee su ficha, haz preguntas y di sí o hoy no.
 Some people lie. Look at what you notice. Bad homes end badly! ~ Algunas personas mienten. Fíjate en lo que notas. ¡Los malos hogares terminan mal!
@@ -1242,3 +1244,145 @@ Join again ~ Volver a entrar
 Go to start ~ Ir al inicio
 a friend ~ un amigo
 This browser is blocking saves. Use a normal window, not a private one ~ Este navegador bloquea el guardado. Usa una ventana normal, no privada
+Give milk ~ Dar leche
+Change diaper ~ Cambiar pañal
+Give milk to {} ~ Dale leche a {0}
+Change the diaper of {} ~ Cámbiale el pañal a {0}
+{} got tired of waiting. You lose {} ~ {0*} se cansó de esperar. Pierdes {1}
+Eww! {}. {} is leaving. You lose {} ~ ¡Puaj! {0*}. {1*} se va. Pierdes {2}
+{} slipped on the pee! {} is leaving angry. You lose {} ~ ¡{0*} se resbaló con la pipí! Se va con enojo. Pierdes {2}
+Yuck! {} stepped on the poop and is leaving angry. You lose {} ~ ¡Qué asco! {0*} pisó la caca y se va con enojo. Pierdes {1}
+heart cookie ~ galleta de corazón
+strawberry waffle ~ waffle de fresa
+cookies ~ galletas
+a waffle ~ un waffle
+Cookie jar ~ Frasco de galletas
+Guests can order heart cookies ~ Los clientes pueden pedir galletas de corazón
+Waffle iron ~ Waflera
+Guests can order strawberry waffles. They pay the most! ~ Los clientes pueden pedir waffles de fresa. ¡Son los que más pagan!
+It cleans poop, pee and dirty tables by itself ~ Limpia solo la caca, la pipí y las mesas sucias
+Playmate ~ Animadora
+Plays with bored pets and cuddles the lonely ones ~ Juega con las mascotas aburridas y da cariño a las que lo necesitan
+Barista ~ Barista
+Makes the drinks and serves the guests by herself ~ Prepara las bebidas y atiende sola a los clientes
+Nanny ~ Niñera
+Takes care of the babies and the old pets upstairs ~ Cuida a los bebés y a los viejitos de arriba
+Pet stylist ~ Estilista de mascotas
+Washes and brushes the dirty pets ~ Baña y cepilla a las mascotas sucias
+Vet nurse ~ Enfermera veterinaria
+Does check-ups, vaccines and microchips, and heals sick pets ~ Hace revisiones, vacunas y microchips, y cura a las mascotas enfermas
+Rescue van ~ Camioneta de rescate
+Brings animals from the town to your door ~ Trae animales del pueblo hasta tu puerta
+Adoption expert ~ Experta en adopciones
+Talks to families, finds safe homes and takes the photos ~ Habla con las familias, busca hogares seguros y toma las fotos
+Helpers that work by themselves ~ Ayudantes que trabajan solos
+Moon bed ~ Cama luna
+Royal carriage ~ Carroza real
+Rainbow cloud ~ Nube arcoíris
+Swan fountain ~ Fuente con cisne
+A little fountain with a swan in front of your house ~ Una fuentecita con un cisne frente a tu casa
+A rainbow over your house. Pets at home stay happy longer ~ Un arcoíris sobre tu casa. A tus mascotas les dura más la alegría
+Golden palace ~ Palacio dorado
+Golden domes and flags. Space for 3 more pets ~ Cúpulas doradas y banderas. Espacio para 3 mascotas más
+Coral ~ Coral
+Ocean ~ Océano
+Cotton candy ~ Algodón de azúcar
+Midnight ~ Medianoche
+Black cherry ~ Cereza negra
+Cherries ~ Cerezas
+Little bows ~ Lacitos
+Golden stripes ~ Rayas doradas
+Paw prints ~ Huellitas
+Unicorn sky ~ Cielo de unicornio
+Galaxy ~ Galaxia
+Peach checks ~ Cuadros melocotón
+Rose marble ~ Mármol rosa
+Strawberry tiles ~ Losetas de fresa
+Cloud floor ~ Piso de nubes
+Crystal floor ~ Piso de cristal
+Pure gold ~ Oro puro
+Hanging clouds ~ Nubes colgantes
+Gumball machine ~ Máquina de chicles
+Pet paintings ~ Cuadros de mascotas
+Butterflies ~ Mariposas
+Star lights ~ Luces de estrellas
+Rainbow gate ~ Entrada arcoíris
+Little carousel ~ Carruselito
+Golden cat statue ~ Estatua del gato dorado
+Chocolate fountain ~ Fuente de chocolate
+Crystal tree ~ Árbol de cristal
+Cow pajamas ~ Pijama de vaquita
+Panda pajamas ~ Pijama de panda
+Little dragon ~ Dragoncito
+Cheerleader ~ Porrista
+Pirate ~ Pirata
+Cowgirl ~ Vaquera
+Ninja ~ Ninja
+Rock star ~ Estrella de rock
+Birthday cake ~ Torta de cumpleaños
+Genie ~ Genio
+Swan ~ Cisne
+Ice princess ~ Princesa de hielo
+Galaxy dress ~ Vestido galaxia
+Golden queen ~ Reina dorada
+Phoenix ~ Fénix
+Diamond princess ~ Princesa de diamante
+Bone ~ Hueso
+Ball of yarn ~ Ovillo de lana
+Toy plane ~ Avioncito
+Toy castle ~ Castillo de juguete
+A gift for a pet. Families pay $15 more ~ Un regalo para una mascota. Las familias pagan $15 más
+Dress up a pet: families pay ${} more ~ Viste a una mascota: las familias pagan ${0} más
+Families pay ${} more ~ Las familias pagan ${0} más
+You have {} ~ Tienes {0}
+Big bow ~ Lazo grande
+Beret ~ Boina
+Bunny ears ~ Orejas de conejo
+Chef hat ~ Gorro de chef
+Cowboy hat ~ Sombrero vaquero
+Strawberry hat ~ Gorrito de fresa
+Wizard hat ~ Sombrero de mago
+Headphones ~ Audífonos
+Pirate hat ~ Sombrero pirata
+Top hat ~ Sombrero de copa
+Unicorn horn ~ Cuerno de unicornio
+Royal crown ~ Corona real
+Star halo ~ Aro de estrellas
+Scarf ~ Bufanda
+Bow tie ~ Corbatín
+Bell collar ~ Collar con cascabel
+Flower necklace ~ Collar de flores
+Hero cape ~ Capa de héroe
+Pearl necklace ~ Collar de perlas
+Golden chain ~ Cadena de oro
+Butterfly wings ~ Alas de mariposa
+Royal cape ~ Capa real
+Big tips ~ Buenas propinas
+Guests leave 10% more in tips and drinks ~ Los clientes dejan 10% más en propinas y bebidas
+Soft music ~ Música suave
+Guests wait 5% longer ~ Los clientes esperan 5% más
+Sweet lullaby ~ Dulce arrullo
+Babies and old pets need less time upstairs ~ Los bebés y los viejitos necesitan menos tiempo arriba
+Fast vet ~ Veterinario veloz
+Everything at the vet takes less time ~ Todo en el veterinario toma menos tiempo
+Happy helpers ~ Ayudantes felices
+Your helpers work faster ~ Tus ayudantes trabajan más rápido
+Needs care upstairs ~ Falta cuidarlo arriba
+Give warm soup ~ Dar sopita
+Give a massage ~ Dar un masaje
+Read a story ~ Leer un cuento
+Give warm soup to {} ~ Dale sopita caliente a {0}
+Give a massage to {} ~ Dale un masaje a {0}
+Read a story to {} ~ Léele un cuento a {0}
+The van brought {}, a {s} ~ La camioneta trajo a {0}: {1*}
+{} is warm and happy here. Give it soup, massages and stories ~ {0} está feliz y calentito aquí. Dale sopita, masajes y cuentos
+{} has a golden heart now! It goes downstairs, and a family can adopt it ~ ¡{0} ahora tiene un corazón de oro! Ya baja, y una familia puede adoptarlo
+A wise old pet. It lives in the cozy corner upstairs. Give it warm soup, massages and stories. Then a family can adopt it. ~ Un viejito sabio. Vive en el rincón cálido de arriba. Dale sopita, masajes y cuentos. Después una familia podrá adoptarlo.
+Old pets live in the cozy corner upstairs. Give them warm soup, massages and stories. Then they go downstairs and can find a family. ~ Los viejitos viven en el rincón cálido de arriba. Dales sopita, masajes y cuentos. Después bajan y ya pueden tener una familia.
+Save money for the helpers! They work by themselves, all day. ~ ¡Ahorra para los ayudantes! Trabajan solos, todo el día.
+Buy hats, necklaces and capes for your pets. Dress them upstairs. Families pay more! ~ Compra gorritos, collares y capas para tus mascotas. Vístelas arriba. ¡Las familias pagan más!
+Choose a toy ~ Elige un juguete
+Choose an outfit ~ Elige qué ponerle
+It has no outfit yet ~ Aún no lleva nada puesto
+It is wearing: {} ~ Lleva: {0,}
+Take everything off ~ Quitarle todo
