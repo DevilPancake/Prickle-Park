@@ -1427,8 +1427,6 @@ Your best: bronze ~ Tu mejor: bronce
 Your best: silver ~ Tu mejor: plata
 Your best: gold ~ Tu mejor: oro
 You have 100 days to reach 5 big goals and win a medal. Prices and levels are made for 100 days. ~ Tienes 100 días para lograr 5 metas grandes y ganar una medalla. Los precios y niveles están hechos para 100 días.
-Later you can only make it easier. ~ Después solo podrás hacerlo más fácil.
-In 100 days you can only make it easier ~ En 100 días solo puedes hacerlo más fácil
 Day {n} of 100 ~ Día {0} de 100
 Day {n}/100 ~ Día {0}/100
 100-day goals ~ Metas de los 100 días

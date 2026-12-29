@@ -644,7 +644,7 @@ function handle(S,id,m) {
   const p=S.players[id]; if (!p||!m) return;
   if (m.t==='cont') { if (+id===1&&S.over&&S.over.w) { S.over={...S.over,w:0}; S.fr=1; } return; } if (S.over&&S.over.w&&m.t!=='p') return;
   if (m.t==='mg') return mgMsg(S,id,m); if (p.mg) { if (m.t==='p') { p.mv=0; S._la=S.T; } if (!['em','name','buy','dif'].includes(m.t)) return; }
-  if (m.t==='soc') return social(S,id,m.k,m.to); if (m.t==='unh') return unhand(S,id); if (m.t==='dif') { if (+id===1&&int(m.v,0,2)) { if (in100(S)&&m.v>S.dif) return ev(S,'no',0,0,[id,'In 100 days you can only make it easier']); S.dif=m.v; } return; } if (p.soc) return;
+  if (m.t==='soc') return social(S,id,m.k,m.to); if (m.t==='unh') return unhand(S,id); if (m.t==='dif') { if (+id===1&&int(m.v,0,2)) { S.dif=m.v; } return; } if (p.soc) return;
   if (m.t!=='p'||m.mv) S._la=S.T;
   if (m.t==='p') { if (num(m.x)&&num(m.z)&&!p.act) { [p.x,p.z]=collide(S,m.x,m.z,.3); p.r=num(m.r)?m.r:0; p.mv=m.mv?1:0; } else p.mv=0; }
   else if (m.t==='a') doAct(S,id,typeof m.k==='string'?{k:m.k,id:m.i}:null);
