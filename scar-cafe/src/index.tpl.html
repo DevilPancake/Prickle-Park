@@ -91,6 +91,7 @@ input{border:3px solid #ffb3d1;background:#fff;border-radius:20px;min-height:46p
 .vol{display:grid;grid-template-columns:70px 46px minmax(0,1fr) 46px 52px;gap:8px;align-items:center;margin:12px 0}.vol button{padding:0;font-size:22px}input[type=range]{min-height:30px;padding:0;border:0;background:none;accent-color:var(--hot)}.seg{display:flex;gap:8px;flex-wrap:wrap}.seg button{flex:1;white-space:nowrap}
 .code{font:400 54px var(--T);letter-spacing:.12em;text-align:center;color:var(--hot);margin:10px 0;user-select:text;-webkit-user-select:text}.how .fact{padding:5px 0}
 /* inicio */
+#acc,#mn{display:flex;flex-direction:column;gap:11px}#acc[hidden],#mn[hidden]{display:none}#acc p{font-weight:600;color:var(--ink)}#aM:empty{display:none}#acc .sm{font-size:15px}.pwr{display:flex;gap:8px}.pwr input{flex:1;min-width:0}.eye{flex:none;min-width:96px}#bAcc{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #menu{position:fixed;inset:0;overflow:auto}.side{background:#ff8fbe;background-image:radial-gradient(#ffa3ca 7px,#0000 8px);background-size:44px 44px;width:min(470px,46vw);min-height:100%;padding:22px 62px 22px calc(30px + env(safe-area-inset-left));display:flex;flex-direction:column;justify-content:center;gap:11px;-webkit-mask:radial-gradient(circle 23px at calc(100% - 23px) 50%,#000 98%,#0000) 0 0/100% 46px,linear-gradient(#000 0 0) 0 0/calc(100% - 23px) 100% no-repeat;mask:radial-gradient(circle 23px at calc(100% - 23px) 50%,#000 98%,#0000) 0 0/100% 46px,linear-gradient(#000 0 0) 0 0/calc(100% - 23px) 100% no-repeat}
 h1{font-size:clamp(52px,6.6vw,82px);line-height:.86;color:#fff;text-shadow:0 5px 0 var(--deep)}.side>p{font-size:18px;color:var(--ink);font-weight:600}
 #chars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}#chars button{padding:0 0 4px;border-radius:22px;background:#ffd9ea;display:grid;justify-items:center;font-size:15px;line-height:1}#chars img{width:100%;max-width:72px;aspect-ratio:1}#chars .on{background:#fff;box-shadow:0 0 0 4px var(--hot)}
@@ -108,12 +109,14 @@ h1{font-size:clamp(52px,6.6vw,82px);line-height:.86;color:#fff;text-shadow:0 5px
 <canvas id="cv"></canvas><div id="labels"></div>
 <main id="menu"><div class="side">
 <h1>Scar<br> Cafe</h1><p>Care for the pets and choose the best family for each one.</p>
-<div id="chars"></div>
+<form id="acc" hidden></form>
+<div id="mn"><div id="chars"></div>
 <input id="name" maxlength="14" aria-label="Your name" placeholder="Your name" autocomplete="off">
 <button id="bPlay" class="main">Play</button>
-<div class="row wrap"><button id="bFit">Outfit</button><button id="bFr">Join a friend</button><button id="bCtl">Controls</button><button id="bOpt">Options</button><button id="bLang" lang="es">Español</button><button id="bNew" hidden>New game</button></div>
+<button id="bCopy" hidden></button>
+<div class="row wrap"><button id="bAcc" hidden></button><button id="bFit">Outfit</button><button id="bFr">Join a friend</button><button id="bCtl">Controls</button><button id="bOpt">Options</button><button id="bLang" lang="es">Español</button><button id="bNew" hidden>New game</button></div>
 <div id="pFr" class="row" hidden><input id="code" maxlength="5" placeholder="CODE" aria-label="Room code" autocomplete="off" spellcheck="false"><button id="bJoin">Join</button></div>
-<p id="msg" role="status"></p>
+<p id="msg" role="status"></p></div>
 </div></main>
 <div id="hud" hidden>
 <div class="top"><div class="purse1"><img id="coinI" alt=""><span id="mon">$0</span><div class="lv"><span id="lvN"></span><div><i id="lvB"></i></div></div></div>
@@ -133,6 +136,7 @@ h1{font-size:clamp(52px,6.6vw,82px);line-height:.86;color:#fff;text-shadow:0 5px
 /*LOOKS*/
 /*DETAIL*/
 /*EXTRA*/
+/*CUENTA*/
 /*APP*/
 </script>
 </body></html>

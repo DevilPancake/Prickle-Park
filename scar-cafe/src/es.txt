@@ -1386,3 +1386,52 @@ Choose an outfit ~ Elige qué ponerle
 It has no outfit yet ~ Aún no lleva nada puesto
 It is wearing: {} ~ Lleva: {0,}
 Take everything off ~ Quitarle todo
+
+Create account ~ Crear cuenta
+Log in ~ Entrar
+Log in again ~ Entrar otra vez
+Log out ~ Cerrar sesión
+Username ~ Usuario
+Password ~ Contraseña
+Show ~ Ver
+Hide ~ Ocultar
+Back ~ Volver
+Stay ~ Quedarme
+Play without an account ~ Jugar sin cuenta
+Your shelter of day {n} will be saved in this account. Write your password down, because it cannot be recovered. Do not use one from another site. ~ Tu refugio del día {0} se guardará en esta cuenta. Anota tu contraseña, porque no se puede recuperar. No uses una de otra página.
+Write your password down, because it cannot be recovered. Do not use one from another site. ~ Anota tu contraseña, porque no se puede recuperar. No uses una de otra página.
+Creating your account… ~ Creando tu cuenta…
+Logging in… ~ Entrando…
+Saving… ~ Guardando…
+Save now ~ Guardar ahora
+My account ~ Mi cuenta
+Loading your game… ~ Cargando tu partida…
+Try again ~ Intentar otra vez
+Could not connect. Check your internet. ~ No se pudo conectar. Revisa tu internet.
+That username is taken. Choose another one. ~ Ese usuario ya existe. Elige otro.
+Wrong username or password. ~ Usuario o contraseña incorrectos.
+The password needs at least 6 characters. ~ La contraseña necesita al menos 6 caracteres.
+The username needs 3 to 14 letters or numbers, with no spaces. ~ El usuario necesita de 3 a 14 letras o números, sin espacios.
+Too many tries. Wait a few minutes. ~ Demasiados intentos. Espera unos minutos.
+This account is turned off. ~ Esta cuenta está desactivada.
+Accounts are not working right now. Try again later. ~ Las cuentas no funcionan en este momento. Intenta más tarde.
+Log in again to save your game online ~ Entra otra vez para guardar tu partida en internet
+Log in again to save your game online. ~ Entra otra vez para guardar tu partida en internet.
+Log in again to open your game. ~ Entra otra vez para abrir tu partida.
+Could not load your game. Check your internet. ~ No se pudo cargar tu partida. Revisa tu internet.
+No connection. Your game stays on this device and will be saved online later. ~ Sin conexión. Tu partida queda en este aparato y se guardará en internet después.
+Not saved online yet. It will try again by itself. ~ Aún no se guarda en internet. Lo intentará de nuevo solo.
+There are changes to save. ~ Hay cambios por guardar.
+Your game is saved online. ~ Tu partida está guardada en internet.
+Your game is not saved online yet ~ Tu partida aún no está guardada en internet
+It stays on this device, and it will be saved online the next time you log in here. ~ Queda en este aparato y se guardará en internet la próxima vez que entres aquí.
+Two saved games ~ Dos partidas guardadas
+This account was also played on another device. Which game do you want to keep? ~ Esta cuenta también se usó en otro aparato. ¿Qué partida quieres conservar?
+The other one, day {n} ~ La otra, día {0}
+This one, day {n} ~ Esta, día {0}
+{}'s shelter, day {n} ~ Refugio de {0}, día {1}
+Play this copy? ~ ¿Jugar esta copia?
+It will take the place of your own shelter of day {n}. ~ Tomará el lugar de tu propio refugio del día {0}.
+Keep mine ~ Conservar el mío
+Play the copy ~ Jugar la copia
+Your shelter of day {n} will be deleted. ~ Tu refugio del día {0} se borrará.

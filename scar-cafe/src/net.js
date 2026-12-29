@@ -101,8 +101,8 @@ function saveNow() {
   try { localStorage.setItem('rosypaws_t','1'); savedAt=performance.now(); } catch { if (!saveBad) toast('This browser is blocking saves. Use a normal window, not a private one','bad',6000); saveBad=true; }
 }
 
-addEventListener('pagehide',()=>{ saveNow(); if (role==='guest') { try { link.send('{"t":"bye"}'); } catch {} } else if (role==='host') for (const i in conns) try { conns[i].c.send('{"t":"end"}'); } catch {} });
-document.addEventListener('visibilitychange',()=>{ if (document.hidden) { saveNow(); hushVoice(); } });
+addEventListener('pagehide',()=>{ saveNow(); push(true); if (role==='guest') { try { link.send('{"t":"bye"}'); } catch {} } else if (role==='host') for (const i in conns) try { conns[i].c.send('{"t":"end"}'); } catch {} });
+document.addEventListener('visibilitychange',()=>{ if (document.hidden) { saveNow(); push(true); hushVoice(); } });
 
 /* --- bucle de simulación en un Worker: sigue aunque cambien de pestaña --- */
 let last=performance.now(), nFast=0, fq=0, nSnap=0, nPos=0, nSave=0;
