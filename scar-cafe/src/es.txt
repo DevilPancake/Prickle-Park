@@ -1369,7 +1369,6 @@ Choose an outfit ~ Elige qué ponerle
 It has no outfit yet ~ Aún no lleva nada puesto
 It is wearing: {} ~ Lleva: {0,}
 Take everything off ~ Quitarle todo
-
 Create account ~ Crear cuenta
 Log in ~ Entrar
 Log in again ~ Entrar otra vez
@@ -1418,7 +1417,6 @@ It will take the place of your own shelter of day {n}. ~ Tomará el lugar de tu 
 Keep mine ~ Conservar el mío
 Play the copy ~ Jugar la copia
 Your shelter of day {n} will be deleted. ~ Tu refugio del día {0} se borrará.
-
 Endless ~ Infinito
 100 days ~ 100 días
 No end ~ Sin final
@@ -1722,13 +1720,14 @@ Good afternoon! ~ ¡Buenas tardes!
 The café is full of life ~ El café está lleno de vida
 Good night! ~ ¡Buenas noches!
 No new guests will come. Time to cuddle your pets ~ Ya no llegan clientes. Hora de mimar a tus mascotas
-Café hall ~ Salón del café
-Heart hall ~ Salón de corazones
-Garden hall ~ Salón jardín
-New halls ~ Salones nuevos
-The café gets longer. Four more tables and more guests ~ El café se hace más largo. Cuatro mesas más y más clientes
-A pink hall next to the stairs. Four more tables and more guests ~ Un salón rosado junto a la escalera. Cuatro mesas más y más clientes
-A big hall full of plants. Six more tables and more guests ~ Un salón grande lleno de plantas. Seis mesas más y más clientes
 Make the café bigger ~ Agrandar el café
 Everything is ready to build it! ~ ¡Todo está listo para construirlo!
 Not now ~ Ahora no
+Bigger café ~ Café más grande
+Grand café ~ Gran café
+Side dining room ~ Comedor lateral
+Dining room ~ Comedor
+Pet dining room ~ Comedor de mascotas
+One more row with three tables. More guests ~ Una fila más con tres mesas. Más clientes
+The last row with three tables. More guests ~ La última fila con tres mesas. Más clientes
+The café opens to the side. Five more tables and more guests ~ El café se abre hacia el costado. Cinco mesas más y más clientes
