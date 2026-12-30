@@ -2030,3 +2030,12 @@ Needs food and water first ~ Primero necesita comer y beber
 You can walk with 3 pets ~ Puedes pasear con 3 mascotas
 {} is hungry and went home ~ {0} tiene hambre y volvió a casa
 Cuddle {} ~ Acariciar a {0}
+
+{} climbed into the trash bin! Take it out ~ ¡{0} se metió solito a la basura! Sácalo
+Is the game slow? Pause it and turn on light mode ~ ¿El juego va lento? Ponlo en pausa y activa el modo ligero
+Turn on light mode ~ Activar modo ligero
+Light mode is on ~ Modo ligero activado
+Light mode is off ~ Modo ligero desactivado
+Tap to go back to full details ~ Toca para volver a todos los detalles
+For phones that run slow or get hot ~ Para celulares que van lentos o se calientan
+One moment… ~ Un momento…
