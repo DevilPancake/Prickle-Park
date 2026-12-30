@@ -1936,4 +1936,89 @@ Hums to talk to its friends. ~ Tararea para hablar con sus amigas.
 It is the national bird of Peru. ~ Es el ave nacional del Perú.
 Can fly for hours without moving its wings. ~ Puede volar horas sin mover las alas.
 It was a sacred animal for the Incas. ~ Era un animal sagrado para los incas.
-At the end of the streets there are 4 new places: beach, forest, desert and Machu Picchu. Open them with money! Each one has 5 new animals, 3 games for you and your friends, and a shop. ~ Al final de las calles hay 4 lugares nuevos: playa, bosque, desierto y Machu Picchu. ¡Ábrelos con dinero! Cada uno tiene 5 animales nuevos, 3 juegos para ti y tus amigos, y una tienda.
+Fishing ~ A pescar
+You got it! ~ ¡Lo tienes!
+Tap when the star is in the pink part ~ Toca cuando la estrella esté en lo rosado
+Press Space when the star is in the pink part ~ Aprieta Espacio cuando la estrella esté en lo rosado
+The basket got away! Follow it along the river ~ ¡La canasta se escapó! Síguela por el río
+Puffin ~ Frailecillo
+Arctic fox ~ Zorrito ártico
+Walrus ~ Morsa
+Reindeer ~ Reno
+Polar bear ~ Osito polar
+Hummingbird ~ Picaflor
+Flying squirrel ~ Ardilla voladora
+Parrot ~ Lorito
+Toucan ~ Tucán
+Pegasus ~ Pegaso
+Snowy Peaks ~ Cumbres Nevadas
+Cloud Kingdom ~ Reino de las Nubes
+Snow, igloos and 5 animals that love the cold ~ Nieve, iglús y 5 animales que aman el frío
+Islands in the sky and 5 animals that can fly. One is a pegasus! ~ Islas en el cielo y 5 animales que vuelan. ¡Uno es un pegaso!
+Snow Boutique ~ Boutique de Nieve
+Cloud Boutique ~ Boutique de Nubes
+Snow queen ~ Reina de la nieve
+Little snowman ~ Muñequito de nieve
+Snow explorer ~ Exploradora de la nieve
+Polar bear pajamas ~ Pijama de osito polar
+Cloud dress ~ Vestido de nube
+Rainbow dress ~ Vestido arcoíris
+Pegasus pajamas ~ Pijama de pegaso
+Sky pilot ~ Piloto del cielo
+Bobble hat ~ Gorrito con pompón
+Ice crown ~ Corona de hielo
+Snowflake necklace ~ Collar de copito
+Nordic sweater ~ Chompa nórdica
+Snowman suit ~ Trajecito de muñeco de nieve
+Cloud hat ~ Gorrito de nube
+Star crown ~ Corona de estrellas
+Moon necklace ~ Collar de luna
+Rainbow sweater ~ Chompa arcoíris
+Angel suit ~ Trajecito de ángel
+Sled ride ~ Paseo en trineo
+Snowball fight ~ Guerra de bolas de nieve
+Ice race ~ Carrera en hielo
+Cloud hop ~ Salto de nubes
+Falling stars ~ Lluvia de estrellas
+Big balloons ~ Globos gigantes
+Press to move to the other side of the track. Do not hit the snowmen! You have 3 hearts. ~ Aprieta para pasar al otro lado de la pista. ¡No choques con los muñecos! Tienes 3 corazones.
+A snowman jumps out of the snow! Press the button of its color to throw a snowball. A golden one is worth 3. ~ ¡Un muñeco sale de la nieve! Aprieta el botón de su color para tirarle una bola. Uno dorado vale 3.
+Press left, right, left, right to skate. The first one at the end wins! ~ Aprieta izquierda, derecha, izquierda, derecha para patinar. ¡Gana quien llegue primero!
+Is the next cloud on the left or on the right? Press that side to jump on it. The first one at the top wins! ~ ¿La siguiente nube está a la izquierda o a la derecha? Aprieta ese lado para saltar. ¡Gana quien llegue primero arriba!
+Stars fall from the sky. Run and catch them! A pink star is worth 3. ~ Caen estrellas del cielo. ¡Corre y atrápalas! Una rosada vale 3.
+Stars fall from the sky. Run and catch them! A pink star is worth 3. Use the arrows to move. ~ Caen estrellas del cielo. ¡Corre y atrápalas! Una rosada vale 3. Muévete con las flechas.
+Stars fall from the sky. Run and catch them! A pink star is worth 3. Drag on the screen to move. ~ Caen estrellas del cielo. ¡Corre y atrápalas! Una rosada vale 3. Arrastra en la pantalla para moverte.
+Hold the button to blow up the balloon. Let go to win points. A bigger one gives more points, but if it shakes it is about to pop! ~ Mantén el botón para inflar el globo. Suelta para ganar puntos. Más grande da más puntos, ¡pero si tiembla está por reventar!
+Switch! ~ ¡Cambia!
+Hold to blow ~ Inflar
+Pop! ~ ¡Pum!
+Let go! ~ ¡Suelta!
+Do not hit them! ~ ¡No los choques!
+{n} stars ~ {0} estrellas
+next to the snowy pines ~ junto a los pinos nevados
+by the big snow bunny ~ cerca del conejo de nieve
+by the snowball fight ~ cerca de la guerra de nieve
+behind the sled ride ~ detrás de los trineos
+next to the ice race ~ junto a la pista de hielo
+by the ice crystals ~ cerca de los cristales de hielo
+on the fresh snow ~ en la nieve fresca
+next to the cotton candy trees ~ junto a los árboles de algodón
+by the wishing star ~ cerca de la estrella de los deseos
+by the falling stars ~ cerca de la lluvia de estrellas
+behind the cloud hop ~ detrás del salto de nubes
+next to the big balloons ~ junto a los globos gigantes
+by the rainbow ~ cerca del arcoíris
+on the soft clouds ~ en las nubes suaves
+Its beak shines in many colors in spring. ~ Su pico brilla con muchos colores en primavera.
+Its white coat hides it in the snow. ~ Su pelaje blanco lo esconde en la nieve.
+Uses its long teeth to climb on the ice. ~ Usa sus colmillos para subir al hielo.
+Its feet change in winter so it can walk on snow. ~ Sus patas cambian en invierno para caminar en la nieve.
+It is the biggest bear in the world. ~ Es el oso más grande del mundo.
+It can fly backwards! ~ ¡Puede volar hacia atrás!
+It does not fly. It glides from tree to tree! ~ No vuela: ¡planea de árbol en árbol!
+Can learn to say words. ~ Puede aprender a decir palabras.
+Its big beak is very light. ~ Su pico grande es muy liviano.
+A horse with wings from the old stories of Greece. ~ Un caballo con alas de los cuentos antiguos de Grecia.
+At the end of the streets there are 6 new places: beach, forest, desert, Machu Picchu, the snow and the clouds. Open them with money! Each one has 5 new animals, 3 games for you and your friends, and a shop. ~ Al final de las calles hay 6 lugares nuevos: playa, bosque, desierto, Machu Picchu, la nieve y las nubes. ¡Ábrelos con dinero! Cada uno tiene 5 animales nuevos, 3 juegos para ti y tus amigos, y una tienda.
+Baskets with little animals float down the river. Get close and fish them out! Press the button when the star is in the pink part. ~ Por el río bajan canastas con animalitos. ¡Acércate y péscalas! Aprieta el botón cuando la estrella esté en lo rosado.
+Pull! ~ ¡Jala!
