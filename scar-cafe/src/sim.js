@@ -1033,10 +1033,11 @@ const zOf=x=>ZK4[clamp(Math.round(x/200)-2,0,3)], zW=(k,x,z)=>[ZN[k].x+x,ZCZ+z],
 const ZDM=[.5,1,1.5], ZDC=[.5,1,1.35], zPrice=(S,k)=>niceP(in100(S)||S.md===END&&!S.fr?P100(ZN[k].p)*ZDC[S.dif]:ZN[k].p*ZDM[S.dif]);
 /* adornos con cuerpo: clase, lugar, radio y tamaño. El dibujo usa esta misma lista, así nada queda encimado */
 const ZSY=L=>L.flatMap(([t,x,...q])=>[[t,-x,...q],[t,x,...q]]);
-const ZPR={ beach:[...ZSY([['palm',20.3,3.4,.3,1],['palm',17.6,15.6,.3,1.1],['palm',6.4,14.6,.3,.9],['rocks',20.2,-12.6,.75,1]]),['umb',-3.9,1.4,.3,1],['umb',3.9,1.4,.3,1],['lguard',-20,11.5,.8,1]],
-  forest:[...ZSY([['pine',20.3,3.4,.4,1.15],['pine',17.6,15.6,.4,1],['pine',6.4,14.6,.38,.85],['pine',20.2,-12.8,.4,1.2],['mush',3.9,1.6,.35,1]]),['stump',-20.2,11.4,.5,1]],
-  desert:[...ZSY([['cactus',20.3,3.4,.34,1.1],['cactus',17.6,15.6,.34,.9],['rocks',6.4,14.6,.6,.8],['cactus',20.2,-12.8,.34,1.2],['pot',3.9,1.6,.35,1]]),['skulls',-20.2,11.4,.5,1]],
-  machu:[...ZSY([['qolle',20.3,3.4,.32,1],['qolle',17.6,15.6,.32,1.05],['stone',6.4,14.6,.5,.9],['stone',20.2,-12.8,.6,1.1],['kantu',3.9,1.6,.4,1]]),['apach',-20.2,11.4,.6,1]] };
+const ZCOM=ZSY([['lamp',1.75,12.6,.12,1],['lamp',1.75,2.9,.12,1],['lamp',7.4,1.95,.12,1],['lamp',7.4,13.35,.12,1],['bench',4.7,8.7,.6,1]]);
+const ZPR={ beach:[...ZSY([['palm',20.3,3.4,.3,1],['palm',17.6,15.6,.3,1.1],['palm',6.4,14.6,.3,.9],['rocks',20.2,-12.6,.75,1]]),['umb',-3.9,1.4,.3,1],['umb',3.9,1.4,.3,1],...ZCOM,['juice',-7.7,5.1,1,1],['boards',7.7,5,1,1],['hamm',-13.3,15.5,1.25,1],['picb',13.3,15.6,1.25,1],['boat',-13.5,-12.4,1.05,1],['reef',13.5,-12.4,1.05,1],['lguard',-20,11.5,.8,1]],
+  forest:[...ZSY([['pine',20.3,3.4,.4,1.15],['pine',17.6,15.6,.4,1],['pine',6.4,14.6,.38,.85],['pine',20.2,-12.8,.4,1.2],['mush',3.9,1.6,.35,1]]),...ZCOM,['fairyh',-7.7,5.1,1,1],['hive',7.7,5,1,1],['swingt',-13.3,15.5,1.25,1],['picf',13.3,15.6,1.25,1],['mlog',-13.5,-12.4,1.05,1],['well',13.5,-12.4,1.05,1],['stump',-20.2,11.4,.5,1]],
+  desert:[...ZSY([['cactus',20.3,3.4,.34,1.1],['cactus',17.6,15.6,.34,.9],['rocks',6.4,14.6,.6,.8],['cactus',20.2,-12.8,.34,1.2],['pot',3.9,1.6,.35,1]]),...ZCOM,['bazaar',-7.7,5.1,1,1],['camelr',7.7,5,1,1],['dtent',-13.3,15.5,1.25,1],['ruins',13.3,15.6,1.25,1],['rarch',-13.5,-12.4,1.05,1],['catst',13.5,-12.4,1.05,1],['skulls',-20.2,11.4,.5,1]],
+  machu:[...ZSY([['qolle',20.3,3.4,.32,1],['qolle',17.6,15.6,.32,1.05],['stone',6.4,14.6,.5,.9],['stone',20.2,-12.8,.6,1.1],['kantu',3.9,1.6,.4,1]]),...ZCOM,['loom',-7.7,5.1,1,1],['crops',7.7,5,1,1],['temple',-13.3,15.5,1.25,1],['lcart',13.3,15.6,1.25,1],['fount',-13.5,-12.4,1.05,1],['offer',13.5,-12.4,1.05,1],['apach',-20.2,11.4,.6,1]] };
 const ZSH={ beach:{k:'zbeach',n:'Sea Boutique'}, forest:{k:'zforest',n:'Forest Boutique'}, desert:{k:'zdesert',n:'Desert Boutique'}, machu:{k:'zmachu',n:'Inca Boutique'} }, ZSX=-13, ZSZ=10, ZFX=13, ZFZ=8.8, ZCP=[0,6.6,1.25];
 for (const k of ZK4) { [ZSH[k].x,ZSH[k].z]=zW(k,ZSX,ZSZ); ZSH[k].items=ZIT[k].map(q=>q[0]); }
 /* 12 trajes nuevos: cuatro por zona. Se compran en la tienda de su zona */
