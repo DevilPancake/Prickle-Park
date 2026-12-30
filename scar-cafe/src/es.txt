@@ -1731,3 +1731,5 @@ Pet dining room ~ Comedor de mascotas
 One more row with three tables. More guests ~ Una fila más con tres mesas. Más clientes
 The last row with three tables. More guests ~ La última fila con tres mesas. Más clientes
 The café opens to the side. Five more tables and more guests ~ El café se abre hacia el costado. Cinco mesas más y más clientes
+{}’s house is packed and safe. It comes back when {} returns ~ La casa de {0} quedó guardada. Vuelve cuando {0} regrese
+{}’s house is back, just like before! ~ ¡La casa de {0} volvió, tal como estaba!
