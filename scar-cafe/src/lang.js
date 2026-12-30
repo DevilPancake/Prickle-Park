@@ -1,6 +1,6 @@
 /* ===== idiomas: el juego está escrito en inglés y cada jugador lo ve en su idioma. Los textos en español están en es.txt ===== */
 let LANG=(()=>{ const ph=()=>{ try { return matchMedia('(pointer:coarse)').matches&&/^es/i.test(navigator.language)?'es':'en'; } catch { return 'en'; } }; try { const l=JSON.parse(localStorage.getItem('rosypaws_lang')); return l==='es'||l==='en'?l:ph(); } catch { return ph(); } })(), ESD=null, EST=null; const TRC=new Map(), TRMISS=new Set();
-const FEMS=new Set('gaviota,foca,lagartija,suricata,chinchilla,llamita,boutique,túnica,chompita,pelota,corona,tiara,malteada,tortuga,rana,ardilla,nutria,guarida,comida,cama,galleta,boina,bufanda,cadena,capa,alas,camita,concha,piscina,caja,torre'.split(',')), low1=s=>s.charAt(0).toLowerCase()+s.slice(1), up1=s=>s.replace(/^([¡¿"“]*)(\p{L})/u,(m,a,b)=>a+b.toUpperCase());
+const FEMS=new Set('gaviota,foca,vaquita,cabrita,lagartija,suricata,chinchilla,llamita,boutique,túnica,chompita,pelota,corona,tiara,malteada,tortuga,rana,ardilla,nutria,guarida,comida,cama,galleta,boina,bufanda,cadena,capa,alas,camita,concha,piscina,caja,torre'.split(',')), low1=s=>s.charAt(0).toLowerCase()+s.slice(1), up1=s=>s.replace(/^([¡¿"“]*)(\p{L})/u,(m,a,b)=>a+b.toUpperCase());
 function langLoad() {
   ESD=new Map(); EST=[]; const N=Object.values(SPEC).map(q=>q.n).sort((a,b)=>b.length-a.length), sp='((?:baby |old )?(?:'+N.join('|')+'))', pl='('+N.map(plural).join('|')+')', esc=s=>s.replace(/[.*+?^$()|[\]\\]/g,'\\$&');
   for (const l of ESTX.trim().split('\n')) { const i=l.indexOf(' ~ '); if (i<0) continue; const a=l.slice(0,i), b=l.slice(i+3).trim(); if (!/\{[nsp]?\}/.test(a)) { ESD.set(a,b); if (!ESD.has(low1(a))) ESD.set(low1(a),low1(b)); { const c=a.toLowerCase(); if (!ESD.has(c)) ESD.set(c,b.toLowerCase()); } continue; }
@@ -9,7 +9,7 @@ function langLoad() {
   for (const p of [...Object.values(NW),...Object.values(ILLN),...Object.values(YUCK),'is sick']) { const t=ESD.get(p); if (t) for (const [x,y] of [['','{0} '+t],['!','¡{0} '+t+'!']]) EST.push({w:p.length+1+x.length,r:new RegExp('^(.+?) '+esc(p+x)+'$'),b:y}); }
   EST.sort((a,b)=>b.w-a.w); for (const k of Object.keys(SPEC)) { const n=SPEC[k].n, f=FEMS.has(low1(ESD.get(SPEC[k].N))); ESD.set(n,low1(ESD.get(SPEC[k].N))); ESD.set('baby '+n,ESD.get(n)+' bebé'); ESD.set('old '+n,ESD.get(n)+(f?' viejita':' viejito')); }
 }
-const plural=n=>n==='bunny'?'bunnies':n==='fox'?'foxes':n==='sheep'?n:n+'s';
+const plural=n=>n==='bunny'?'bunnies':n==='pony'?'ponies':n==='fox'?'foxes':n==='sheep'?n:n+'s';
 function trPart(s,f) { if (f.includes(',')) return s.split(', ').map(tr).join(', '); if (f.includes('.')) return s.split('. ').map(tr).join('. '); if (f.includes('%')) { const k=Object.values(SPEC).find(q=>plural(q.n)===s), e=k?ESD.get(k.n):s; return e==='hámster'?'hámsters':e==='cuy'?'cuyes':/[aeiouáéíóú]$/.test(e)?e.replace(/(\S+)( \S+)?$/,(m,a,b)=>a+'s'+(b?b+'s':'')):e+'es'; }
   if (!f) return s; let t=tr(s); const g=/[#@&]/.exec(f); if (g) { t=low1(t); const w=FEMS.has(t.split(' ')[0]); t=(g[0]==='#'?w?'una ':'un ':g[0]==='@'?w?'la ':'el ':w?'a la ':'al ')+t; } else if (f.includes('_')) t=low1(t); return f.includes('^')?up1(t):t; }
 function tr(s) {
