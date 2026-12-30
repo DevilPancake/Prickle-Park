@@ -1733,3 +1733,8 @@ The last row with three tables. More guests ~ La última fila con tres mesas. M�
 The café opens to the side. Five more tables and more guests ~ El café se abre hacia el costado. Cinco mesas más y más clientes
 {}’s house is packed and safe. It comes back when {} returns ~ La casa de {0} quedó guardada. Vuelve cuando {0} regrese
 {}’s house is back, just like before! ~ ¡La casa de {0} volvió, tal como estaba!
+A little basket in the river! Fish it out ~ ¡Una canastita en el río! Péscala
+A little basket is floating in the river! ~ ¡Una canastita baja flotando por el río!
+Fish it out! ~ ¡Péscalo!
+Rosy River ~ Río Rosa
+Little baskets float down the river, behind the plaza. Go to the edge or to a bridge and fish the animal out! ~ Por el río, detrás de la plaza, bajan canastitas. ¡Acércate a la orilla o a un puente y pesca al animalito!
