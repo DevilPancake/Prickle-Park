@@ -1722,3 +1722,13 @@ Good afternoon! ~ ¡Buenas tardes!
 The café is full of life ~ El café está lleno de vida
 Good night! ~ ¡Buenas noches!
 No new guests will come. Time to cuddle your pets ~ Ya no llegan clientes. Hora de mimar a tus mascotas
+Café hall ~ Salón del café
+Heart hall ~ Salón de corazones
+Garden hall ~ Salón jardín
+New halls ~ Salones nuevos
+The café gets longer. Four more tables and more guests ~ El café se hace más largo. Cuatro mesas más y más clientes
+A pink hall next to the stairs. Four more tables and more guests ~ Un salón rosado junto a la escalera. Cuatro mesas más y más clientes
+A big hall full of plants. Six more tables and more guests ~ Un salón grande lleno de plantas. Seis mesas más y más clientes
+Make the café bigger ~ Agrandar el café
+Everything is ready to build it! ~ ¡Todo está listo para construirlo!
+Not now ~ Ahora no
