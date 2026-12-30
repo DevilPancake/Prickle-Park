@@ -2096,22 +2096,15 @@ Princess wardrobe ~ Ropero de princesa
 Princess canopy bed ~ Cama de princesa con dosel
 Kitty Arcade ~ Salón de juegos
 at the arcade ~ en el salón de juegos
-Three big games to play with your friends or against the game ~ Tres juegos grandes para jugar con tus amigos o contra el juego
 Kitty maze ~ Laberinto de gatitos
 Cat tower ~ Torre de gatos
-Garden guard ~ Defensa del jardín
-raccoons ~ mapaches
 cats ~ gatos
-{n} raccoons ~ {0} mapaches
 {n} cats ~ {0} gatos
 Drag on the screen to move. ~ Arrastra en la pantalla para moverte.
 Use the arrows to move. ~ Muévete con las flechas.
 Drop it ~ ¡Suéltalo!
 Eat the cookies and run from the vacuums! Eat a golden fish and then you chase them. ~ ¡Come las galletas y escapa de las aspiradoras! Si comes un pescado dorado, tú las persigues a ellas.
 Press when the cat is right over the tower to drop it. The tallest tower wins! ~ Aprieta cuando el gato esté justo sobre la torre para soltarlo. ¡Gana la torre más alta!
-The raccoons want to steal the food! Put pets on the grass to stop them. All the friends play on the same team. ~ ¡Los mapaches quieren robarse la comida! Pon mascotas en el pasto para pararlos. Todos los amigos juegan en el mismo equipo.
-Tap a card, then tap the grass. ~ Toca una carta y luego el pasto.
-Choose a card, then click on the grass. ~ Elige una carta y luego haz clic en el pasto.
 Play the next round ~ Jugar la próxima ronda
 You play in the next round ~ Juegas en la próxima ronda
 Play with {} ~ Jugar con {0}
@@ -2131,23 +2124,39 @@ Waiting for the others… ~ Esperando a los demás…
 Go and play! ~ ¡Ir a jugar!
 Go back where I was ~ Volver a donde estaba
 Stay here ~ Quedarme aquí
-You saved the garden! ~ ¡Salvaron el jardín!
-The raccoons took the food! ~ ¡Los mapaches se llevaron la comida!
-A raccoon took a basket! ~ ¡Un mapache se llevó una canasta!
-Many raccoons are coming! ~ ¡Vienen muchos mapaches!
-Tap a pet to take it away ~ Toca una mascota para quitarla
-Take away ~ Quitar
-Somebody is there ~ Ahí ya hay alguien
-You need more hearts ~ Te faltan corazones
-Not ready yet ~ Todavía no está lista
 More cookies! ~ ¡Más galletas!
 Chase them! ~ ¡Persíguelas!
-Kitty ~ Gatito
-Gives you hearts to buy more pets ~ Te da corazones para poner más mascotas
-Throws balls of yarn ~ Lanza ovillos de lana
-Very strong. It blocks the way ~ Muy fuerte. Tapa el camino
-Throws snowballs that make them slow ~ Lanza bolas de nieve que los vuelven lentos
-A big spin that scares everyone near ~ Un gran giro que espanta a todos los de cerca
 Walk to a game and press Play. Your friends can come with one tap! ~ Camina hasta un juego y aprieta Jugar. ¡Tus amigos pueden venir con un toque!
-The Kitty Arcade is at the end of the last street, and it is free. Play in the maze, build a tower of cats and defend the garden, with your friends or against the game! ~ El Salón de juegos está al final de la última calle y es gratis. ¡Juega en el laberinto, haz una torre de gatos y defiende el jardín, con tus amigos o contra el juego!
 When a friend wants to play, a message comes up. Press Go and play! and you are there. The game starts when everybody is ready. ~ Cuando un amigo quiere jugar, sale un aviso. Aprieta ¡Ir a jugar! y ya estás ahí. El juego empieza cuando todos están listos.
+Five big games to play with your friends or against the game ~ Cinco juegos grandes para jugar con tus amigos o contra el juego
+Yarn battle ~ Guerra de ovillos
+Yarn ball ~ Ovillo
+Cloud jump ~ Salta nubes
+Cross the street ~ Cruza la calle
+Hop! ~ ¡Salta!
+hits ~ atrapados
+meters ~ metros
+steps ~ pasos
+{n} hits ~ {0} atrapados
+{n} meters ~ {0} metros
+{n} steps ~ {0} pasos
+Leave balls of yarn that pop in a cross. Break boxes, pick up prizes and catch the others. The last one wins! ~ Deja ovillos que explotan en cruz. Rompe cajas, recoge premios y atrapa a los demás. ¡Gana el último que quede!
+You bounce by yourself. Move left and right to go up from cloud to cloud. The storm comes from below! ~ Rebotas solo. Muévete a los lados para subir de nube en nube. ¡La tormenta sube desde abajo!
+Hop over streets, rivers and trains. Do not stay behind! The one who goes farthest wins. ~ Cruza pistas, ríos y trenes a saltitos. ¡No te quedes atrás! Gana quien llegue más lejos.
+Tap the screen to drop it. ~ Toca la pantalla para soltarlo.
+Press Space to drop it. ~ Aprieta Espacio para soltarlo.
+Drag to move and tap to leave a yarn ball. ~ Arrastra para moverte y toca para dejar un ovillo.
+Move with the arrows and press Space to leave a yarn ball. ~ Muévete con las flechas y aprieta Espacio para dejar un ovillo.
+Drag left or right. ~ Arrastra a la izquierda o a la derecha.
+Use the left and right arrows. ~ Usa las flechas izquierda y derecha.
+Tap to hop forward. Drag to hop to the sides. ~ Toca para avanzar. Arrastra para saltar a los lados.
+Use the arrows to hop. ~ Salta con las flechas.
+One more yarn ball! ~ ¡Un ovillo más!
+Bigger pop! ~ ¡Explota más lejos!
+Faster! ~ ¡Más rápido!
+One more heart! ~ ¡Un corazón más!
+The garden is closing in! ~ ¡La cancha se está cerrando!
+The storm is close! ~ ¡La tormenta está cerca!
+The vacuum is close! ~ ¡La aspiradora está cerca!
+Hard is for experts. It pays more! ~ El difícil es para expertos. ¡Paga más!
+The Kitty Arcade is at the end of the last street, and it is free. It has five games, each one in Normal or Hard, to play with your friends or against the game! ~ El Salón de juegos está al final de la última calle y es gratis. ¡Tiene cinco juegos, cada uno en Normal o Difícil, para jugar con tus amigos o contra el juego!
