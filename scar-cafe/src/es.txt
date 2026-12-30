@@ -369,9 +369,9 @@ Pet food ~ Comida de mascotas
 Big food sack ~ Saco grande de comida
 40 meals ~ 40 porciones
 Fresh fish ~ Pescado fresco
-10 meals for penguins and otters ~ 10 porciones para pingüinos y nutrias
+10 meals for pets that eat fish ~ 10 porciones para las mascotas que comen pescado
 Green leaves ~ Hojas verdes
-10 meals for koalas and red pandas ~ 10 porciones para koalas y pandas rojos
+10 meals for pets that eat leaves ~ 10 porciones para las mascotas que comen hojas
 Treats ~ Premios
 4 treats. A shy animal gets its first heart ~ 4 premios. Un animal tímido gana su primer corazón
 First aid kit ~ Botiquín
@@ -1738,3 +1738,202 @@ A little basket is floating in the river! ~ ¡Una canastita baja flotando por el
 Fish it out! ~ ¡Péscalo!
 Rosy River ~ Río Rosa
 Little baskets float down the river, behind the plaza. Go to the edge or to a bridge and fish the animal out! ~ Por el río, detrás de la plaza, bajan canastitas. ¡Acércate a la orilla o a un puente y pesca al animalito!
+Crab ~ Cangrejo
+Seagull ~ Gaviota
+Seal ~ Foca
+Flamingo ~ Flamenco
+Octopus ~ Pulpo
+Badger ~ Tejón
+Bat ~ Murciélago
+Beaver ~ Castor
+Deer ~ Venado
+Bear ~ Oso
+Lizard ~ Lagartija
+Meerkat ~ Suricata
+Armadillo ~ Armadillo
+Fennec fox ~ Zorrito del desierto
+Camel ~ Camello
+Chinchilla ~ Chinchilla
+Llama ~ Llamita
+Cock-of-the-rock ~ Gallito de las rocas
+Condor ~ Cóndor
+Puma ~ Puma
+Sunny Beach ~ Playa Soleada
+Fairy Forest ~ Bosque de las Hadas
+Golden Desert ~ Desierto Dorado
+Machu Picchu ~ Machu Picchu
+the city ~ la ciudad
+The city ~ La ciudad
+Sand, waves and 5 sea animals ~ Arena, olas y 5 animales del mar
+Tall trees, mushrooms and 5 forest animals ~ Árboles altos, honguitos y 5 animales del bosque
+Dunes, an oasis and 5 desert animals ~ Dunas, un oasis y 5 animales del desierto
+The Inca city in the clouds and 5 animals from Peru. One is a llama! ~ La ciudad inca en las nubes y 5 animales del Perú. ¡Una es una llamita!
+Sea Boutique ~ Boutique del Mar
+Forest Boutique ~ Boutique del Bosque
+Desert Boutique ~ Boutique del Desierto
+Inca Boutique ~ Boutique Inca
+Coral princess ~ Princesa de coral
+Little captain ~ Capitancita
+Hula dancer ~ Bailarina hawaiana
+Surfer ~ Surfista
+Forest elf ~ Duende del bosque
+Little mushroom ~ Honguito
+Fawn pajamas ~ Pijama de venadito
+Forest scout ~ Exploradora del bosque
+Desert princess ~ Princesa del desierto
+Little cactus ~ Cactusito
+Desert traveler ~ Viajera del desierto
+Sunshine dress ~ Vestido de sol
+Andean dress ~ Traje andino
+Poncho and chullo ~ Poncho y chullo
+Llama pajamas ~ Pijama de llamita
+Sun of the Incas ~ Sol de los incas
+Seashell crown ~ Corona de conchitas
+Sailor cap ~ Gorrito marinero
+Shell necklace ~ Collar de conchitas
+Striped swimsuit ~ Traje de baño a rayas
+Ocean pajamas ~ Pijama de olas
+Mushroom hat ~ Gorrito de hongo
+Leaf crown ~ Corona de hojas
+Acorn necklace ~ Collar de bellotas
+Leaf sweater ~ Chompita de hojas
+Toadstool costume ~ Trajecito de hongo
+Little turban ~ Turbantito
+Cactus flower hat ~ Gorrito de cactus
+Golden sun necklace ~ Collar de sol dorado
+Desert zigzag suit ~ Trajecito en zigzag
+Desert night robe ~ Túnica de noche
+Chullo with pompoms ~ Chullo con pompones
+Inca sun crown ~ Corona del sol inca
+Pompom necklace ~ Collar de pompones
+Andean blanket suit ~ Trajecito de manta andina
+Inca tunic ~ Túnica inca
+Surf party ~ Fiesta de surf
+Shell hunt ~ Caza de conchitas
+Sand castles ~ Castillos de arena
+Mushroom bounce ~ Salto en hongos
+Fireflies ~ Luciérnagas
+Sleepy bear ~ Oso dormilón
+Cactus jump ~ Salto de cactus
+Treasure dig ~ Busca el tesoro
+Tumbleweeds ~ Bolas del desierto
+Inca trail ~ Camino Inca
+Quena song ~ Canción de quena
+Condor flight ~ Vuelo del cóndor
+Hold the button to lean to the right. Let go to lean to the left. Stay in the pink zone to win points! ~ Mantén el botón para inclinarte a la derecha. Suelta para ir a la izquierda. ¡Quédate en la zona rosada para ganar puntos!
+Run and pick up the shells. A golden shell is worth 3! ~ Corre y recoge las conchitas. ¡Una dorada vale 3!
+Press the button when the star is in the middle. The highest castle wins! ~ Aprieta el botón cuando la estrella esté al medio. ¡Gana el castillo más alto!
+Press when you touch the mushroom. The higher you jump, the more points you win! ~ Aprieta cuando toques el hongo. ¡Mientras más alto saltas, más puntos ganas!
+Fireflies never stop. Run and catch them! A pink one is worth 3. ~ Las luciérnagas no paran. ¡Corre y atrápalas! Una rosada vale 3.
+Hold the button to walk to the honey. When the bear wakes up, let go! ~ Mantén el botón para caminar hasta la miel. Cuando el oso despierte, ¡suelta!
+Jump over the little cactus. They come faster and faster! You have 3 hearts. ~ Salta los cactusitos. ¡Vienen cada vez más rápido! Tienes 3 corazones.
+Press the button very fast to dig. Stop when the snake looks out of the hole! ~ Aprieta el botón muy rápido para cavar. ¡Para cuando la viborita se asome!
+Walk and do not touch the tumbleweeds. You have 3 hearts. The last one wins! ~ Camina y no toques las bolas que ruedan. Tienes 3 corazones. ¡Gana quien quede al final!
+Press when the star is in the pink zone to climb the steps. The first one at the top wins! ~ Aprieta cuando la estrella esté en la zona rosada para subir los escalones. ¡Gana quien llegue primero arriba!
+Listen to the notes and play them in the same order. Each song has one more note! ~ Escucha las notas y tócalas en el mismo orden. ¡Cada canción tiene una nota más!
+Hold the button to fly up. Let go to go down. Fly through the rings! ~ Mantén el botón para subir. Suelta para bajar. ¡Pasa por los aros!
+Walk and do not touch the tumbleweeds. You have 3 hearts. The last one wins! Use the arrows to move. ~ Camina y no toques las bolas que ruedan. Tienes 3 corazones. ¡Gana quien quede al final! Muévete con las flechas.
+Walk and do not touch the tumbleweeds. You have 3 hearts. The last one wins! Drag on the screen to move. ~ Camina y no toques las bolas que ruedan. Tienes 3 corazones. ¡Gana quien quede al final! Arrastra en la pantalla para moverte.
+Run and pick up the shells. A golden shell is worth 3! Use the arrows to move. ~ Corre y recoge las conchitas. ¡Una dorada vale 3! Muévete con las flechas.
+Run and pick up the shells. A golden shell is worth 3! Drag on the screen to move. ~ Corre y recoge las conchitas. ¡Una dorada vale 3! Arrastra en la pantalla para moverte.
+Fireflies never stop. Run and catch them! A pink one is worth 3. Use the arrows to move. ~ Las luciérnagas no paran. ¡Corre y atrápalas! Una rosada vale 3. Muévete con las flechas.
+Fireflies never stop. Run and catch them! A pink one is worth 3. Drag on the screen to move. ~ Las luciérnagas no paran. ¡Corre y atrápalas! Una rosada vale 3. Arrastra en la pantalla para moverte.
+Lean right ~ A la derecha
+Drop! ~ ¡Suelta!
+Dig! ~ ¡Cava!
+Fly up ~ Subir
+Splash! ~ ¡Splash!
+Ouch! ~ ¡Ay!
+A treasure! ~ ¡Un tesoro!
+Finished! ~ ¡Terminaste!
+Jump! ~ ¡Salta!
+Do not touch them! ~ ¡No las toques!
+Stop! The bear is looking! ~ ¡Alto! ¡El oso está mirando!
+Stop! The snake! ~ ¡Para! ¡La viborita!
+Listen... ~ Escucha...
+Your turn! {n} of {n} ~ ¡Tu turno! {0} de {1}
+{n} still playing ~ {0} siguen jugando
+{n} points ~ {0} puntos
+{n} shells ~ {0} conchitas
+{n} fireflies ~ {0} luciérnagas
+{n} digs ~ {0} paladas
+{n} songs ~ {0} canciones
+{n} rings ~ {0} aros
+Your friends can come and play too: {n} of 4 ~ Tus amigos también pueden venir a jugar: {0} de 4
+Play: {} ~ Jugar: {0*}
+{} wants to play: {} ~ {0} quiere jugar: {1}
+Your hands are busy ~ Tienes las manos ocupadas
+Back to the city ~ Volver a la ciudad
+Go to {} ~ Ir a {0*}
+Open {} ~ Abrir {0*}
+First open the {} ~ Primero abre {0*}
+{} is open! ~ ¡Ya se abrió {0*}!
+3 games to play with your friends ~ 3 juegos para jugar con tus amigos
+A shop with new outfits for you and your pets ~ Una tienda con ropa nueva para ti y tus mascotas
+It opens for everybody in your game. You have {} ~ Se abre para todos en tu partida. Tienes {0}
+For you ~ Para ti
+For pets ~ Para mascotas
+Dress your pets upstairs or at home. Families pay more! ~ Viste a tus mascotas arriba o en tu casa. ¡Las familias pagan más!
+Costumes are for everybody in your game ~ Los trajes son para todos en tu partida
+Wearing it ~ Puesto
+Wear ~ Ponerme
+Map of the zone ~ Mapa de la zona
+New places ~ Lugares nuevos
+Go ~ Ir
+Sold at {} ~ Se vende en {0*}
+Open this place at the end of the street to meet them ~ Abre este lugar al final de la calle para conocerlos
+Find them all for {} ~ Encuéntralos todos y gana {0}
+You found them all! ~ ¡Los encontraste todos!
+You found all the animals of {}! +{} ~ ¡Encontraste todos los animales de {0}! +{1}
+{n} of {n} colors. New animals and new colors give you a prize. ~ {0} de {1} colores. Los animales y colores nuevos te dan un premio.
+Note {n} ~ Nota {0}
+next to the palm trees ~ junto a las palmeras
+by the lifeguard ~ cerca del salvavidas
+near the boutique ~ cerca de la boutique
+by the shell hunt ~ cerca de las conchitas
+behind the surf party ~ detrás del surf
+next to the sand castles ~ junto a los castillos de arena
+by the sea ~ a la orilla del mar
+on the warm sand ~ en la arena tibia
+under a pine tree ~ bajo un pino
+by the old stump ~ cerca del tronco viejo
+by the fireflies ~ cerca de las luciérnagas
+behind the mushrooms ~ detrás de los hongos
+next to the sleepy bear ~ junto al oso dormilón
+in the tall trees ~ entre los árboles altos
+on the soft moss ~ en el musgo suave
+next to a cactus ~ junto a un cactus
+by the old bones ~ cerca de los huesos viejos
+by the treasure ~ cerca del tesoro
+behind the cactus jump ~ detrás del salto de cactus
+next to the tumbleweeds ~ junto a las bolas del desierto
+by the dunes ~ cerca de las dunas
+on the golden sand ~ en la arena dorada
+next to the qolle trees ~ junto a los árboles de colle
+by the stone tower ~ cerca de la apacheta
+by the quena ~ cerca de la quena
+behind the Inca trail ~ detrás del Camino Inca
+next to the condor flight ~ junto al vuelo del cóndor
+by the old walls ~ cerca de los muros antiguos
+on the green terraces ~ en los andenes verdes
+Walks sideways and waves its claws to say hi. ~ Camina de costado y mueve sus pinzas para saludar.
+Can drink salty water. ~ Puede tomar agua salada.
+Sleeps on the sand and also in the water. ~ Duerme en la arena y también en el agua.
+It is pink because of the food it eats. ~ Es rosado por la comida que come.
+Has eight arms and three hearts. ~ Tiene ocho brazos y tres corazones.
+Digs tunnels with many rooms. ~ Cava túneles con muchos cuartos.
+Sleeps upside down. ~ Duerme de cabeza.
+Builds dams with branches. It is a great builder. ~ Hace represas con ramas. Es un gran constructor.
+Its antlers fall and grow again every year. ~ Sus astas se caen y vuelven a crecer cada año.
+Sleeps almost all winter. ~ Duerme casi todo el invierno.
+Loves to warm up in the sun. ~ Le encanta calentarse al sol.
+One stands guard while the others play. ~ Uno vigila mientras los demás juegan.
+Its shell protects it like armor. ~ Su caparazón lo protege como una armadura.
+Its big ears help it stay cool. ~ Sus orejas grandes lo mantienen fresquito.
+Can live many days without water. ~ Puede vivir muchos días sin agua.
+Has the softest fur in the Andes. It takes baths in dust! ~ Tiene el pelaje más suave de los Andes. ¡Se baña en polvo!
+Hums to talk to its friends. ~ Tararea para hablar con sus amigas.
+It is the national bird of Peru. ~ Es el ave nacional del Perú.
+Can fly for hours without moving its wings. ~ Puede volar horas sin mover las alas.
+It was a sacred animal for the Incas. ~ Era un animal sagrado para los incas.
+At the end of the streets there are 4 new places: beach, forest, desert and Machu Picchu. Open them with money! Each one has 5 new animals, 3 games for you and your friends, and a shop. ~ Al final de las calles hay 4 lugares nuevos: playa, bosque, desierto y Machu Picchu. ¡Ábrelos con dinero! Cada uno tiene 5 animales nuevos, 3 juegos para ti y tus amigos, y una tienda.
