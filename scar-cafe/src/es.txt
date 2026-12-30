@@ -2063,3 +2063,34 @@ on the green grass ~ en el pasto verde
 From the old sky ~ Del cielo de antes
 These friends are not in the zones anymore, but yours stay with you ~ Estos amigos ya no salen en las zonas, pero los tuyos se quedan contigo
 At the end of the streets there are 6 new places: beach, forest, desert, Machu Picchu, the snow and the farm. Open them with money! Each one has 5 new animals, 3 games for you and your friends, and a shop. ~ Al final de las calles hay 6 lugares nuevos: playa, bosque, desierto, Machu Picchu, la nieve y la granja. ¡Ábrelos con dinero! Cada uno tiene 5 animales nuevos, 3 juegos para ti y tus amigos, y una tienda.
+{} went back to its house ~ {0} volvió a su casa
+Back to its house ~ A su casa
+Take {} back to its house ~ Lleva a {0} de vuelta a su casa
+Big back room ~ Cuarto grande de atrás
+The whole house grows to the back. More floor for furniture and space for 3 more pets ~ Toda la casa crece hacia atrás. Más piso para muebles y espacio para 3 mascotas más
+Porch with swings ~ Porche con columpios
+Two little roofs with swings by your door. Space for 1 more pet ~ Dos techitos con columpios junto a tu puerta. Espacio para 1 mascota más
+House robot ~ Robot de la casa
+Fills the bowls and cleans by itself at home ~ Llena los platos y limpia solito en casa
+Star dome ~ Domo de estrellas
+A glass dome with a telescope on the roof. Space for 2 more pets ~ Un domo de vidrio con telescopio en el techo. Espacio para 2 mascotas más
+Picnic blanket ~ Manta de picnic
+Rainbow rug ~ Alfombra arcoíris
+Cloud rug ~ Alfombra de nube
+Painting easel ~ Caballete de pintura
+Moon lamp ~ Lámpara de luna
+Study desk ~ Escritorio
+Flower screen ~ Biombo de flores
+Candy machine ~ Máquina de dulces
+Rocking horse ~ Caballito mecedor
+Dining table ~ Mesa de comedor
+Pet bunk bed ~ Litera para mascotas
+Cozy tent ~ Carpita acogedora
+Dollhouse ~ Casa de muñecas
+Cherry tree in a pot ~ Cerezo en maceta
+Arcade machine ~ Máquina de videojuegos
+Ice cream cart ~ Carrito de helados
+Golden harp ~ Arpa dorada
+Indoor fountain ~ Fuente de interior
+Princess wardrobe ~ Ropero de princesa
+Princess canopy bed ~ Cama de princesa con dosel
