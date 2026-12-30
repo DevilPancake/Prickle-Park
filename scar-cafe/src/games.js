@@ -20,7 +20,7 @@ function hallP(P,S) {
   /* alfombras en forma de nube: círculos que se juntan, con su borde blanco. Marcan cada zona sin ponerle muros */
   const cloud=(L,c)=>{ for (const [x,z,r] of L) P.push([cy(r+.1,r+.1,.016,44),'#ffffff',[x,.008,z]],[cy(r,r,.02,44),c,[x,.012,z],[0,0,0],[1,1,1],11]); };
   cloud([...CAFN,...EXP.ex1.t,...EXP.ex2.t].map(q=>[...q,1.72]),'#ffeaf3'); cloud([...EXP.ex3.t.map(q=>[...q,1.6]),[-10,9.85,1.35],[-5.95,9.85,1.2],[-7.95,7.3,1],[-7.95,12.4,1]],'#f1e8ff');
-  for (const x of [-1.5,1.5]) for (const z of [8.5,11.5]) P.push([cy(.75,.75,.02,30),'#ffeaf3',[x,.012,z],[0,0,0],[1,1,1],11]);
+  for (const x of [-1.5,1.5]) for (const z of [8.5,11.5]) P.push([cy(.95,.95,.02,30),'#ffeaf3',[x,.012,z],[0,0,0],[1,1,1],11]);
   cloud([[5.75,9.7,1.35],[7.25,9.7,1.35],[6.5,11.1,1.5],[5.75,12.5,1.35],[7.25,12.5,1.35]],'#e2f5ee');
   /* caminito de corazones: de la escalera al dormitorio */
   [[11.3,7.3,-.25],[10.8,9,-.1],[10.5,10.8,0],[10.3,12.6,.15],[9.5,14.3,.5],[8,15.6,.9],[6.2,16.1,1.2]].forEach(([x,z,r],i)=>{ flat(x,z,3.3,'#ffffff',.012,r); flat(x,z,2.7,i%2?'#ffd1e4':'#ffb3d1',.02,r); });
