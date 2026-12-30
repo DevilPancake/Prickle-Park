@@ -2160,3 +2160,4 @@ The storm is close! ~ ¡La tormenta está cerca!
 The vacuum is close! ~ ¡La aspiradora está cerca!
 Hard is for experts. It pays more! ~ El difícil es para expertos. ¡Paga más!
 The Kitty Arcade is at the end of the last street, and it is free. It has five games, each one in Normal or Hard, to play with your friends or against the game! ~ El Salón de juegos está al final de la última calle y es gratis. ¡Tiene cinco juegos, cada uno en Normal o Difícil, para jugar con tus amigos o contra el juego!
+No more prizes today. Play for fun! ~ Ya no hay más premios hoy. ¡Juega por diversión!
