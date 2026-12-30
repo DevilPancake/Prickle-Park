@@ -2022,3 +2022,11 @@ A horse with wings from the old stories of Greece. ~ Un caballo con alas de los 
 At the end of the streets there are 6 new places: beach, forest, desert, Machu Picchu, the snow and the clouds. Open them with money! Each one has 5 new animals, 3 games for you and your friends, and a shop. ~ Al final de las calles hay 6 lugares nuevos: playa, bosque, desierto, Machu Picchu, la nieve y las nubes. ¡Ábrelos con dinero! Cada uno tiene 5 animales nuevos, 3 juegos para ti y tus amigos, y una tienda.
 Baskets with little animals float down the river. Get close and fish them out! Press the button when the star is in the pink part. ~ Por el río bajan canastas con animalitos. ¡Acércate y péscalas! Aprieta el botón cuando la estrella esté en lo rosado.
 Pull! ~ ¡Jala!
+Get close to a healthy pet, open More and put on the leash. You can walk with 3 pets at the same time, and your hands are free! ~ Acércate a una mascota sana, abre Más y ponle la correa. ¡Puedes pasear con 3 a la vez y con las manos libres!
+Put on the leash ~ Poner correa
+Take off the leash ~ Quitar la correa
+Take off leash ~ Quitar correa
+Needs food and water first ~ Primero necesita comer y beber
+You can walk with 3 pets ~ Puedes pasear con 3 mascotas
+{} is hungry and went home ~ {0} tiene hambre y volvió a casa
+Cuddle {} ~ Acariciar a {0}
