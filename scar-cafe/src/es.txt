@@ -2161,3 +2161,42 @@ The vacuum is close! ~ ¡La aspiradora está cerca!
 Hard is for experts. It pays more! ~ El difícil es para expertos. ¡Paga más!
 The Kitty Arcade is at the end of the last street, and it is free. It has five games, each one in Normal or Hard, to play with your friends or against the game! ~ El Salón de juegos está al final de la última calle y es gratis. ¡Tiene cinco juegos, cada uno en Normal o Difícil, para jugar con tus amigos o contra el juego!
 No more prizes today. Play for fun! ~ Ya no hay más premios hoy. ¡Juega por diversión!
+Big heart ~ Corazón grande
+Big heart 1 ~ Corazón grande 1
+Big heart 2 ~ Corazón grande 2
+Strawberry love ~ Fresita
+Strawberry love 1 ~ Fresita 1
+Strawberry love 2 ~ Fresita 2
+Happy cat ~ Gatito feliz
+Happy cat 1 ~ Gatito feliz 1
+Happy cat 2 ~ Gatito feliz 2
+Sweet bear ~ Osito dulce
+Sweet bear 1 ~ Osito dulce 1
+Sweet bear 2 ~ Osito dulce 2
+Rainbow friends ~ Arcoíris de amigos
+Rainbow friends 1 ~ Arcoíris de amigos 1
+Rainbow friends 2 ~ Arcoíris de amigos 2
+Butterfly wings 1 ~ Alas de mariposa 1
+Butterfly wings 2 ~ Alas de mariposa 2
+Sun and moon ~ Sol y luna
+Sun and moon 1 ~ Sol y luna 1
+Sun and moon 2 ~ Sol y luna 2
+Two swans ~ Dos cisnes
+Two swans 1 ~ Dos cisnes 1
+Two swans 2 ~ Dos cisnes 2
+Together you make a heart! ~ ¡Juntos forman un corazón!
+Together you make a strawberry! ~ ¡Juntos forman una fresa!
+Together you make a cat! ~ ¡Juntos forman un gatito!
+Together you make a bear! ~ ¡Juntos forman un osito!
+Together you make a rainbow! ~ ¡Juntos forman un arcoíris!
+Together you make a butterfly! ~ ¡Juntos forman una mariposa!
+Together you make the sun and the moon! ~ ¡Juntos forman el sol y la luna!
+Together the two swans make a heart! ~ ¡Juntos, los dos cisnes forman un corazón!
+Duo pose ~ Pose en dúo
+Put on the same duo outfit first ~ Primero pónganse el mismo traje en dúo
+Duo outfits ~ Ropa en dúo
+All the outfits ~ Todos los trajes
+Outfit 1 ~ Traje 1
+Outfit 2 ~ Traje 2
+Each one wears half of a picture. Stand side by side with a friend and the picture is complete! You buy both outfits together. ~ Cada uno lleva la mitad de un dibujo. ¡Ponte al lado de un amigo y el dibujo se completa! Los dos trajes se compran juntos.
+Wear a duo outfit with a friend: each one has half of a picture. Side by side, or holding hands, you complete it. Press Friends and choose Duo pose! ~ Ponte un traje en dúo con un amigo: cada uno tiene la mitad de un dibujo. Lado a lado, o de la mano, lo completan. ¡Aprieta Amigos y elige Pose en dúo!
