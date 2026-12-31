@@ -2209,9 +2209,7 @@ A little place made with love ~ Un lugarcito hecho con amor
 All the candles are lit! Make a wish together ~ ¡Todas las velitas están prendidas! Pidan un deseo juntos
 Go to our corner ~ Ir a nuestro rincón
 Behind the park pond there is a path of pink trees. It leads to our corner. Light the candles together! ~ Detrás de la laguna del parque hay un camino de árboles rosados. Lleva a nuestro rincón. ¡Prendan juntos las velitas!
-Animal garden ~ Jardín de animalitos
 Animals ~ Animalitos
-Places for your favorite animals ~ Lugares para tus animalitos favoritos
 Duck pond ~ Laguna de patos
 Bunny garden ~ Huerto de conejitos
 Seal bay ~ Bahía de focas
@@ -2266,7 +2264,6 @@ Make things by hand ~ Hacer cosas a mano
 Little stand ~ Puestecito
 Your stand ~ Tu puestecito
 Calm it down ~ Calmarlo
-Go to the animal garden ~ Ir al jardín de animalitos
 Open: {} ~ Abrir: {0^}
 A {s} is nervous. Calm it down ~ {0#^} tiene nervios. Dale calma
 A {s} has a present for you ~ {0#^} tiene un regalito para ti
@@ -2351,16 +2348,20 @@ It is empty. Choose something from your basket. ~ Está vacío. Elige algo de tu
 Your basket ~ Tu canasta
 Put 1 ~ Poner 1
 Put all ~ Poner todo
-Your basket is empty. The animals of your garden have presents for you. ~ Tu canasta está vacía. Los animalitos de tu jardín tienen regalitos para ti.
+Your basket is empty. The animals next to your house have presents for you. ~ Tu canasta está vacía. Los animalitos al lado de tu casa tienen regalitos para ti.
 Mix the presents of two animals to make something that costs more at your stand. ~ Junta los regalitos de dos animales para hacer algo que se vende más caro en tu puestecito.
 Make it ~ Hacerlo
-Touch a place to go there. ~ Toca un lugar para ir.
 Each place has 5 animals that give you something every day, and you can leave one of your pets in charge. Rarer animals cost more. ~ En cada lugar viven 5 animalitos que te dan algo todos los días, y puedes dejar a una mascota a cargo. Mientras más raro el animal, más cuesta.
 presents from your animals ~ regalitos de tus animales
 things sold at your stand ~ cosas vendidas en tu puestecito
 at your stand ~ en tu puestecito
-Next to your house there is an arch to the animal garden. Each place has 5 animals that give you presents. Sell them at your little stand, in front of the shelter! ~ Al lado de tu casita hay un arco al jardín de animalitos. En cada lugar viven 5 animales que te dan regalitos. ¡Véndelos en tu puestecito, frente al refugio!
 Left ~ Izquierda
 Up ~ Arriba
 Right ~ Derecha
 Down ~ Abajo
+Next to your house there is room for 14 places. Each one has 5 animals that give you presents. Sell them at your little stand, in front of the shelter! ~ Al lado de tu casita hay espacio para 14 lugares. En cada uno viven 5 animales que te dan regalitos. ¡Véndelos en tu puestecito, frente al refugio!
+Only the owner of the house can do that ~ Solo el dueño de la casa puede hacer eso
+Go there ~ Ir ahí
+Every house gets one, with its own animals ~ Todas las casitas lo tienen, cada una con sus animalitos
+Only the owner of this house can put a pet in charge. ~ Solo el dueño de esta casa puede poner una mascota a cargo.
+The animals next to your house have presents for you. ~ Los animalitos al lado de tu casa tienen regalitos para ti.

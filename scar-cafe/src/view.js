@@ -200,7 +200,7 @@ const HAB3={ den:()=>[[sp(.5,18,12),'#c9a184',[0,.2,-.1],[0,0,0],[1,.95,.75]],[s
 const UNDX={}, LEGX={}, LHX={}, WNGX={}, PACX={}, PACY={}, LIDX={}, gPet={};
 /* bebés: cabezones, pastel, con chupón, rulito y pañal. Viejitos: canas, lentes, cejas y barbita blancas, y chalina tejida */
 function petGeo(s,c,b,ag=0) {
-  const id=s+c+b+'.'+ag; if (gPet[id]) return gPet[id]; const mix=(h,t,k)=>'#'+col(h).lerp(col(t),k).getHexString(), [A,W,Q]=(DYES[c>>2]&&DYES[c>>2][2]?DYES[c>>2].slice(2):COAT[s][c%4]).map((h,i)=>ag===1?mix(h,'#fff6fa',[.3,.3,.22][i]):ag===2?mix(h,['#ece7ee','#ffffff','#bcb4c4'][i],[.46,.6,.42][i]):h), bc=BOWC[b%6], D=PB[s], pk='#ffa9c6', k2=[-1,1];
+  const id=s+c+b+'.'+ag+(LODM?'L':''); if (gPet[id]) return gPet[id]; const mix=(h,t,k)=>'#'+col(h).lerp(col(t),k).getHexString(), [A,W,Q]=(DYES[c>>2]&&DYES[c>>2][2]?DYES[c>>2].slice(2):COAT[s][c%4]).map((h,i)=>ag===1?mix(h,'#fff6fa',[.3,.3,.22][i]):ag===2?mix(h,['#ece7ee','#ffffff','#bcb4c4'][i],[.46,.6,.42][i]):h), bc=BOWC[b%6], D=PB[s], pk='#ffa9c6', k2=[-1,1];
   /* cabeza: ojazos con brillo y pestañas, mejillas y naricita */
   const eye=(x,y,z,q=1)=>k2.flatMap(k=>[[sp(.046*q,18,14),'#33202e',[k*x,y,z],[0,k*.32,0],[.95,1.25,.62]],[sp(.018*q),'#ffffff',[k*x+.012,y+.022,z+.027*q],[0,0,0],[1,1.1,.5]],[sp(.009*q),'#ffffff',[k*x-.013,y-.02,z+.029*q],[0,0,0],[1,1,.5]],[sp(.036*q),'#ff9dbb',[k*(x+.045),y-.066,z-.02],[0,k*.55,0],[1,.6,.4]],...[0,1].map(j=>[rb(.034,.01,.01,.004),'#33202e',[k*(x+.042+j*.006),y+.03+j*.022,z-.004],[0,0,k*(.35+j*.35)]])]);
   const H=[], B=[], L=[], T=[]; let hr=[.2,.182,.18];
@@ -506,7 +506,7 @@ function tree(x,z,s,c,sd) { return treeP(x,z,s,c,sd); }
 const gKey=u=>u.garden?'1':'0';
 function buildGarden(up) { const rose=up.garden;
   if (GARD.children) purge(GARD); GARD=new T3.Group(); GARD.key=gKey(up); SC.add(GARD); const P=[], DX=DOORX; swayers=[];
-  const gr=sm(merge([[new T3.CircleGeometry(125,48),'#a6dc9c',[0,-.16,-44],[-1.5708,0,0],[1,1,1],1]]),MAT); gr.receiveShadow=true; GARD.add(gr);
+  const gr=sm(merge([[new T3.CircleGeometry(168,56),'#a6dc9c',[0,-.16,-44],[-1.5708,0,0],[1,1,1],1]]),MAT); gr.receiveShadow=true; GARD.add(gr);
   P.push(...kd(4,[[rb(2.3,.06,11.6,.02),'#ffdbe0',[DX,-.13,-10.9]],[rb(DX-YARD.b+.6,.06,1.6,.02),'#ffdbe0',[(DX+YARD.b-.3)/2,-.135,GATEZ]]]),...edgeZ(DX,1.2,-16,-5.6,z=>Math.abs(z-GATEZ)<.85?1:0)); for (let i=0;i<20;i++) P.push([cy(.32,.34,.05,14),i%2?'#ffd0dd':'#fff6f0',[DX+(hash(i,1,1)-.5)*1.3,-.08,-5.8-i*.5]]);
   /* cerquita blanca */
   for (let i=-55;i<=55;i++) if (Math.abs(i*.8-DX)>1.5&&Math.abs(i*.8-14.3)>1.1&&Math.abs(i*.8+15.2)>1.1) P.push([rb(.24,.8,.07,.03),'#ffffff',[i*.8,.24,-16]],[sp(.12,8,6),'#ffffff',[i*.8,.64,-16],[0,0,0],[1,1,.35]]); P.push(...[.42,.08].flatMap(y=>[[-44.4,-16.3],[-14.1,DX-1.6],[DX+1.6,13.2],[15.4,44.4]].map(([a,b])=>[bx(b-a,.08,.06),'#ffffff',[(a+b)/2,y,-16.03]])),...[[14.3],[-15.2]].flatMap(([x])=>[-1,1].flatMap(k=>[[cy(.09,.1,1.3,10),'#c9a8ef',[x+k*1.1,.5,-16]],[sp(.17),'#ffd34d',[x+k*1.1,1.25,-16]]])),...[-1,1].flatMap(k=>[[cy(.12,.14,1.7,12),'#ff8fbe',[DX+k*1.6,.7,-16]],[sp(.24,14,10),'#ffd34d',[DX+k*1.6,1.65,-16]]]));
@@ -514,7 +514,7 @@ function buildGarden(up) { const rose=up.garden;
   for (let i=0;i<10;i++) { const x=(i-5)*3.3-2; if (Math.abs(x-DX)<1.9||x<-11.5) continue; P.push(...bushP(x,-.12,-6.1,.46,i)); }
   if (rose) { for (let i=0;i<9;i++) { const a=Math.PI*i/8; P.push([sp(.34,12,9),'#7cc78c',[DX+Math.cos(a)*1.55,1.1+Math.sin(a)*1.7,-7.8]]); for (let j=0;j<4;j++) P.push([sp(.13,10,8),['#ff5f93','#ff9ec4','#ffffff'][(i+j)%3],[DX+Math.cos(a)*1.55+(hash(i,j,1)-.5)*.6,1.1+Math.sin(a)*1.7+(hash(i,j,2)-.5)*.5,-7.5]]); } for (const k of [-1,1]) P.push([cy(.07,.07,1.4,8),'#ffffff',[DX+k*1.55,.5,-7.8]]); { const x=DX+4; P.push([cy(1.05,1.15,.3,26),'#fff0f7',[x,-.02,-8]],[cy(.95,.95,.32,26),'#a9e4f5',[x,0,-8]],[cy(.14,.2,1,14),'#fff0f7',[x,.5,-8]],[cy(.5,.15,.18,20),'#ffd0e2',[x,1,-8]],...bolt(x,1.35,-8.02,2.6,'#ff7fb5')); } for (let i=0;i<90;i++) { const x=hash(i,1,5)*25-13, z=-6-hash(i,2,5)*.5; if (Math.abs(x-DX)<1.9) continue; P.push([sp(.26,9,7),'#7cc78c',[x,.12,z]],[sp(.13,9,7),['#ff5f93','#ff9ec4','#ffffff','#ffc7a8'][i%4],[x,.36,z+.14]],[sp(.1,9,7),['#ff5f93','#ff9ec4','#ffffff'][i%3],[x+.18,.26,z+.2]]); } }
   GARD.add(meshZ(P,true,10));
-  const H=[]; for (let i=0;i<34;i++) { const a=-Math.PI*2*(i+.5)/34, q=88; H.push([sp(15+hash(i,1,1)*8,16,10),['#bfe6c4','#cfe9d6','#d9d3f0','#f3cfe0'][i%4],[Math.cos(a)*q,-4.5,Math.sin(a)*q*1.24-55],[0,0,0],[1.5,.62,1]]); } const h=mesh(H); h.castShadow=false; GARD.add(h);
+  const H=[]; for (let i=0;i<34;i++) { const a=-Math.PI*2*(i+.5)/34, q=88; H.push([sp(15+hash(i,1,1)*8,16,10),['#bfe6c4','#cfe9d6','#d9d3f0','#f3cfe0'][i%4],((x,z)=>z>-60&&Math.abs(x)>35?[x+Math.sign(x)*90,-4.5,z>0?z+26:z]:[x,-4.5,z])(Math.cos(a)*q,Math.sin(a)*q*1.24-55),[0,0,0],[1.5,.62,1]]); } const h=mesh(H); h.castShadow=false; GARD.add(h);
   for (let i=0;i<4;i++) { const g=new T3.Group(); const c=['#ff7fb0','#c39bf0','#ffd34d','#ffffff'][i]; for (const k of [-1,1]) { const w=sm(new T3.CircleGeometry(.11,10),new T3.MeshBasicMaterial({color:c,side:T3.DoubleSide})); w.geometry.translate(k*.1,0,0); w.rotation.x=-1.2; g.add(w); g['w'+k]=w; } g.i=i; GARD.add(g); swayers.push(g); }
   /* pétalos que caen */
   const n=120, a=new Float32Array(n*3); for (let i=0;i<n;i++) { a[i*3]=rnd(-20,25); a[i*3+1]=rnd(0,5); a[i*3+2]=rnd(-13,-5.6); } const pg=new T3.BufferGeometry(); pg.setAttribute('position',new T3.BufferAttribute(a,3)); GARD.pet=new T3.Points(pg,new T3.PointsMaterial({color:'#ff9ec8',size:.13})); GARD.add(GARD.pet);
@@ -735,7 +735,7 @@ function buildTown() {
   const GR='#b2e2a6', bed=(x,z,w,d)=>P.push([rb(w*2+.24,.1,d*2+.24,.04),'#ffffff',[x,-.015,z]],[rb(w*2,.1,d*2,.04),GR,[x,.012,z],[0,0,0],[1,1,1],1]); for (const k of [-1,1]) { for (const z of [-45.7,-50.4,-55.8]) bed(k*9.4,z,1,1.15); bed(k*6.4,-61.7,3.9,2.7); }
   for (const [x,z] of TREES) if (paved(x,z)&&Math.abs(x)>11) P.push([cy(.56,.56,.09,26),'#ffffff',[x,-.015,z]],[cy(.47,.47,.1,26),GR,[x,.0,z],[0,0,0],[1,1,1],1]);
   /* matitas de pasto y flores, solo en el pasto */
-  const lawn=(x,z,m=.35)=>!(paved(x,z,m)||z>-16.4&&x>-14&&x<13.2&&(z>-5.4||x>YARD.a-.3&&x<YARD.b+.3)||z>-1.2||TOWN.some(b=>inB(b,{x,z},.5))||HX.some(q=>Math.abs(x-q)<6.2)&&z<-1&&z>-15.8||Object.values(MG).some(q=>Math.abs(x-q.bx[0])<q.bx[2]+m&&Math.abs(z-q.bx[1])<(q.bx[3]||q.bx[2])+m)||Math.abs(z-rivZ(x))<RVH+.75+m||onBrd(x,z,.5));
+  const lawn=(x,z,m=.35)=>!(paved(x,z,m)||z>-16.4&&x>-14&&x<13.2&&(z>-5.4||x>YARD.a-.3&&x<YARD.b+.3)||z>-16.2&&Math.abs(x)>15.4||z>-1.2||TOWN.some(b=>inB(b,{x,z},.5))||HX.some(q=>Math.abs(x-q)<6.2)&&z<-1&&z>-15.8||Object.values(MG).some(q=>Math.abs(x-q.bx[0])<q.bx[2]+m&&Math.abs(z-q.bx[1])<(q.bx[3]||q.bx[2])+m)||Math.abs(z-rivZ(x))<RVH+.75+m||onBrd(x,z,.5));
   for (let i=0;i<1180;i++) { const x=(hash(i,5,1)-.5)*87, z=-110.4+hash(i,6,2)*114; if (!lawn(x,z)) continue; const c=['#8fd08f','#a3dba0','#7cc484'][i%3]; for (let j=0;j<3;j++) P.push([cn(.032,.2+hash(i,j,4)*.12,3),c,[x+(j-1)*.07,.04,z+(j%2)*.05],[(j-1)*.1,0,(1-j)*.35],[1,1,1],5]); if (i%3===0&&z<-29) P.push([cy(.012,.012,.2,4),'#7cc78c',[x+.2,.08,z]],[sp(.09,7,5),['#ff8fbe','#ffffff','#ffd86b','#c9a8ef'][(i/3|0)%4],[x+.2,.2,z],[0,0,0],[1,.7,1]]); }
   /* bancas, faroles y autos */
   for (const [x,z] of BENCH) P.push(box(1.6,.09,.5,'#ff9ec4',x,.42,z,.03),box(1.6,.5,.08,'#ff9ec4',x,.72,z-.24,.03),...[-1,1].map(k=>box(.08,.42,.45,'#ffffff',x+k*.65,.21,z,.03)));
@@ -749,7 +749,7 @@ function buildTown() {
   BUSHES.forEach(([x,z,r],i)=>{ if (z<-10) P.push(...bushP(x,0,z,r,i,['#ff7fb0','#ffffff','#ffd34d'][i%3])); });
   riverP(P); parkP(P); parkSigns(TOWNG);
   /* el borde del mundo: seto florido con cerquita, todo alrededor */
-  const E=[], hedge=(x,z)=>{ E.push([ballG(.95,(x*3+z)|0,1),leafC(0,-.4,1.5),[x,.45,z],[0,x,0],[1.15,1,1.15],5],...flowL(x+.2,1.35,z+(z<-70?.55:z>4?-.4:.3),['#ff7fb0','#ffffff','#ffd34d','#c39bf0'][Math.abs(x*3+z|0)%4],2.4)); }; for (let x=-45;x<=45;x+=1.7) { if (Math.abs(x)>2.9) hedge(x,-112.2); if (x<-14.6||x>13.6) hedge(x,5.7); } for (let z=-110.6;z<5;z+=1.7) { if (Math.abs(z-rivZ(-45))>3.4) hedge(-45,z); if (Math.abs(z-rivZ(45))>3.4) hedge(45,z); }
+  const E=[], hedge=(x,z)=>{ E.push([ballG(.95,(x*3+z)|0,1),leafC(0,-.4,1.5),[x,.45,z],[0,x,0],[1.15,1,1.15],5],...flowL(x+.2,1.35,z+(z<-70?.55:z>4?-.4:.3),['#ff7fb0','#ffffff','#ffd34d','#c39bf0'][Math.abs(x*3+z|0)%4],2.4)); }; for (let x=-45;x<=45;x+=1.7) { if (Math.abs(x)>2.9) hedge(x,-112.2); } for (let z=-110.6;z<-16.2;z+=1.7) { if (Math.abs(z-rivZ(-45))>3.4) hedge(-45,z); if (Math.abs(z-rivZ(45))>3.4) hedge(45,z); }
   TOWNG.add(meshZ(P,true),meshZ(E,true));
   for (const b of TOWN) { const g=makeBuilding(b); BLD.push(g); TOWNG.add(g); }
   /* árboles: cuatro modelos repetidos */
