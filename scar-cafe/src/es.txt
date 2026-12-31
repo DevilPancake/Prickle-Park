@@ -2209,3 +2209,158 @@ A little place made with love ~ Un lugarcito hecho con amor
 All the candles are lit! Make a wish together ~ ¡Todas las velitas están prendidas! Pidan un deseo juntos
 Go to our corner ~ Ir a nuestro rincón
 Behind the park pond there is a path of pink trees. It leads to our corner. Light the candles together! ~ Detrás de la laguna del parque hay un camino de árboles rosados. Lleva a nuestro rincón. ¡Prendan juntos las velitas!
+Animal garden ~ Jardín de animalitos
+Animals ~ Animalitos
+Places for your favorite animals ~ Lugares para tus animalitos favoritos
+Duck pond ~ Laguna de patos
+Bunny garden ~ Huerto de conejitos
+Seal bay ~ Bahía de focas
+Flamingo lagoon ~ Laguna de flamencos
+Honey forest ~ Bosque de miel
+Beaver river ~ Río de castores
+Camel oasis ~ Oasis de camellos
+Crystal burrows ~ Madrigueras de cristal
+Llama terrace ~ Andén de llamitas
+Chinchilla cave ~ Cueva de chinchillas
+Reindeer woods ~ Bosque de renos
+Snow fox den ~ Guarida del zorro de nieve
+Cow meadow ~ Pradera de vaquitas
+Goat dairy ~ Quesería de cabritas
+Look for eggs ~ Buscar huevitos
+Dig for carrots ~ Cavar zanahorias
+Play ball ~ Jugar a la pelota
+Dance together ~ Bailar juntos
+Rub its tummy ~ Rascarle la pancita
+Help with the dam ~ Ayudar con la represa
+Brush its hair ~ Cepillarle el pelo
+Look for crystals ~ Buscar cristales
+Comb its wool ~ Peinarle la lana
+Sand bath ~ Baño de arena
+Follow the tracks ~ Seguir las huellitas
+Look for berries ~ Buscar bayas
+Milk with a song ~ Ordeñar cantando
+Play and make cheese ~ Jugar y hacer queso
+Duck egg ~ Huevo de pato
+Carrot ~ Zanahoria
+Pearl ~ Perla
+Pink feather ~ Pluma rosada
+Honey ~ Miel
+Wood ~ Madera
+Golden hair ~ Pelo dorado
+Crystal ~ Cristal
+Colorful wool ~ Lana de colores
+Soft fluff ~ Pelusita suave
+Fallen antler ~ Asta caída
+Frozen berry ~ Baya helada
+Goat cheese ~ Queso de cabra
+Milk ~ Leche
+Carrot cake ~ Torta de zanahoria
+Pearl necklace ~ Collar de perlas
+Honey basket ~ Canasta de miel
+Desert lamp ~ Lámpara del desierto
+Llama plush ~ Peluche de llamita
+Winter wreath ~ Corona de invierno
+Cheesecake ~ Pastel de queso
+Handmade things ~ Cosas hechas a mano
+Make things by hand ~ Hacer cosas a mano
+Little stand ~ Puestecito
+Your stand ~ Tu puestecito
+Calm it down ~ Calmarlo
+Go to the animal garden ~ Ir al jardín de animalitos
+Open: {} ~ Abrir: {0^}
+A {s} is nervous. Calm it down ~ {0#^} tiene nervios. Dale calma
+A {s} has a present for you ~ {0#^} tiene un regalito para ti
+You can open a new place here ~ Aquí puedes abrir un lugar nuevo
+The basket is full ~ La canasta está llena
+You need more things from the animals ~ Te faltan cosas de los animalitos
+The stand is full ~ El puestecito está lleno
+There is nothing left ~ Ya no queda nada
+A friend was faster! It already gave its present today ~ ¡Te ganaron! Ya dio su regalito de hoy
+That pet is busy now ~ Esa mascota está ocupada ahora
+There is no free space for the other pet ~ No hay espacio libre para la otra mascota
+There is no free space at home or in the shelter ~ No hay espacio libre en tu casa ni en el refugio
+{} opened the {}! ~ ¡{0} abrió: {1^}!
+{} is now in charge of the {}! ~ ¡{0} quedó a cargo: {1^}!
+{} is better at helping now! Level {n} ~ ¡{0} ahora ayuda mejor! Nivel {1}
+{} went back to your house ~ {0} volvió a tu casa
+{} went back to the shelter ~ {0} volvió al refugio
+Your stand: +{} ~ Tu puestecito: +{0}
+Duck egg x{n} ~ Huevo de pato x{0}
+Carrot x{n} ~ Zanahoria x{0}
+Pearl x{n} ~ Perla x{0}
+Pink feather x{n} ~ Pluma rosada x{0}
+Honey x{n} ~ Miel x{0}
+Wood x{n} ~ Madera x{0}
+Golden hair x{n} ~ Pelo dorado x{0}
+Crystal x{n} ~ Cristal x{0}
+Colorful wool x{n} ~ Lana de colores x{0}
+Soft fluff x{n} ~ Pelusita suave x{0}
+Fallen antler x{n} ~ Asta caída x{0}
+Frozen berry x{n} ~ Baya helada x{0}
+Goat cheese x{n} ~ Queso de cabra x{0}
+Milk x{n} ~ Leche x{0}
+Carrot cake x{n} ~ Torta de zanahoria x{0}
+Pearl necklace x{n} ~ Collar de perlas x{0}
+Honey basket x{n} ~ Canasta de miel x{0}
+Desert lamp x{n} ~ Lámpara del desierto x{0}
+Llama plush x{n} ~ Peluche de llamita x{0}
+Winter wreath x{n} ~ Corona de invierno x{0}
+Cheesecake x{n} ~ Pastel de queso x{0}
+It is nervous. Touch it softly when the heart is in the pink part ~ Tiene nervios. Toca suavecito cuando el corazón esté en la parte rosada
+Press when it is in the pink part ~ Presiona cuando esté en la parte rosada
+A little later ~ Un poquito después
+A little sooner ~ Un poquito antes
+Pet softly ~ Acariciar suave
+Now! ~ ¡Ahora!
+Nice! ~ ¡Bien!
+Great! ~ ¡Genial!
+It trusts you now! ~ ¡Ya confía en ti!
+From now on it has a present for you every day ~ Desde ahora tiene un regalito para ti cada día
+Perfect! It is so happy ~ ¡Perfecto! Está muy feliz
+Very good! ~ ¡Muy bien!
+Good! It liked it ~ ¡Bien! Le gustó
+Slide your finger over it, slowly and softly ~ Pasa el dedo por encima, despacito y suave
+Softer, please! ~ ¡Más suave, por favor!
+It loves it! ~ ¡Le encanta!
+Brush here ~ Cepilla aquí
+Look at its steps ~ Mira sus pasos
+Your turn! ~ ¡Te toca!
+There are 3 hidden. Warm means there is one next to it ~ Hay 3 escondidos. Tibio quiere decir que hay uno al lado
+Tries left: ~ Intentos:
+Warm ~ Tibio
+Cold ~ Frío
+Look here {n} ~ Buscar aquí {0}
+Press the logs from the shortest to the longest ~ Presiona los troncos del más corto al más largo
+That one is still too long ~ Ese todavía es muy largo
+Log {n} ~ Tronco {0}
+Tomorrow ~ Mañana
+{}. Each one gives you some every day ~ {0^}. Cada uno te da un poco todos los días
+5 animals live here. You can put one of your pets in charge ~ Aquí viven 5 animalitos. Puedes dejar a una de tus mascotas a cargo
+It is for everybody in your game. You have {} ~ Vale para todos en tu partida. Tienes {0}
+In charge ~ A cargo
+It is the same kind of animal, so it helps even more! ~ ¡Es del mismo tipo de animal, así que ayuda más!
+In the afternoon it calms them down and brings you some presents ~ Por la tarde los calma y te junta algunos regalitos
+Take it back ~ Traerla de vuelta
+Choose a pet. In the afternoon it calms them down and brings you presents. It takes care of itself here. ~ Elige una mascota. Por la tarde los calma y te junta regalitos. Aquí se cuida sola.
+You need a healthy, grown pet with its vet steps done, from your house or the shelter. ~ Necesitas una mascota sana y adulta, con sus pasos del veterinario listos, de tu casa o del refugio.
+Helps more ~ Ayuda más
+Put things here. People come by during the day and buy them, even when you are not here. ~ Pon cosas aquí. Durante el día pasa gente y las compra, aunque no estés.
+On the stand: {n} of {n} ~ En el puestecito: {0} de {1}
+Take back ~ Sacar
+It is empty. Choose something from your basket. ~ Está vacío. Elige algo de tu canasta.
+Your basket ~ Tu canasta
+Put 1 ~ Poner 1
+Put all ~ Poner todo
+Your basket is empty. The animals of your garden have presents for you. ~ Tu canasta está vacía. Los animalitos de tu jardín tienen regalitos para ti.
+Mix the presents of two animals to make something that costs more at your stand. ~ Junta los regalitos de dos animales para hacer algo que se vende más caro en tu puestecito.
+Make it ~ Hacerlo
+Touch a place to go there. ~ Toca un lugar para ir.
+Each place has 5 animals that give you something every day, and you can leave one of your pets in charge. Rarer animals cost more. ~ En cada lugar viven 5 animalitos que te dan algo todos los días, y puedes dejar a una mascota a cargo. Mientras más raro el animal, más cuesta.
+presents from your animals ~ regalitos de tus animales
+things sold at your stand ~ cosas vendidas en tu puestecito
+at your stand ~ en tu puestecito
+Next to your house there is an arch to the animal garden. Each place has 5 animals that give you presents. Sell them at your little stand, in front of the shelter! ~ Al lado de tu casita hay un arco al jardín de animalitos. En cada lugar viven 5 animales que te dan regalitos. ¡Véndelos en tu puestecito, frente al refugio!
+Left ~ Izquierda
+Up ~ Arriba
+Right ~ Derecha
+Down ~ Abajo
