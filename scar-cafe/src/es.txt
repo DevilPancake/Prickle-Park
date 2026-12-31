@@ -2200,3 +2200,12 @@ Outfit 1 ~ Traje 1
 Outfit 2 ~ Traje 2
 Each one wears half of a picture. Stand side by side with a friend and the picture is complete! You buy both outfits together. ~ Cada uno lleva la mitad de un dibujo. ¡Ponte al lado de un amigo y el dibujo se completa! Los dos trajes se compran juntos.
 Wear a duo outfit with a friend: each one has half of a picture. Side by side, or holding hands, you complete it. Press Friends and choose Duo pose! ~ Ponte un traje en dúo con un amigo: cada uno tiene la mitad de un dibujo. Lado a lado, o de la mano, lo completan. ¡Aprieta Amigos y elige Pose en dúo!
+Our corner ~ Nuestro rincón
+You and me ~ Tú y yo
+Light a candle ~ Prender una velita
+Look at the photo ~ Mirar la foto
+The photo of the altar ~ La foto del altar
+A little place made with love ~ Un lugarcito hecho con amor
+All the candles are lit! Make a wish together ~ ¡Todas las velitas están prendidas! Pidan un deseo juntos
+Go to our corner ~ Ir a nuestro rincón
+Behind the park pond there is a path of pink trees. It leads to our corner. Light the candles together! ~ Detrás de la laguna del parque hay un camino de árboles rosados. Lleva a nuestro rincón. ¡Prendan juntos las velitas!
