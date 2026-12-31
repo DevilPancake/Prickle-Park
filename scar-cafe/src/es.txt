@@ -2332,7 +2332,6 @@ That one is still too long ~ Ese todavía es muy largo
 Log {n} ~ Tronco {0}
 Tomorrow ~ Mañana
 {}. Each one gives you some every day ~ {0^}. Cada uno te da un poco todos los días
-5 animals live here. You can put one of your pets in charge ~ Aquí viven 5 animalitos. Puedes dejar a una de tus mascotas a cargo
 It is for everybody in your game. You have {} ~ Vale para todos en tu partida. Tienes {0}
 In charge ~ A cargo
 It is the same kind of animal, so it helps even more! ~ ¡Es del mismo tipo de animal, así que ayuda más!
@@ -2361,7 +2360,6 @@ Down ~ Abajo
 Only the owner of the house can do that ~ Solo el dueño de la casa puede hacer eso
 Go there ~ Ir ahí
 Only the owner of this house can put a pet in charge. ~ Solo el dueño de esta casa puede poner una mascota a cargo.
-Next to your house there is room for 14 places. Each one has 5 animals that drop things on the ground. Pick them up and sell them at your little stand, in front of the shelter! ~ Al lado de tu casita hay espacio para 14 lugares. En cada uno viven 5 animalitos que sueltan cositas en el suelo. ¡Recógelas y véndelas en tu puestecito, frente al refugio!
 These places are only yours. The animals drop something every day. You or your pet in charge pick it up. Rarer animals cost more. ~ Estos lugares son solo tuyos. Los animalitos sueltan algo todos los días y lo recoges tú o tu mascota a cargo. Mientras más raro el animal, más cuesta.
 It will be only yours, next to your house ~ Será solo tuyo, al lado de tu casa
 {}. Each animal drops it on the ground every day. Walk over it to get it ~ {0*}. Cada animalito lo suelta en el suelo todos los días. Pasa por encima para recogerlo
@@ -2374,3 +2372,18 @@ On the ground: {}. Walk over it ~ En el suelo: {0*}. Pasa por encima
 Play with a {s} and it drops more things ~ Juega con {0#} y suelta más cositas
 {}'s stand: +{} ~ Puesto de {0}: +{1}
 {}'s stand ~ Puesto de {0}
+Next to your house there is room for 14 places. They start empty: bring up to 5 of your animals to each one. They drop things on the ground. Pick them up and sell them at your little stand, in front of the shelter! ~ Al lado de tu casita hay espacio para 14 lugares. Empiezan vacíos: lleva hasta 5 de tus animalitos a cada uno. Ellos sueltan cositas en el suelo. ¡Recógelas y véndelas en tu puestecito, frente al refugio!
+It starts empty. Bring up to 5 of your own animals of this kind ~ Empieza vacío. Lleva hasta 5 animalitos tuyos de este tipo
+You can also put one of your pets in charge ~ También puedes dejar una mascota tuya a cargo
+This place is full! ~ ¡Este lugar está lleno!
+Pick up a healthy, grown animal of this kind in the shelter or at home, and bring it here in your arms. ~ Carga en el refugio o en tu casa un animalito de este tipo, sano y adulto, y tráelo hasta aquí.
+Animals that live here ~ Animalitos que viven aquí
+Leave it here {n}/5 ~ Dejarlo aquí {0}/5
+Only grown pets can live here ~ Aquí solo viven mascotas adultas
+First finish the vet steps of {} ~ Primero termina la revisión veterinaria de {0}
+{} is in the contest today ~ {0} está en el concurso de hoy
+{} lives in another house ~ {0} vive en otra casa
+Bring {} to {} ~ Lleva a {0} a {1*}
+{} lives in {} now! {n}/5 ~ ¡{0} ya vive en {1*}! {2}/5
+Free spot ~ Lugar libre
+There is room here. Bring a healthy {s} ~ Aquí hay lugar. Trae {0#} sano y adulto
