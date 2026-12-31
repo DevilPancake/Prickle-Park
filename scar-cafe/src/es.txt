@@ -2351,7 +2351,6 @@ Put all ~ Poner todo
 Your basket is empty. The animals next to your house have presents for you. ~ Tu canasta está vacía. Los animalitos al lado de tu casa tienen regalitos para ti.
 Mix the presents of two animals to make something that costs more at your stand. ~ Junta los regalitos de dos animales para hacer algo que se vende más caro en tu puestecito.
 Make it ~ Hacerlo
-Each place has 5 animals that give you something every day, and you can leave one of your pets in charge. Rarer animals cost more. ~ En cada lugar viven 5 animalitos que te dan algo todos los días, y puedes dejar a una mascota a cargo. Mientras más raro el animal, más cuesta.
 presents from your animals ~ regalitos de tus animales
 things sold at your stand ~ cosas vendidas en tu puestecito
 at your stand ~ en tu puestecito
@@ -2359,9 +2358,19 @@ Left ~ Izquierda
 Up ~ Arriba
 Right ~ Derecha
 Down ~ Abajo
-Next to your house there is room for 14 places. Each one has 5 animals that give you presents. Sell them at your little stand, in front of the shelter! ~ Al lado de tu casita hay espacio para 14 lugares. En cada uno viven 5 animales que te dan regalitos. ¡Véndelos en tu puestecito, frente al refugio!
 Only the owner of the house can do that ~ Solo el dueño de la casa puede hacer eso
 Go there ~ Ir ahí
-Every house gets one, with its own animals ~ Todas las casitas lo tienen, cada una con sus animalitos
 Only the owner of this house can put a pet in charge. ~ Solo el dueño de esta casa puede poner una mascota a cargo.
-The animals next to your house have presents for you. ~ Los animalitos al lado de tu casa tienen regalitos para ti.
+Next to your house there is room for 14 places. Each one has 5 animals that drop things on the ground. Pick them up and sell them at your little stand, in front of the shelter! ~ Al lado de tu casita hay espacio para 14 lugares. En cada uno viven 5 animalitos que sueltan cositas en el suelo. ¡Recógelas y véndelas en tu puestecito, frente al refugio!
+These places are only yours. The animals drop something every day. You or your pet in charge pick it up. Rarer animals cost more. ~ Estos lugares son solo tuyos. Los animalitos sueltan algo todos los días y lo recoges tú o tu mascota a cargo. Mientras más raro el animal, más cuesta.
+It will be only yours, next to your house ~ Será solo tuyo, al lado de tu casa
+{}. Each animal drops it on the ground every day. Walk over it to get it ~ {0*}. Cada animalito lo suelta en el suelo todos los días. Pasa por encima para recogerlo
+It calms them down and picks up what they drop ~ Los calma y recoge lo que sueltan
+Choose a pet. It calms them down and picks up what they drop. It takes care of itself here. ~ Elige una mascota. Los calma y recoge lo que sueltan. Aquí se cuida sola.
+Your basket is empty. The animals next to your house drop things for you. ~ Tu canasta está vacía. Los animalitos al lado de tu casa sueltan cositas para ti.
+From now on it drops something for you every day ~ Desde ahora te suelta algo todos los días
+things from your animals ~ cositas de tus animalitos
+On the ground: {}. Walk over it ~ En el suelo: {0*}. Pasa por encima
+Play with a {s} and it drops more things ~ Juega con {0#} y suelta más cositas
+{}'s stand: +{} ~ Puesto de {0}: +{1}
+{}'s stand ~ Puesto de {0}
