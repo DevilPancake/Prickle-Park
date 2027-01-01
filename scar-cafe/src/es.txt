@@ -2387,3 +2387,8 @@ Bring {} to {} ~ Lleva a {0} a {1*}
 {} lives in {} now! {n}/5 ~ ¡{0} ya vive en {1*}! {2}/5
 Free spot ~ Lugar libre
 There is room here. Bring a healthy {s} ~ Aquí hay lugar. Trae {0#} sano y adulto
+day {n}. Find 8 painted eggs in town every day ~ día {0}. Busca 8 huevos pintados en el pueblo cada día
+day {n}. Find 8 sea shells in town every day ~ día {0}. Busca 8 conchitas en el pueblo cada día
+day {n}. Find 8 candies in town every day ~ día {0}. Busca 8 caramelos en el pueblo cada día
+day {n}. Find 8 Christmas stars in town every day ~ día {0}. Busca 8 estrellas de Navidad en el pueblo cada día
+day {n}. Find 8 roses in town every day ~ día {0}. Busca 8 rosas en el pueblo cada día
