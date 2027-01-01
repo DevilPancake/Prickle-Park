@@ -707,7 +707,7 @@ const yucky=a=>a.ill?'ill':a.w<22?'mud':a.po?'poop':Math.min(a.f,a.q)<8?'thin':'
 /* conocerse antes: el animal muestra si se siente bien con esa familia */
 function meet(S,id,vid,pid) { const v=S.vis.find(v=>v.i===vid), a=S.pets.find(a=>a.i===pid&&canGo(a)); if (!v||v.by!==id||v.m!=='talk'||!a||v.met[pid]) return; if (a.m==='perch') hop(a,...gymF(a.gy)); v.by=0; v.at=0; v.m='meet'; v.mp=pid; v._w=5; v._p=route(S,v.x,v.z,MEET.x+.7,MEET.z); a._p=path(S,a,MEET.x-.6,MEET.z); a.m='meet'; a.by=0; a.zn=''; a._v=0; a._t=0; }
 /* cariños entre jugadores: se acercan solos y hacen el gesto juntos. Tomarse de la mano dura hasta que alguien se suelte */
-const SOC={hug:{n:'Hug',t:2.8,d:.4},kiss:{n:'Kiss',t:2.4,d:.45},high:{n:'High five',t:1.5,d:.5},dance:{n:'Dance',t:5.5,d:.62},hold:{n:'Hold hands'},duo:{n:'Duo pose',t:8,d:.32}};
+const SOC={hug:{n:'Hug',t:2.8,d:.25},kiss:{n:'Kiss',t:2.4,d:.29},high:{n:'High five',t:1.5,d:.4},dance:{n:'Dance',t:5.5,d:.55},hold:{n:'Hold hands'},duo:{n:'Duo pose',t:8,d:.32}};
 const freeH=q=>q&&!q.off&&!q.act&&!q.soc&&!q.carry, unhand=(S,id)=>{ const p=S.players[id]; if (p) p.hl=0; for (const i in S.players) if (S.players[i].hl===+id) S.players[i].hl=0; };
 function social(S,id,k,to) {
   id=+id; const p=S.players[id], q=S.players[to], no=t=>ev(S,'no',0,0,[id,t]); if (!p||!q||to===id||!Object.hasOwn(SOC,k)) return; if (k==='hold'&&(p.hl===to||q.hl===id)) return unhand(S,id); if (dist(p.x,p.z,q.x,q.z)>3) return no('Get closer to '+q.n); if (!freeH(p)) return no('Your hands are busy'); if (!freeH(q)) return no(q.n+' is busy right now'); if (k==='duo'&&!duEq(p,q)) return no('Put on the same duo outfit first');
