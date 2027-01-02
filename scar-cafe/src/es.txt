@@ -2397,3 +2397,4 @@ Go to school ~ Entrar a la escuela
 {} read a book at school! Clap for them! ~ ¡{0} leyó un libro en la escuela! ¡Aplausos!
 {} learned the sound “{}” at school! Clap for them! ~ ¡{0} aprendió el sonido “{1}” en la escuela! ¡Aplausos!
 {} finished a lesson at school! Clap for them! ~ ¡{0} terminó una lección en la escuela! ¡Aplausos!
+Go into the school ~ Entrar a la escuela
