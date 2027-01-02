@@ -271,7 +271,7 @@ function invite() { if (!roomCode) return modal('Invite friends',el('p',{classNa
 
 /* --- controles --- */
 const keys={}, joy={x:0,z:0}; let ptr=null, zoom=clamp(store.get('zoom')||1,.7,1.4);
-const typing=()=>/INPUT/.test(document.activeElement?.tagName), playing=()=>(role==='host'||role==='guest')&&$('modal').hidden&&!CC&&!ESC.isOpen(), ghost=()=>({...S.players[myId],x:me.x,z:me.z});
+const typing=()=>/INPUT/.test(document.activeElement?.tagName), playing=()=>(role==='host'||role==='guest')&&$('modal').hidden&&!CC&&!ESC.isOpen()&&!MIRA.to, ghost=()=>({...S.players[myId],x:me.x,z:me.z});
 const calmKeys=()=>{ for (const k in keys) keys[k]=0; joy.x=joy.z=0; ptr=null; $('stick').hidden=true; };
 /* vecinos, dueños de casa y tiendas: ventanas propias de cada jugador */
 function folk() { let b=null, m=1.9; if (!out(me)) return null; for (const q of [...NPCO.map((o,k)=>({o,k,n:NPCS[k].n})),...KEEP.filter(o=>o.h!==undefined).map(o=>({o,n:o.n}))]) { const o=q.o.o; if (!o||!o.visible) continue; const d=dist(o.position.x,o.position.z,me.x,me.z); if (d<m) { m=d; b=q; } } return b; }

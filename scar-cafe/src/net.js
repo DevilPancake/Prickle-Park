@@ -25,6 +25,7 @@ function accept(c) {
   const pos=m=>{ if (!id||!conns[id]||conns[id].c!==c||!num(m.q)||m.q<=(seat.q||0)||!num(m.n)) return; seat.q=m.q; seat.at=performance.now(); if (!num(m.x)||!num(m.z)||!num(m.r)) return; handle(S,id,{t:'p',x:m.x,z:m.z,r:m.r,mv:m.mv}); const p=S.players[id]; if (p) track(id,m.n,p.x,p.z,m.r); };
   c.on('open',()=>fast(c,pos));
   c.on('data',d=>{
+    if (typeof d==='string'&&d.startsWith('{"t":"k"')) { if (id&&conns[id]&&conns[id].c===c&&d.length<30000) { conns[id].at=performance.now(); kRel(id,d); } return; }
     let m; try { if (typeof d!=='string'||d.length>400) return; m=JSON.parse(d); } catch { return; } if (!m||typeof m!=='object') return;
     if (!id) { if (m.t!=='hi') return; const tk=typeof m.tk==='string'?m.tk.slice(0,16):'';
       for (let i=2;i<=4;i++) if (tk&&conns[i]&&conns[i].tk===tk) id=i;
@@ -62,6 +63,7 @@ function wire(code,ok) {
     if (m.t==='full') ok('full');
     else if (m.t==='end') lost();
     else if (m.t==='w') { got=true; myId=m.id; roomCode=code; lastMsg=performance.now(); ok('w'); }
+    else if (m.t==='k') kIn(m);
     else if (m.t==='m') pos(m);
     else if (m.t==='s'&&got) { lastMsg=performance.now(); if (!role&&!S0) S0={}; const T=role==='guest'?S:S0; for (const k in m.e||{}) T[k]=mergeE(T[k],m.e[k],k!=='players'); if (role==='guest'&&m.e&&m.e.players) for (const i in TRK) if (!S.players[i]) delete TRK[i]; SNP.id++; SNP.t=m.n; Object.assign(T,m.d); if (m.x) for (const k of m.x) delete T[k]; if (!role) { S=T; role='guest'; enter(); } else if (retry) { retry=0; $('net').hidden=true; toast('You are back!'); } if (m.ev.length) onEvents(m.ev); }
   });
@@ -106,7 +108,7 @@ document.addEventListener('visibilitychange',()=>{ if (document.hidden) { saveNo
 
 /* --- bucle de simulación en un Worker: sigue aunque cambien de pestaña --- */
 let last=performance.now(), nFast=0, fq=0, nSnap=0, nPos=0, nSave=0;
-function tick() {
+function tick() { kTick(performance.now());
   const now=performance.now(); let dt=Math.min(.25,(now-last)/1000); last=now;
   if (role==='host') {
     if ((kindM==='sum'||ND)&&alone()) dt=0; /* jugando solo, el juego espera mientras lees el resumen */

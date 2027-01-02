@@ -2398,3 +2398,12 @@ Go to school ~ Entrar a la escuela
 {} learned the sound “{}” at school! Clap for them! ~ ¡{0} aprendió el sonido “{1}” en la escuela! ¡Aplausos!
 {} finished a lesson at school! Clap for them! ~ ¡{0} terminó una lección en la escuela! ¡Aplausos!
 Go into the school ~ Entrar a la escuela
+Watch {} ~ Ver a {0}
+{} is in class ~ {0} está en clase
+Watching {} ~ Viendo a {0}
+Two people are watching ~ Ya hay dos personas viendo
+Two people are already watching ~ Ya hay dos personas viendo
+Opening the class… ~ Abriendo la clase…
+The class is over. If it starts again, you will see it here ~ La clase terminó. Si empieza otra vez, la verás aquí
+Your friend left the game ~ Tu amigo salió del juego
+Watching the class ~ Viendo la clase

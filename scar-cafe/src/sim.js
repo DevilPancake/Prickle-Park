@@ -723,6 +723,9 @@ function social(S,id,k,to) {
 }
 function handle(S,id,m) {
   const p=S.players[id]; if (!p||!m) return; hbSet(S);
+  /* mirar la clase de otro jugador: dos personas como máximo */
+  if (m.t==='cls') { p.cl=m.v?1:0; return; }
+  if (m.t==='wat') { const q=S.players[m.to]; if (!q||+m.to===+id||!int(m.to,1,4)) { p.wt=0; return; } if (p.wt!==m.to) { let n=0; for (const i in S.players) if (+i!==+id&&S.players[i].wt===m.to&&!S.players[i].off) n++; if (n>1) return ev(S,'no',0,0,[+id,'Two people are already watching']); p.wt=m.to; } p.wk=(p.wk||0)+1; return; }
   if (m.t==='cont') { if (+id===1&&S.over&&S.over.w) { S.over={...S.over,w:0}; S.fr=1; } return; } if (S.over&&S.over.w&&m.t!=='p') return;
   if (m.t==='mg') return mgMsg(S,id,m); if (p.mg) { if (m.t==='p') { p.mv=0; S._la=S.T; } if (!['em','name','buy','dif'].includes(m.t)) return; }
   /* alguien terminó una lección: todos se enteran y el refugio recibe un premio */
@@ -959,7 +962,7 @@ function step(S,dt) {
   helpers(S,dt);
   /* voluntaria: reparte comida y agua */
   if (S.up.vol) { const o=S.vol=S.vol||{x:8.6,z:12.9,r:0,mv:0,c:''}; if (o._k) { if (o._s===0) { if (trail(o,1.8,dt)) { o._s=1; o._w=2; o.r=Math.PI; } } else if ((o._w-=dt)<=0) { fillUp(S,o._k); ev(S,o._k==='q'?'splash2':'pour',o.x,o.z,0); o._k=''; o.c=''; o._w=8; } } else { o.mv=0; o._w=(o._w||0)-dt; if (o._w<=0) { o._w=3; const k=S.bowl.q<FCAP(S)*.35?'q':FOODS.some(f=>(S.bowl[f]||0)<FCAP(S)*.35&&S.stock[f]>0)?'f':''; if (k) { o._k=k; o._s=0; o.c=k==='q'?'water':'food'; const g=k==='q'?WATR:FEED; o._p=route(S,o.x,o.z,g.x,g.z+.75); } } } }
-  scTick(S); for (const i in S.players) { const p=S.players[i]; if (p.fast>0) p.fast=Math.max(0,p.fast-dt); if (inside(p)) for (const k in p.bag) { ev(S,'unload',p.x,p.z,+i); unload(S,p); break; } if (p._em>0&&(p._em-=dt)<=0) p.em=0; if (p.soc&&(S.T>=p.soc.e||!S.players[p.soc.w])) p.soc=null; if (p.hl) { const q=S.players[p.hl]; if (!q||q.off||p.off||p.soc||q.soc||dist(p.x,p.z,q.x,q.z)>5&&(p._hd=(p._hd||0)+dt)>2.5) p.hl=0; else if (dist(p.x,p.z,q.x,q.z)<=5) p._hd=0; } if (p.act) { p.mv=0; p.act.t+=dt*(1+.7*pl(S,'hand')/(pl(S,'hand')+12))*(bfOn(S,'quick')?1.5:1); if (p.act.t>=p.act.d) finish(S,i); } }
+  scTick(S); for (const i in S.players) { const p=S.players[i]; if (p.wt&&!S.players[p.wt]) p.wt=0; } for (const i in S.players) { const p=S.players[i]; if (p.fast>0) p.fast=Math.max(0,p.fast-dt); if (inside(p)) for (const k in p.bag) { ev(S,'unload',p.x,p.z,+i); unload(S,p); break; } if (p._em>0&&(p._em-=dt)<=0) p.em=0; if (p.soc&&(S.T>=p.soc.e||!S.players[p.soc.w])) p.soc=null; if (p.hl) { const q=S.players[p.hl]; if (!q||q.off||p.off||p.soc||q.soc||dist(p.x,p.z,q.x,q.z)>5&&(p._hd=(p._hd||0)+dt)>2.5) p.hl=0; else if (dist(p.x,p.z,q.x,q.z)<=5) p._hd=0; } if (p.act) { p.mv=0; p.act.t+=dt*(1+.7*pl(S,'hand')/(pl(S,'hand')+12))*(bfOn(S,'quick')?1.5:1); if (p.act.t>=p.act.d) finish(S,i); } }
 }
 
 /* lo que pasa en tu casa */
