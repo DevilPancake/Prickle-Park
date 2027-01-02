@@ -5,7 +5,7 @@ const CLOUD=Object.assign({key:'AIzaSyDmoUrdr9n__SA5EGhUNXDKXe9z95FvIPE',project
 const AST={busy:0,held:false,ready:true,at:0,off:false,relog:false,mode:'new',msg:'',skip:false}; let TOK=null;
 const lsGet=k=>{ try { return JSON.parse(localStorage.getItem('rosypaws_'+k)); } catch { return null; } }, lsSet=(k,v)=>{ try { if (v==null) localStorage.removeItem('rosypaws_'+k); else localStorage.setItem('rosypaws_'+k,JSON.stringify(v)); return true; } catch { return false; } };
 const DEV=(()=>{ let d=lsGet('dev'); if (typeof d!=='string'||!d) lsSet('dev',d=Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(36)).join('')); return d; })();
-const SLOTS=['save','copy','me','uid','save100','med'], accGet=k=>lsGet(k+'_'+ACC.id), accSet=(k,v)=>lsSet(k+'_'+ACC.id,v);
+const SLOTS=['save','copy','me','uid','save100','med','esc'], accGet=k=>lsGet(k+'_'+ACC.id), accSet=(k,v)=>lsSet(k+'_'+ACC.id,v);
 /* sy: {ut: versión de internet que ya tenemos, d: hay cambios sin subir} */
 const syGet=()=>accGet('sy')||{}, sySet=o=>accSet('sy',{...syGet(),...o}), dirtyA=()=>{ if (ACC&&!syGet().d) sySet({d:1}); };
 async function api(url,o={}) {

@@ -1,0 +1,3 @@
+Scar School
+Pictures: Fluent Emoji by Microsoft (MIT License), some combined or redrawn. Letter pictures: original.
+Voice: generated with Kokoro-82M (Apache License 2.0).

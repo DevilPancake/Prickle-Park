@@ -2392,3 +2392,8 @@ day {n}. Find 8 sea shells in town every day ~ día {0}. Busca 8 conchitas en el
 day {n}. Find 8 candies in town every day ~ día {0}. Busca 8 caramelos en el pueblo cada día
 day {n}. Find 8 Christmas stars in town every day ~ día {0}. Busca 8 estrellas de Navidad en el pueblo cada día
 day {n}. Find 8 roses in town every day ~ día {0}. Busca 8 rosas en el pueblo cada día
+Go to school ~ Entrar a la escuela
+{} finished a whole unit at school! Clap for them! ~ ¡{0} terminó una unidad entera en la escuela! ¡Aplausos!
+{} read a book at school! Clap for them! ~ ¡{0} leyó un libro en la escuela! ¡Aplausos!
+{} learned the sound “{}” at school! Clap for them! ~ ¡{0} aprendió el sonido “{1}” en la escuela! ¡Aplausos!
+{} finished a lesson at school! Clap for them! ~ ¡{0} terminó una lección en la escuela! ¡Aplausos!
